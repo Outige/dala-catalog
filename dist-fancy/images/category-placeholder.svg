@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
+  <rect x="18" y="18" width="364" height="284" rx="4" fill="none" stroke="#555" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M18 245 110 155 180 210 255 114 382 245" fill="none" stroke="#555" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="112" cy="92" r="18" fill="none" stroke="#555" stroke-opacity=".55" stroke-width="2"/>
+  <text x="200" y="278" fill="#444" text-anchor="middle" font-family="Arial, sans-serif" font-size="17">Category image placeholder</text>
+</svg>
