@@ -6,6 +6,7 @@
   const byId = new Map(rows.map((row, index) => [row.id, { ...row, index }]));
   const root = document.body.dataset.root || "";
   const productUrl = row => root + row.route;
+  const productImageUrl = value => value && !/^https?:\/\//i.test(value) ? root + value : value;
   const normalize = value => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
   const searchUrl = query => root + "search/index.html?q=" + encodeURIComponent(query);
   const params = () => new URLSearchParams(location.search);
@@ -150,7 +151,7 @@
         link.setAttribute("role", "option");
         if (row.image) {
           const img = document.createElement("img");
-          img.src = row.image;
+          img.src = productImageUrl(row.image);
           img.alt = "";
           img.loading = "lazy";
           link.append(img);
@@ -210,7 +211,7 @@
     imageBox.className = "product-card__image";
     if (row.image) {
       const image = document.createElement("img");
-      image.src = row.image;
+      image.src = productImageUrl(row.image);
       image.alt = row.name;
       image.loading = "lazy";
       image.decoding = "async";
