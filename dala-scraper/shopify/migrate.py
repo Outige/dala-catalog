@@ -93,24 +93,26 @@ def scan():
                   "about/index.html": "/pages/about", "contact/index.html": "/pages/dala-contact",
                   "search/index.html": "/search"}
     collections = []
+    def add_collection(item, parent=None):
+        key = f"{parent}/{item['id']}" if parent else item["id"]
+        route = f"category/{key}/index.html"
+        all_routes[route] = "/collections/" + collection_handle(key)
+        content = source_text(route)
+        count = int(find(r'id="matching-count">(\d+)', content))
+        members = [r["id"] for r in index if key in r["categories" if parent is None else "subcategories"]]
+        member_set = set(members)
+        listing = json.loads(find(r'<script id="listing-ids" type="application/json">(.*?)</script>', content))
+        members = [pid for pid in listing if pid in member_set]
+        if len(members) != count or set(members) != member_set:
+            raise ValueError(f"{key}: expected {count}, extracted {len(members)}")
+        description = find(r'<div class="page-intro">.*?<p>(.*?)</p>', content)
+        collections.append(dict(key=key, parent=parent, title=item["name"], handle=collection_handle(key),
+                                members=members, description=description))
+        for child in item["children"]:
+            add_collection(child, key)
+
     for item in categories:
-        top = item["id"]
-        for key, name, parent in [(top, item["name"], None)] + [
-            (top + "/" + child["id"], child["name"], top) for child in item["children"]
-        ]:
-            route = f"category/{key}/index.html"
-            all_routes[route] = "/collections/" + collection_handle(key)
-            content = source_text(route)
-            count = int(find(r'id="matching-count">(\d+)', content))
-            members = [r["id"] for r in index if key in r["categories" if parent is None else "subcategories"]]
-            member_set = set(members)
-            listing = json.loads(find(r'<script id="listing-ids" type="application/json">(.*?)</script>', content))
-            members = [pid for pid in listing if pid in member_set]
-            if len(members) != count or set(members) != member_set:
-                raise ValueError(f"{key}: expected {count}, extracted {len(members)}")
-            description = find(r'<div class="page-intro">.*?<p>(.*?)</p>', content)
-            collections.append(dict(key=key, parent=parent, title=name, handle=collection_handle(key),
-                                    members=members, description=description))
+        add_collection(item)
     for row in index:
         all_routes[row["route"]] = "/products/" + row["id"]
     for key, route in [("all", "all-products/index.html"), ("new", "new/index.html")]:

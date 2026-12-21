@@ -269,26 +269,48 @@
       const category = taxonomy.find(x => x.id === categoryId);
       if (!category || !category.children.length) { subFilters.hidden = true; return; }
       subFilters.hidden = false;
-      const add = (label, id) => {
+      const addGroup = name => {
+        const group = document.createElement("div");
+        group.className = "filter-group filter-group--sub";
+        group.setAttribute("aria-label", "Subcategories of " + name);
+        subFilters.append(group);
+        return group;
+      };
+      const add = (group, label, id) => {
         const link = document.createElement("a");
-        link.className = "filter-chip" + (selected === id ? " is-active" : "");
+        const active = selected === id || (id && selected.startsWith(id + "/"));
+        link.className = "filter-chip" + (active ? " is-active" : "");
         const next = new URL(location.href);
         if (id) next.searchParams.set("sub", id);
         else next.searchParams.delete("sub");
         link.href = next.href;
         link.dataset.sub = id;
         link.textContent = label;
-        subFilters.append(link);
+        if (selected === id) link.setAttribute("aria-current", "page");
+        group.append(link);
       };
-      add("All " + category.name, "");
-      for (const child of category.children) add(child.name, child.id);
+      const topGroup = addGroup(category.name);
+      add(topGroup, "All " + category.name, "");
+      for (const child of category.children) add(topGroup, child.name, child.id);
+      let currentCategory = category;
+      let path = "";
+      for (const slug of selected.split("/").filter(Boolean)) {
+        const child = currentCategory.children.find(item => item.id === slug);
+        if (!child) break;
+        path = path ? path + "/" + child.id : child.id;
+        currentCategory = child;
+        if (currentCategory.children.length) {
+          const group = addGroup(currentCategory.name);
+          for (const nested of currentCategory.children) add(group, nested.name, path + "/" + nested.id);
+        }
+      }
     }
 
     function render() {
       const query = params();
       const term = query.get("q") || "";
       const categoryId = fixedCategory || query.get("cat") || "";
-      const childId = query.has("sub") ? (query.get("sub") === "all" ? "" : query.get("sub") || "") : fixedChild;
+      const childId = fixedCategory ? fixedChild : (query.get("sub") === "all" ? "" : query.get("sub") || "");
       const sortValue = ["default", "az", "za"].includes(query.get("sort")) ? query.get("sort") : "default";
       const requested = Number.parseInt(query.get("n") || "48", 10);
       visible = Number.isFinite(requested) ? Math.max(48, Math.min(9999, requested)) : 48;

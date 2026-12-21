@@ -29,10 +29,10 @@ The output has no application server, database, CMS, analytics, or working submi
 | `scrape.py` | CLI argument parsing; invokes `Crawler.run()` and prints the scrape summary. Executes at import time. |
 | `scraper/core.py` | URL filtering, HTTP/cache handling, crawling, HTML extraction, relationship repair, JSON/report generation. |
 | `scraper/__init__.py` | Package marker. |
-| `build-fancy.py` | Loads JSON and configuration, maps categories, renders Jinja2 templates, generates search data and replaces `dist-fancy/`. |
+| `build-fancy.py` | Loads JSON and configuration, recreates the source category hierarchy, renders Jinja2 templates, generates search data and replaces `dist-fancy/`. |
 | `validate-fancy.py` | Audits generated pages, local links and product coverage. |
 | `templates-fancy/` | Shared layout, homepage, listings, product details, informational pages and product cards. |
-| `config-fancy/` | Category mappings, homepage sections, curated new products and site settings. |
+| `config-fancy/` | Category artwork and top-level slugs, homepage sections, curated new products and site settings. |
 | `static-fancy/css/` | Design tokens, responsive layouts and component styles. |
 | `static-fancy/js/site.js` | Mobile navigation, product galleries, search, filtering and sorting. |
 | `static-fancy/images/` | Catalogue artwork and local image assets. |
@@ -84,9 +84,9 @@ Rich-text extraction removes scripts/styles, event-handler attributes and select
 
 ## Build and browser behavior
 
-`build-fancy.py` reads the scraped JSON and `config-fancy/`, maps products into the curated catalogue categories and renders a static site using `templates-fancy/` and `static-fancy/`. It writes `reports/fancy-build.json` with coverage and mapping diagnostics. The output directory is `dist-fancy/`.
+`build-fancy.py` reads the scraped JSON and `config-fancy/`, builds the complete source category hierarchy and assigns products from source listings and breadcrumbs and renders a static site using `templates-fancy/` and `static-fancy/`. It writes `reports/fancy-build.json` with coverage and mapping diagnostics. The output directory is `dist-fancy/`.
 
-Products have stable routes at `products/<id>/index.html`. Category and subcategory paths use configured slugs. All Products, New, search, contact and about have generated pages. Relative paths support direct filesystem browsing and HTTP hosting.
+Products have stable routes at `products/<id>/index.html`. Top-level category paths use configured slugs. Descendant paths follow the source hierarchy and source URL slugs. All Products, New, search, contact and about have generated pages. Relative paths support direct filesystem browsing and HTTP hosting.
 
 The browser loads product search data from `data/search-index.js`. The shared script handles search, filters, sorting, incremental loading and gallery selection. The design is configured by `static-fancy/css/theme.css` and `static-fancy/css/site.css`. See [README-FANCY.md](README-FANCY.md) for maintenance and image packaging details.
 
@@ -105,7 +105,7 @@ python -m http.server 8000 --directory dist-fancy
 
 Add `--insecure` only if needed for an observed certificate failure. The README records a historical invalid certificate; its present state is unverified. Other crawl flags: `--delay`, `--timeout`, `--retries`.
 
-Validation checks local references, page structure, required routes, product detail coverage and All Products membership. A nonzero exit indicates hard validation failures. Inspect `reports/fancy-validation.json` for warnings and historical source data issues as well.
+Validation checks local references, page structure, required routes, product detail coverage, All Products membership and exact source category coverage and product tags. A nonzero exit indicates hard validation failures. Inspect `reports/fancy-validation.json` for warnings and historical source data issues as well.
 
 ## Available evidence and limitations
 

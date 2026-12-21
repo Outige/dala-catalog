@@ -15,7 +15,7 @@
     </div>
     <div class="product-info">
       <p class="eyebrow">Dala product</p>
-      <h1>{{ product.name }}</h1>
+      <h1>{{ product.name }}</h1>{% if product.source_status == "listing_only" %}<p class="product-summary">Full product details are currently unavailable from Dala.</p>{% endif %}
       {% if product.code or product.product_codes %}<div class="product-info__block"><h2>Product codes</h2><p class="code-list">{% if product.code %}<span>{{ product.code }}</span>{% endif %}{% for code in product.product_codes if code != product.code %}<span>{{ code }}</span>{% endfor %}</p></div>{% endif %}
       {% if show_summary %}<p class="product-summary">{{ product.summary }}</p>{% endif %}
       {% if description_html %}<div class="product-info__block"><h2>Description</h2><div class="rich-content">{{ description_html|safe }}</div></div>

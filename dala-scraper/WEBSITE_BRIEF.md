@@ -1,5 +1,7 @@
 # Dala — Modern Static Catalogue Website
 
+> Taxonomy update (2026-12-21): the catalogue now follows every product category and subcategory listed by Dala, including nested and empty categories. This supersedes the simplified taxonomy described in the original brief. Product tags must use source category listings and breadcrumbs.
+
 ## 1. Assignment
 
 Build a modern, responsive product catalogue for Dala using the existing `dala-scraper` repository and its structured scraped content. The website must look and behave like a contemporary ecommerce storefront for product discovery, but must not sell anything. Deliver a working implementation, not merely a mockup or proposal.

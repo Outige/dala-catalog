@@ -15,6 +15,7 @@ from urllib.parse import urlsplit
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from product_images import IMAGE_MODES, copy_cached_images, main_url
+from catalogue_data import include_listing_products
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -180,49 +181,20 @@ def validate_config(mapping, new, home, site, products, source_categories):
     categories = mapping.get("categories")
     if not isinstance(categories, list) or not categories:
         raise ValueError("category-mapping.json needs a nonempty categories array")
-    fallback = mapping.get("fallback")
-    if not isinstance(fallback, dict):
-        raise ValueError("category-mapping.json needs fallback")
-    require_slug(fallback.get("id"), "fallback.id")
-    asset(fallback.get("image"), "fallback.image")
     routes = set()
-    for category in [*categories, fallback]:
+    mapped_source_ids = set()
+    for category in categories:
         cid = require_slug(category.get("id"), "category.id")
         if cid in routes:
             raise ValueError(f"Duplicate category slug {cid}")
         routes.add(cid)
-        if not isinstance(category.get("name"), str) or not category["name"].strip():
-            raise ValueError(f"Category {cid} needs a name")
         asset(category.get("image"), f"category {cid} image")
-        children = category.get("children", [])
-        if not isinstance(children, list):
-            raise ValueError(f"category {cid} children must be an array")
-        child_ids = set()
-        for child in children:
-            subid = require_slug(child.get("id"), f"category {cid} child ID")
-            if subid in child_ids:
-                raise ValueError(f"Duplicate subcategory {cid}/{subid}")
-            child_ids.add(subid)
-            if not isinstance(child.get("name"), str) or not child["name"].strip():
-                raise ValueError(f"Subcategory {cid}/{subid} needs a name")
-        for item in [category, *children]:
-            ids = item.get("source_category_ids", [])
-            if not isinstance(ids, list) or not all(isinstance(x, str) and SOURCE_ID.fullmatch(x) for x in ids):
-                raise ValueError(f"Invalid source_category_ids in {cid}")
-            invalid = set(ids) - source_ids
-            if invalid:
-                raise ValueError(f"Unknown or project category IDs in {cid}: {sorted(invalid)}")
-    overrides = mapping.get("product_overrides", {})
-    if not isinstance(overrides, dict):
-        raise ValueError("product_overrides must be an object")
-    for pid, assignments in overrides.items():
-        if pid not in product_ids or not isinstance(assignments, list):
-            raise ValueError(f"Invalid product override for {pid}")
-        for assignment in assignments:
-            parts = assignment.split("/") if isinstance(assignment, str) else []
-            category = next((c for c in [*categories, fallback] if c["id"] == parts[0]), None) if parts else None
-            if not category or len(parts) > 2 or (len(parts) == 2 and parts[1] not in {c["id"] for c in category.get("children", [])}):
-                raise ValueError(f"Invalid override assignment {assignment!r}")
+        ids = category.get("source_category_ids")
+        if not isinstance(ids, list) or len(ids) != 1 or ids[0] not in source_ids:
+            raise ValueError(f"Category {cid} must reference one source category")
+        if ids[0] in mapped_source_ids:
+            raise ValueError(f"Duplicate source category ID {ids[0]}")
+        mapped_source_ids.add(ids[0])
     new_ids = new.get("product_ids")
     if not isinstance(new_ids, list) or len(set(new_ids)) != len(new_ids) or set(new_ids) - product_ids:
         raise ValueError("new-products.json must contain unique, known product_ids")
@@ -253,70 +225,96 @@ def validate_config(mapping, new, home, site, products, source_categories):
         raise ValueError("site-fancy.json navigation contains invalid routes")
 
 
-def build_taxonomy(products, source_categories, mapping):
+def build_taxonomy(products, source_categories, product_index, mapping):
     source = {c["id"]: c for c in source_categories if c.get("type") == "category"}
-    categories = [dict(x) for x in mapping["categories"]] + [dict(mapping["fallback"], children=[], source_category_ids=[])]
-    fallback_id = mapping["fallback"]["id"]
-    all_keys = {c["id"]: c for c in categories}
-    for category in categories:
-        category["route"] = f"category/{category['id']}/index.html"
-        category["product_ids"] = []
-        category["children"] = [dict(child) for child in category.get("children", [])]
-        for child in category["children"]:
-            child["route"] = f"category/{category['id']}/{child['id']}/index.html"
-            child["product_ids"] = []
+    presentation = {c["source_category_ids"][0]: c for c in mapping["categories"]}
+    nodes = {}
+    by_source = {}
 
-    def ancestors(category_id):
-        found, seen = set(), set()
-        while category_id in source and category_id not in seen:
-            seen.add(category_id)
-            found.add(category_id)
-            category_id = source[category_id].get("parent_id")
-        return found
+    def make_category(link, parent=None):
+        source_id = link["id"]
+        if source_id in by_source:
+            raise ValueError(f"Repeated category in source hierarchy: {source_id}")
+        if source_id not in source:
+            raise ValueError(f"Source category page is missing: {link['source_url']}")
+        settings = presentation.get(source_id, {}) if parent is None else {}
+        slug = settings.get("id") or re.sub(r"[^a-z0-9]+", "-", urlsplit(link["source_url"]).path.lower()).strip("-")
+        slug = slug or source_id
+        prefix = f"{parent['key']}/" if parent else ""
+        key = prefix + slug
+        if key in nodes:
+            slug += "-" + source_id
+            key = prefix + slug
+        record = source[source_id]
+        category = {
+            "id": slug, "key": key, "source_id": source_id, "source_url": link["source_url"],
+            "name": link["name"], "route": f"category/{key}/index.html",
+            "parent_key": parent["key"] if parent else None,
+            "image": settings.get("image") or (link.get("image") or {}).get("remote_url"),
+            "children": [], "product_ids": [],
+        }
+        nodes[key] = category
+        by_source[source_id] = category
+        category["children"] = [make_category(child, category) for child in record["children"]]
+        return category
+
+    categories = [make_category(link) for link in product_index["categories"]]
+    if set(source) != set(by_source):
+        raise ValueError(f"Source categories outside the product index hierarchy: {sorted(set(source) - set(by_source))}")
+    product_ids = {p["id"] for p in products}
+    card_memberships = defaultdict(set)
+    missing_listing_products = []
+    for source_id, record in source.items():
+        for card in record["cards"]:
+            if card["id"] in product_ids:
+                card_memberships[card["id"]].add(source_id)
+            else:
+                missing_listing_products.append({
+                    "category_id": source_id, "product_id": card["id"],
+                    "name": card["name"], "source_url": card["source_url"],
+                })
 
     assignments = {}
     unmapped = []
     duplicate_assignments = []
     invalid_source_memberships = []
     for product in products:
-        original = product.get("category_ids") or []
-        invalid_source_memberships.extend({"product_id": product["id"], "category_id": x} for x in original if x not in source)
-        memberships = set().union(*(ancestors(x) for x in original))
+        pid = product["id"]
+        original = set(product.get("category_ids") or [])
+        invalid_source_memberships.extend(
+            {"product_id": pid, "category_id": source_id}
+            for source_id in sorted(original - set(by_source))
+        )
+        memberships = original.union(card_memberships[pid])
         chosen = set()
-        for category in categories[:-1]:
-            category_match = bool(memberships.intersection(category.get("source_category_ids", [])))
-            child_matches = [child for child in category["children"] if memberships.intersection(child.get("source_category_ids", []))]
-            if category_match or child_matches:
-                chosen.add(category["id"])
-                category["product_ids"].append(product["id"])
-                for child in child_matches:
-                    child["product_ids"].append(product["id"])
-        for assignment in mapping.get("product_overrides", {}).get(product["id"], []):
-            parts = assignment.split("/")
-            category = all_keys[parts[0]]
-            if category["id"] not in chosen:
-                category["product_ids"].append(product["id"])
-                chosen.add(category["id"])
-            if len(parts) == 2:
-                child = next(x for x in category["children"] if x["id"] == parts[1])
-                child["product_ids"].append(product["id"])
-        if not chosen:
-            chosen.add(fallback_id)
-            all_keys[fallback_id]["product_ids"].append(product["id"])
-            unmapped.append(product["id"])
-        if len(chosen) > 1:
-            duplicate_assignments.append({"product_id": product["id"], "categories": sorted(chosen)})
-        assignments[product["id"]] = sorted(chosen)
-    for category in categories:
-        category["product_ids"] = list(dict.fromkeys(category["product_ids"]))
-        for child in category["children"]:
-            child["product_ids"] = list(dict.fromkeys(child["product_ids"]))
-    return categories, assignments, {
+        for source_id in memberships:
+            category = by_source.get(source_id)
+            while category:
+                chosen.add(category["key"])
+                category = nodes.get(category["parent_key"])
+        ordered = [key for key in nodes if key in chosen]
+        for key in ordered:
+            nodes[key]["product_ids"].append(pid)
+        if not ordered:
+            unmapped.append(pid)
+        top_keys = [key for key in ordered if nodes[key]["parent_key"] is None]
+        if len(top_keys) > 1:
+            duplicate_assignments.append({"product_id": pid, "categories": top_keys})
+        assignments[pid] = ordered
+
+    # Respect the source listing order for directly listed products, then add
+    # products discovered in descendant categories and source breadcrumbs.
+    for category in nodes.values():
+        direct = [card["id"] for card in source[category["source_id"]]["cards"] if card["id"] in product_ids]
+        category["product_ids"] = list(dict.fromkeys(direct + category["product_ids"]))
+
+    return categories, nodes, assignments, {
         "unmapped_product_ids": unmapped,
         "duplicate_category_assignments": duplicate_assignments,
         "invalid_source_memberships": invalid_source_memberships,
-        "empty_categories": [c["id"] for c in categories if not c["product_ids"]],
-        "empty_subcategories": [f"{c['id']}/{x['id']}" for c in categories for x in c["children"] if not x["product_ids"]],
+        "missing_listing_products": missing_listing_products,
+        "empty_categories": [c["key"] for c in categories if not c["product_ids"]],
+        "empty_subcategories": [c["key"] for c in nodes.values() if c["parent_key"] and not c["product_ids"]],
     }
 
 
@@ -328,6 +326,8 @@ def main():
     products = read_json(DATA / "products.json", list)
     assets = read_json(DATA / "assets.json", list)
     source_categories = read_json(DATA / "categories.json", list)
+    products = include_listing_products(products, source_categories)
+    product_index = read_json(DATA / "product_index.json", dict)
     source_pages = read_json(DATA / "pages.json", list)
     home_source = read_json(DATA / "homepage.json", dict)
     mapping = read_json(CONFIG / "category-mapping.json", dict)
@@ -340,7 +340,7 @@ def main():
     if any(not isinstance(x, str) or not SOURCE_ID.fullmatch(x) for x in ids) or len(ids) != len(set(ids)):
         raise ValueError("products.json contains invalid or duplicate product IDs")
     validate_config(mapping, new, home, site, products, source_categories)
-    categories, assignments, taxonomy_report = build_taxonomy(products, source_categories, mapping)
+    categories, category_nodes, assignments, taxonomy_report = build_taxonomy(products, source_categories, product_index, mapping)
     by_id = {p["id"]: p for p in products}
     category_by_id = {c["id"]: c for c in categories}
     diagnostics = {"stripped_content_links": 0, "omitted_internal_content_links": []}
@@ -366,7 +366,13 @@ def main():
     if not any(s.get("product_ids") for s in home["sections"] if s["type"] == "featured"):
         warnings.append("Featured products are not curated; featured category links are used.")
     if taxonomy_report["unmapped_product_ids"]:
-        warnings.append(f"{len(taxonomy_report['unmapped_product_ids'])} products use the fallback category.")
+        warnings.append(f"{len(taxonomy_report['unmapped_product_ids'])} products have no source category membership and remain in All Products.")
+
+    listing_only_products = [p for p in products if p.get("source_status") == "listing_only"]
+    if listing_only_products:
+        warnings.append(f"{len(listing_only_products)} products use source listing cards because detail records are unavailable.")
+    if taxonomy_report["missing_listing_products"]:
+        warnings.append(f"{len(taxonomy_report['missing_listing_products'])} source listing links have no scraped product detail.")
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates-fancy"), autoescape=select_autoescape(["html"]))
     temp = Path(tempfile.mkdtemp(prefix=".dist-fancy-", dir=ROOT))
@@ -402,17 +408,20 @@ def main():
         return {"id": product_id, "name": product.get("name") or product.get("title") or product_id,
                 "image": copied_images.get(remote, remote), "remote_image": remote, "route": PRODUCT_ROUTE(product_id)}
 
-    def listing(route, title, product_ids, active_category=None, active_child=None, kind="listing", description="", js_ids=None):
-        page_categories = [c for c in categories if c["product_ids"]]
-        current = category_by_id.get(active_category)
-        chips = current["children"] if current else []
+    def listing(route, title, product_ids, category=None, kind="listing", description=""):
+        ancestors = []
+        parent = category_nodes.get(category["parent_key"]) if category else None
+        while parent:
+            ancestors.insert(0, parent)
+            parent = category_nodes.get(parent["parent_key"])
+        active_category = category["key"].split("/")[0] if category else None
+        active_child = category["key"].partition("/")[2] if category else None
         subset = list(dict.fromkeys(product_ids))
-        payload_ids = list(dict.fromkeys(js_ids if js_ids is not None else product_ids))
         render(route, "listing.html", title=title, description=description, kind=kind,
                cards=[card(pid) for pid in subset[:48]], listing_ids=subset,
-               listing_json=json.dumps(payload_ids, ensure_ascii=True).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026"),
+               listing_json=json.dumps(subset, ensure_ascii=True).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026"),
                active_category=active_category, active_child=active_child,
-               page_categories=page_categories, chips=chips,
+               page_categories=categories, current_category=category, category_ancestors=ancestors,
                page_description=f"{title} | Dala product catalogue")
 
     try:
@@ -421,25 +430,23 @@ def main():
         shutil.copytree(STATIC / "js", temp / "js")
         shutil.copytree(STATIC / "images", temp / "images")
         (temp / "data").mkdir()
-        subcategory_assignments = defaultdict(list)
-        for category in categories:
-            for child in category["children"]:
-                for pid in child["product_ids"]:
-                    subcategory_assignments[pid].append(f"{category['id']}/{child['id']}")
         search_index = [
             {"id": p["id"], "name": p.get("name") or p.get("title") or p["id"],
              "codes": list(dict.fromkeys(([p["code"]] if p.get("code") else []) + (p.get("product_codes") or []))),
-             "categories": assignments[p["id"]],
-             "subcategories": subcategory_assignments[p["id"]],
-             "category_names": [category_by_id[x]["name"] for x in assignments[p["id"]]],
+             "categories": [key for key in assignments[p["id"]] if "/" not in key],
+             "subcategories": [key for key in assignments[p["id"]] if "/" in key],
+             "category_names": [category_nodes[key]["name"] for key in assignments[p["id"]]],
              "description": search_description(p),
              "image": copied_images.get(image_url(p), image_url(p)),
              "remote_image": image_url(p), "route": PRODUCT_ROUTE(p["id"])}
             for p in products
         ]
-        taxonomy_data = [{"id": c["id"], "name": c["name"],
-                          "children": [{"id": x["id"], "name": x["name"]} for x in c["children"] if x["product_ids"]]}
-                         for c in categories if c["product_ids"]]
+
+        def taxonomy_item(category):
+            return {"id": category["id"], "name": category["name"], "source_id": category["source_id"],
+                    "children": [taxonomy_item(child) for child in category["children"]]}
+
+        taxonomy_data = [taxonomy_item(category) for category in categories]
         (temp / "data" / "search-index.js").write_text(
             "window.DALA_SEARCH_INDEX=" + json.dumps(search_index, ensure_ascii=True, separators=(",", ":")) + ";\n"
             + "window.DALA_CATEGORIES=" + json.dumps(taxonomy_data, ensure_ascii=True, separators=(",", ":")) + ";\n", encoding="utf-8")
@@ -455,16 +462,9 @@ def main():
         listing(routes["new"], "New Products", new["product_ids"], kind="new",
                 description="Products selected for this collection appear here.")
         listing(routes["search"], "Search Results", [], kind="search")
-        for category in categories:
-            if not category["product_ids"]:
-                continue
+        for category in category_nodes.values():
             listing(category["route"], category["name"], category["product_ids"],
-                    active_category=category["id"], description=f"Explore {category['name']}.")
-            for child in category["children"]:
-                if child["product_ids"]:
-                    listing(child["route"], child["name"], child["product_ids"],
-                            active_category=category["id"], active_child=child["id"],
-                            description=f"{category['name']} / {child['name']}", js_ids=category["product_ids"])
+                    category=category, description=f"Explore {category['name']}.")
         for product in products:
             pid = product["id"]
             tabs = []
@@ -488,7 +488,7 @@ def main():
             render(PRODUCT_ROUTE(pid), "product.html", product=product, title=f"{product.get('name') or pid} | Dala",
                    page_description=(product.get("summary") or product.get("description") or product.get("name") or "")[:160],
                    gallery=gallery, tabs=tabs, related=related, description_html=description_html,
-                   product_categories=[category_by_id[x] for x in assignments[pid]],
+                   product_categories=[category_nodes[x] for x in assignments[pid]],
                    show_summary=bool(product.get("summary") and product["summary"].strip() != (product.get("description") or "").strip()),
                    related_invalid=[x for x in product.get("related_product_ids") or [] if x not in by_id])
         render(routes["contact"], "contact.html", title="Contact Us | Dala",
@@ -509,9 +509,10 @@ def main():
 
     report = {
         "status": "built", "products": len(products), "source_categories": len(source_categories),
-        "modern_categories": len(categories), "modern_subcategories": sum(len(c["children"]) for c in categories),
+        "modern_categories": len(categories), "modern_subcategories": len(category_nodes) - len(categories),
         "pages_generated": len(generated_routes), "routes": sorted(generated_routes),
         "all_products_count": len(products), "new_products_count": len(new["product_ids"]),
+        "listing_only_product_ids": [p["id"] for p in listing_only_products],
         "image_mode": args.image_mode, "local_images_copied": len(copied_images), "missing_local_images": missing_local_images,
         "local_product_images_copied": sum(main_url(p) in copied_images for p in products),
         "missing_image_product_ids": [p["id"] for p in products if not image_url(p)],

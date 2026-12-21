@@ -18,7 +18,7 @@ Scraped images are cached persistently in `cache/product-images/`. Cache missing
 
 ## Edit images and homepage sections
 
-Put local replacements in `static-fancy/images/`. Image paths in configuration start with `images/`, for example `images/summer-hero.jpg`. Allowed formats are SVG, PNG, JPG, JPEG and WebP. Paths cannot leave that image directory. HTTPS image URLs are also accepted. The category tiles use locally downloaded Shopify collection images. The hero and secondary banner use wide artwork downloaded from Shopify Files. The Other Products fallback has no collection image.
+Put local replacements in `static-fancy/images/`. Image paths in configuration start with `images/`, for example `images/summer-hero.jpg`. Allowed formats are SVG, PNG, JPG, JPEG and WebP. Paths cannot leave that image directory. HTTPS image URLs are also accepted. The category tiles use locally downloaded Shopify collection images. The hero and secondary banner use wide artwork downloaded from Shopify Files. Category images remain independently configurable.
 
 PNG or JPEG works without template changes. Export at these dimensions or larger in the same aspect ratio:
 
@@ -46,7 +46,7 @@ The section array is ordered: `hero`, `categories`, `new_products`, `banner`, `f
 
 ## Curate products
 
-Product IDs are the 16 character lowercase hexadecimal `id` values in `data/products.json`; names are nearby in each product object. Search that file for a known product name, then copy its `id`. Do not use IDs from `data/projects.json`. For example, Pearlescent Acrylic Paint has ID `f4ec7dd2380a9ab7` in the current dataset.
+Product IDs are the 16 character lowercase hexadecimal `id` values in `data/products.json`; names are nearby in each product object. Search that file for a known product name, then copy its `id`. IDs for items available only on source category listing cards are recorded in `reports/fancy-build.json` under `listing_only_product_ids`. Do not use IDs from `data/projects.json`. For example, Pearlescent Acrylic Paint has ID `f4ec7dd2380a9ab7` in the current dataset.
 
 New is explicitly curated in `config-fancy/new-products.json`:
 
@@ -64,25 +64,19 @@ That example demonstrates the format only; the current configuration deliberatel
 
 For featured products, edit the `featured.product_ids` array in `config-fancy/homepage-fancy.json`. When it is empty, the section displays the configured `category_ids` as range links. To feature a specific product, change `"product_ids": []` to `"product_ids": ["f4ec7dd2380a9ab7"]` after making the editorial selection. Product titles, codes and photos always come from the source JSON.
 
-## Edit categories
+## Source categories
 
-`config-fancy/category-mapping.json` defines the ordered modern families. Each category has `id` (URL slug), `name`, `image`, `source_category_ids` and `children`. Children have their own `id`, `name` and source IDs. Product source memberships include ancestors, so a mapped parent includes descendants. The current 11 families follow the source's genuine top level; 30 curated subcategories make the second level manageable. The `other` fallback keeps unmapped records visible.
+The catalogue follows `data/product_index.json` and the recursive `children` links in `data/categories.json`. Every product category appears under the source label and parent, including empty categories. DIY project categories are excluded. Product tags come from category listing cards and product-detail breadcrumbs, with membership propagated to their source ancestors. The build includes products with unavailable detail pages using their actual source listing cards and marks their detail pages accordingly.
 
-Example rename:
-
-```json
-{"id": "paint", "name": "Paint & Mediums", "image": "images/category-paint.jpg", "source_category_ids": ["2272055d114df9e8"]}
-```
-
-Change only `name` to `"Paints & Mediums"` to keep links stable. To replace its tile art, change `image` to `"images/paint-tile.jpg"` after putting the file under `static-fancy/images/`. Reorder category objects to change navigation and homepage order. Slugs use lowercase letters, digits and hyphens; changing a slug changes the generated URL.
-
-To map a new source branch, find its `id` in `data/categories.json` and add it to the correct `source_category_ids` list. Only source records with `"type": "category"` are valid; DIY project categories are rejected. To create a subcategory, add a child object with a unique slug and source category IDs. To assign one product explicitly, add an override such as:
+`config-fancy/category-mapping.json` controls the top-level URL slugs and tile artwork only. For example:
 
 ```json
-"product_overrides": {"f4ec7dd2380a9ab7": ["paint/acrylic"]}
+{"id": "paint", "image": "images/category-paint.jpg", "source_category_ids": ["2272055d114df9e8"]}
 ```
 
-Overrides add memberships. `paint` alone adds the parent; `paint/acrylic` adds the parent and child. Inspect `unmapped_product_ids`, `empty_categories`, `empty_subcategories`, `duplicate_category_assignments` and `invalid_source_memberships` in `reports/fancy-build.json` after rebuilding. Multiple genuine category assignments are allowed; products appear only once inside each listing. All Products always includes every product exactly once.
+To replace tile art, update the `image` path. The source controls category labels, order, children and product memberships; refresh the scraped data to update those. Subcategory routes use slugs derived from the source URLs and retain the full hierarchy.
+
+Review `reports/category-source-audit.json` for the December 2026 source comparison, and `reports/fancy-build.json` for coverage, listing-only products, unmapped products and empty categories. `validate-fancy.py` verifies every source category, listing membership and product tag.
 
 ## Edit site settings and styles
 
@@ -102,7 +96,7 @@ python3 build-fancy.py
 python3 validate-fancy.py
 ```
 
-Use `--insecure` only if the source certificate actually requires it. `python3 scrape.py --reprocess-cache` requires a valid `cache/manifest.json` and cached HTML; without them it can empty the generated JSON. Check the cache before using that option. After any scrape, inspect the mapping report for unmapped products and invalid source IDs, review New/featured curation, and check newly generated detail pages. The builder reads `data/` as source input.
+Use `--insecure` only if the source certificate actually requires it. `python3 scrape.py --reprocess-cache` requires a valid `cache/manifest.json` and cached HTML; without them it can empty the generated JSON. Check the cache before using that option. After any scrape, inspect the build report for source coverage and invalid source IDs, review New/featured curation, and check newly generated detail pages. The builder reads `data/` as source input.
 
 ## Validate and troubleshoot
 

@@ -4992,18 +4992,6 @@
         "subtitle": ""
       },
       {
-        "id": "d443be65eb4e055c",
-        "name": "6 Well Rectangular Plastic Palette",
-        "url": "/0-6-Well-Rectangular-Plastic-Palette-60/",
-        "source_url": "https://www.dala.co.za/0-6-Well-Rectangular-Plastic-Palette-60",
-        "image": {
-          "remote_url": "https://www.dala.co.za/files/60_S7Ij_t.jpg",
-          "local_path": null,
-          "alt_text": ""
-        },
-        "subtitle": ""
-      },
-      {
         "id": "de5057dd5456f646",
         "name": "Modelling Tool Set",
         "url": "/0-Modelling-Tool-Set-Plastic-77/",
@@ -5014,6 +5002,18 @@
           "alt_text": ""
         },
         "subtitle": "Plastic"
+      },
+      {
+        "id": "d443be65eb4e055c",
+        "name": "6 Well Rectangular Plastic Palette",
+        "url": "/0-6-Well-Rectangular-Plastic-Palette-60/",
+        "source_url": "https://www.dala.co.za/0-6-Well-Rectangular-Plastic-Palette-60",
+        "image": {
+          "remote_url": "https://www.dala.co.za/files/60_S7Ij_t.jpg",
+          "local_path": null,
+          "alt_text": ""
+        },
+        "subtitle": ""
       },
       {
         "id": "a66cbc7ed8df9757",
@@ -11300,24 +11300,24 @@
         "subtitle": ""
       },
       {
-        "id": "d0602d703784f416",
-        "name": "ABC Dough Letters Set - 300g",
-        "url": "/0-ABC-Dough-Letters-Set-300g-1256/",
-        "source_url": "https://www.dala.co.za/0-ABC-Dough-Letters-Set-300g-1256",
-        "image": {
-          "remote_url": "https://www.dala.co.za/files/1256_Tn6n_t.jpg",
-          "local_path": null,
-          "alt_text": ""
-        },
-        "subtitle": ""
-      },
-      {
         "id": "1857ac84a1d478bb",
         "name": "500g Buckets of Dough - Pastel Colours",
         "url": "/0-500g-Buckets-of-Dough-Pastel-Colours-1197/",
         "source_url": "https://www.dala.co.za/0-500g-Buckets-of-Dough-Pastel-Colours-1197",
         "image": {
           "remote_url": "https://www.dala.co.za/files/1197_81mi_t.jpg",
+          "local_path": null,
+          "alt_text": ""
+        },
+        "subtitle": ""
+      },
+      {
+        "id": "d0602d703784f416",
+        "name": "ABC Dough Letters Set - 300g",
+        "url": "/0-ABC-Dough-Letters-Set-300g-1256/",
+        "source_url": "https://www.dala.co.za/0-ABC-Dough-Letters-Set-300g-1256",
+        "image": {
+          "remote_url": "https://www.dala.co.za/files/1256_Tn6n_t.jpg",
           "local_path": null,
           "alt_text": ""
         },
@@ -11396,6 +11396,18 @@
         "subtitle": ""
       },
       {
+        "id": "78974fcacf5eb9f6",
+        "name": "123 Dough Numbers Set 400g",
+        "url": "/0-123-Dough-Numbers-Set-400g-1257/",
+        "source_url": "https://www.dala.co.za/0-123-Dough-Numbers-Set-400g-1257",
+        "image": {
+          "remote_url": "https://www.dala.co.za/files/1257_Mglh_t.jpg",
+          "local_path": null,
+          "alt_text": ""
+        },
+        "subtitle": ""
+      },
+      {
         "id": "70f93b3c04dd1ae3",
         "name": "Teddy Dough Kit 6 x 100g - Primary Colours",
         "url": "/0-Teddy-Dough-Kit-6-x-100g-Primary-Colours-1207/",
@@ -11414,18 +11426,6 @@
         "source_url": "https://www.dala.co.za/0-1kg-Buckets-of-Dough-Pastel-Colours-1205",
         "image": {
           "remote_url": "https://www.dala.co.za/files/1205_rKQy_t.jpg",
-          "local_path": null,
-          "alt_text": ""
-        },
-        "subtitle": ""
-      },
-      {
-        "id": "78974fcacf5eb9f6",
-        "name": "123 Dough Numbers Set 400g",
-        "url": "/0-123-Dough-Numbers-Set-400g-1257/",
-        "source_url": "https://www.dala.co.za/0-123-Dough-Numbers-Set-400g-1257",
-        "image": {
-          "remote_url": "https://www.dala.co.za/files/1257_Mglh_t.jpg",
           "local_path": null,
           "alt_text": ""
         },
@@ -11770,24 +11770,24 @@
         "subtitle": ""
       },
       {
-        "id": "7e64ec6edb0c52dd",
-        "name": "4 Piece Artist Sketch Pencils",
-        "url": "/0-4-Piece-Artist-Sketch-Pencils-1051/",
-        "source_url": "https://www.dala.co.za/0-4-Piece-Artist-Sketch-Pencils-1051",
-        "image": {
-          "remote_url": "https://www.dala.co.za/files/1051_JgHl_t.jpg",
-          "local_path": null,
-          "alt_text": ""
-        },
-        "subtitle": ""
-      },
-      {
         "id": "08e9a3d3f8187e20",
         "name": "6 Piece Artist Sketch Pencil Set",
         "url": "/0-6-Piece-Artist-Sketch-Pencil-Set-1091/",
         "source_url": "https://www.dala.co.za/0-6-Piece-Artist-Sketch-Pencil-Set-1091",
         "image": {
           "remote_url": "https://www.dala.co.za/files/1091_VfXJ_t.jpg",
+          "local_path": null,
+          "alt_text": ""
+        },
+        "subtitle": ""
+      },
+      {
+        "id": "7e64ec6edb0c52dd",
+        "name": "4 Piece Artist Sketch Pencils",
+        "url": "/0-4-Piece-Artist-Sketch-Pencils-1051/",
+        "source_url": "https://www.dala.co.za/0-4-Piece-Artist-Sketch-Pencils-1051",
+        "image": {
+          "remote_url": "https://www.dala.co.za/files/1051_JgHl_t.jpg",
           "local_path": null,
           "alt_text": ""
         },
@@ -13060,18 +13060,6 @@
         "subtitle": ""
       },
       {
-        "id": "ec138a9b95d42b98",
-        "name": "Chunky Chalk Markers",
-        "url": "/0-Chunky-Chalk-Markers-Singles-687/",
-        "source_url": "https://www.dala.co.za/0-Chunky-Chalk-Markers-Singles-687",
-        "image": {
-          "remote_url": "https://www.dala.co.za/files/687_P5w6_t.jpg",
-          "local_path": null,
-          "alt_text": ""
-        },
-        "subtitle": "Singles"
-      },
-      {
         "id": "e84881f0db70fa8b",
         "name": "Single Chalk Markers",
         "url": "/0-Single-Chalk-Markers-1248/",
@@ -13082,6 +13070,18 @@
           "alt_text": ""
         },
         "subtitle": ""
+      },
+      {
+        "id": "ec138a9b95d42b98",
+        "name": "Chunky Chalk Markers",
+        "url": "/0-Chunky-Chalk-Markers-Singles-687/",
+        "source_url": "https://www.dala.co.za/0-Chunky-Chalk-Markers-Singles-687",
+        "image": {
+          "remote_url": "https://www.dala.co.za/files/687_P5w6_t.jpg",
+          "local_path": null,
+          "alt_text": ""
+        },
+        "subtitle": "Singles"
       }
     ]
   },
@@ -20114,18 +20114,6 @@
         "subtitle": ""
       },
       {
-        "id": "707d9e9d82987c0f",
-        "name": "Clear Faceted Beads",
-        "url": "/0-Clear-Faceted-Beads-938/",
-        "source_url": "https://www.dala.co.za/0-Clear-Faceted-Beads-938",
-        "image": {
-          "remote_url": "https://www.dala.co.za/files/938_KnMB_t.jpg",
-          "local_path": null,
-          "alt_text": ""
-        },
-        "subtitle": ""
-      },
-      {
         "id": "d85df1d76bab7dad",
         "name": "INTERLOCKING PEGBOARD",
         "url": "/0-INTERLOCKING-PEGBOARD-BAP-FUPB14-1018/",
@@ -20136,6 +20124,18 @@
           "alt_text": ""
         },
         "subtitle": "BAP-FUPB14"
+      },
+      {
+        "id": "707d9e9d82987c0f",
+        "name": "Clear Faceted Beads",
+        "url": "/0-Clear-Faceted-Beads-938/",
+        "source_url": "https://www.dala.co.za/0-Clear-Faceted-Beads-938",
+        "image": {
+          "remote_url": "https://www.dala.co.za/files/938_KnMB_t.jpg",
+          "local_path": null,
+          "alt_text": ""
+        },
+        "subtitle": ""
       },
       {
         "id": "9e4f19970538820e",
@@ -22319,24 +22319,24 @@
         "subtitle": ""
       },
       {
-        "id": "5cb5a0d12229f9ed",
-        "name": "Broach Pins",
-        "url": "/0-Broach-Pins-948/",
-        "source_url": "https://www.dala.co.za/0-Broach-Pins-948",
-        "image": {
-          "remote_url": "https://www.dala.co.za/files/948_19wY_t.jpg",
-          "local_path": null,
-          "alt_text": ""
-        },
-        "subtitle": ""
-      },
-      {
         "id": "a18da280d6012bd3",
         "name": "Trigger Clasp",
         "url": "/0-Trigger-Clasp-851/",
         "source_url": "https://www.dala.co.za/0-Trigger-Clasp-851",
         "image": {
           "remote_url": "https://www.dala.co.za/files/851_9rZM_t.jpg",
+          "local_path": null,
+          "alt_text": ""
+        },
+        "subtitle": ""
+      },
+      {
+        "id": "5cb5a0d12229f9ed",
+        "name": "Broach Pins",
+        "url": "/0-Broach-Pins-948/",
+        "source_url": "https://www.dala.co.za/0-Broach-Pins-948",
+        "image": {
+          "remote_url": "https://www.dala.co.za/files/948_19wY_t.jpg",
           "local_path": null,
           "alt_text": ""
         },
@@ -44753,24 +44753,24 @@
         "subtitle": ""
       },
       {
-        "id": "5cb5a0d12229f9ed",
-        "name": "Broach Pins",
-        "url": "/0-Broach-Pins-948/",
-        "source_url": "https://www.dala.co.za/0-Broach-Pins-948",
-        "image": {
-          "remote_url": "https://www.dala.co.za/files/948_19wY_t.jpg",
-          "local_path": null,
-          "alt_text": ""
-        },
-        "subtitle": ""
-      },
-      {
         "id": "a18da280d6012bd3",
         "name": "Trigger Clasp",
         "url": "/0-Trigger-Clasp-851/",
         "source_url": "https://www.dala.co.za/0-Trigger-Clasp-851",
         "image": {
           "remote_url": "https://www.dala.co.za/files/851_9rZM_t.jpg",
+          "local_path": null,
+          "alt_text": ""
+        },
+        "subtitle": ""
+      },
+      {
+        "id": "5cb5a0d12229f9ed",
+        "name": "Broach Pins",
+        "url": "/0-Broach-Pins-948/",
+        "source_url": "https://www.dala.co.za/0-Broach-Pins-948",
+        "image": {
+          "remote_url": "https://www.dala.co.za/files/948_19wY_t.jpg",
           "local_path": null,
           "alt_text": ""
         },
@@ -62051,24 +62051,24 @@
         "subtitle": ""
       },
       {
-        "id": "614634b45dd2a724",
-        "name": "Metallic Glitter Shaker Set",
-        "url": "/0-Metallic-Glitter-Shaker-Set-1107/",
-        "source_url": "https://www.dala.co.za/0-Metallic-Glitter-Shaker-Set-1107",
-        "image": {
-          "remote_url": "https://www.dala.co.za/files/1107_yxf0_t.jpg",
-          "local_path": null,
-          "alt_text": ""
-        },
-        "subtitle": ""
-      },
-      {
         "id": "5a15bbdfffa37bdc",
         "name": "Standard Glitter Shaker Set",
         "url": "/0-Standard-Glitter-Shaker-Set-1108/",
         "source_url": "https://www.dala.co.za/0-Standard-Glitter-Shaker-Set-1108",
         "image": {
           "remote_url": "https://www.dala.co.za/files/1108_mmNG_t.jpg",
+          "local_path": null,
+          "alt_text": ""
+        },
+        "subtitle": ""
+      },
+      {
+        "id": "614634b45dd2a724",
+        "name": "Metallic Glitter Shaker Set",
+        "url": "/0-Metallic-Glitter-Shaker-Set-1107/",
+        "source_url": "https://www.dala.co.za/0-Metallic-Glitter-Shaker-Set-1107",
+        "image": {
+          "remote_url": "https://www.dala.co.za/files/1107_yxf0_t.jpg",
           "local_path": null,
           "alt_text": ""
         },
