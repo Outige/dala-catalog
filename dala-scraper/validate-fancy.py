@@ -1,4 +1,4 @@
-"""Validate generated modern pages without touching the original site."""
+"""Validate the generated Dala catalogue."""
 from __future__ import annotations
 
 import json

@@ -1,8 +1,0 @@
-{% extends 'base.html' %}
-{% block presearch %}
-{% if item.slides %}<div class="slider">{% for slide in item.slides %}<img src="{{ slide.remote_url }}" alt="{{ slide.alt_text }}"{% if not loop.first %} hidden{% endif %}>{% endfor %}</div>{% endif %}
-{% for banner in item.banners %}<section class="home-banner container">{% if banner.link %}<a href="{{ banner.link }}" target="_blank" rel="noopener noreferrer">{% endif %}<img src="{{ banner.image.remote_url }}" alt="{{ banner.image.alt_text }}">{% if banner.link %}</a>{% endif %}</section>{% endfor %}
-{% endblock %}
-{% block content %}
-{% for section in item.sections %}<section class="container content-panel home-products"><h4>{{ section.title }}</h4><div class="cards">{% for card in section.cards %}{% if card.url in available %}{% include 'components/card.html' %}{% endif %}{% endfor %}</div></section>{% endfor %}
-{% endblock %}

@@ -10,7 +10,7 @@ This brief is authoritative for the new presentation layer. Read the repository'
 
 - Visually engaging, image-led homepage and restrained, highly usable catalogue pages.
 - All existing product records remain discoverable, with original product photographs and copy preserved.
-- Modern and original builds coexist independently.
+- The modern catalogue is the sole static website output.
 - Entire site works as generated static HTML, CSS and vanilla JavaScript, including direct `file://` browsing.
 - No transactional or stockist functionality.
 - Routine content and styling changes are documented and straightforward.
@@ -33,17 +33,13 @@ This brief is authoritative for the new presentation layer. Read the repository'
 
 ## 3. Architecture and isolation (mandatory)
 
-Retain the original scraper, existing data contracts and faithful reconstruction. Add a completely separate Python entry point named exactly `build-fancy.py`.
+Retain the scraper and existing data contracts. Build the catalogue with `build-fancy.py`.
 
 ```text
  dala-scraper/
  ├── data/                       # Existing shared source JSON; read only for modern build
  ├── scraper/                    # Existing scraper, unchanged
- ├── build.py                    # Existing faithful build, unchanged
- ├── templates/                  # Existing templates, unchanged
- ├── static/                     # Existing assets, unchanged
- ├── dist/                       # Original output, untouched by modern build
- ├── build-fancy.py              # New independent builder
+ ├── build-fancy.py              # Catalogue builder
  ├── templates-fancy/            # Modern Jinja2 templates and components
  ├── static-fancy/
  │   ├── css/theme.css           # Design tokens
@@ -56,19 +52,18 @@ Retain the original scraper, existing data contracts and faithful reconstruction
  │   ├── new-products.json
  │   └── site-fancy.json
  ├── dist-fancy/                 # Generated modern output
- ├── reports/fancy-build.json    # Separate modern build diagnostics
- ├── validate-fancy.py           # Recommended independent validation entry point
+ ├── reports/fancy-build.json    # Catalogue build diagnostics
+ ├── validate-fancy.py           # Catalogue validation entry point
  └── README-FANCY.md             # Required maintenance guide
 ```
 
-The directory structure is the recommended implementation convention; keep configuration filenames and build/output separation as specified. New Python code may use standard-library imports and the existing Jinja2 dependency; do not introduce new dependencies. Use paths relative to the script location, not the working directory. Do not change original build semantics, templates, CSS, JS, JSON or generated output. Never write generated modern HTML back into source templates. Rebuilding fancy may replace only `dist-fancy/`; guard destructive operations against unexpected paths and validate inputs before deleting a previous output. Use a temporary output directory if practical. Do not access restricted files, including `private/`, nested private folders, `data/confidential/`, `.env`, `*.key`, `*.pem`, or spreadsheet/CSV pricing data. Never use BTS EXCL, DIST EXCL or currency columns.
+The directory structure is the recommended implementation convention; keep configuration filenames and the catalogue output path as specified. New Python code may use standard-library imports and the existing Jinja2 dependency; do not introduce new dependencies. Use paths relative to the script location, not the working directory. Keep the scraped JSON independent of the presentation layer. Never write generated modern HTML back into source templates. Rebuilding fancy may replace only `dist-fancy/`; guard destructive operations against unexpected paths and validate inputs before deleting a previous output. Use a temporary output directory if practical. Do not access restricted files, including `private/`, nested private folders, `data/confidential/`, `.env`, `*.key`, `*.pem`, or spreadsheet/CSV pricing data. Never use BTS EXCL, DIST EXCL or currency columns.
 
 Use Jinja2 at build time, semantic HTML and vanilla CSS/JS at runtime. No React, Vue, Next.js, npm bundler, API, application server, service worker dependency or external runtime library. A basic static HTTP server is optional for preview only. Do not rely on fetch/XHR of local JSON, ES modules requiring HTTP, absolute root-relative navigation, or history routing that requires a server. Embed appropriately escaped data or emit ordinary local JS data files loaded by classic script tags. Escape `<` and other script-sensitive characters when serializing JSON into HTML; never interpolate untrusted content into `innerHTML`. Use relative paths including `index.html` where required for direct filesystem navigation. Use query parameters for browse state and search, not server endpoints. Remote product assets remain remote, so internet access may still be required to display them; static does not mean offline.
 
 Commands:
 
 ```bash
-python build.py
 python build-fancy.py
 python validate-fancy.py
 python -m http.server 8000 --directory dist-fancy
@@ -90,7 +85,7 @@ Inspect these source files (documented in `project-context.md`):
 
 Historical build report cited 799 products, 424 categories and 116 projects; these are not freshly verified counts. Derive actual counts from the current dataset. Do not hardcode them or assume all records have images/descriptions. Preserve product IDs, names, wording, codes, image URLs, gallery order and valid relationships. Do not rewrite copy, fabricate variants or enhance photographs. Render rich content only after checking that it is safe and does not embed excluded navigation, scripts, forms, pricing or irrelevant download controls. Preserve meaningful formatting and table values. Report missing fields rather than inventing facts.
 
-Use a modern route map based on stable product IDs or existing stable slugs, resolving collisions deterministically. Rebuild all internal links to target generated fancy pages. No dependence on original `dist/`. Avoid linking to excluded DIY or general download pages. External image and catalogue URLs are allowed. Log unresolved content links and omit or render as plain text where necessary rather than sending users to irrelevant fallback pages.
+Use a modern route map based on stable product IDs or existing stable slugs, resolving collisions deterministically. Rebuild all internal links to target generated fancy pages. Avoid linking to excluded DIY or general download pages. External image and catalogue URLs are allowed. Log unresolved content links and omit or render as plain text where necessary rather than sending users to irrelevant fallback pages.
 
 ## 5. Visual design
 
@@ -214,7 +209,7 @@ Header and footer are shared layout rather than editable merchandising sections.
 
 Write a practical guide for someone modifying the website without an AI. For each task give exact file paths, field names, before/after examples, valid ID/path formats, and any necessary rebuild commands. Cover:
 
-1. Building and previewing original vs modern sites, outputs and differences.
+1. Building and previewing the catalogue and locating its output.
 2. Replacing hero, secondary banner and category images, including where to put files and suggested aspect ratios.
 3. Reordering, enabling/disabling or editing homepage sections.
 4. Featuring products and marking products as new; how to find real product IDs in `products.json`.
@@ -237,17 +232,16 @@ Reserve image dimensions or aspect ratios to prevent layout shifts; lazy-load no
 
 ## 14. Implementation sequence
 
-1. Inspect repository instructions, data structure, source image reference if provided, original build and validation behavior. Record baseline counts and limitations. Do not perform unnecessary network crawl.
+1. Inspect repository instructions, data structure, source image reference if provided, catalogue build and validation behavior. Record baseline counts and limitations. Do not perform unnecessary network crawl.
 2. Create isolated fancy configuration, taxonomy mapping and route generation. Validate all data contracts and product coverage.
 3. Build shared templates, design tokens, header, navigation and product card. Implement homepage placeholders and sections.
 4. Build listings, product detail pages, contact/company pages and catalogue link. Ensure real relative links and safe content rendering.
 5. Implement client-side search, filters, sort, Load more, responsive navigation, gallery and state restoration.
-6. Generate separate modern output, run validation and browser tests where tooling permits. Correct defects; do not claim tests that were not run.
+6. Generate the catalogue output, run validation and browser tests where tooling permits. Correct defects; do not claim tests that were not run.
 7. Deliver maintenance README, build report and short implementation summary identifying unresolved content/configuration issues.
 
 ## 15. Acceptance checklist
 
-- [ ] `python build.py` retains original functionality; modern changes do not alter its code, source data, templates, assets or output.
 - [ ] `python build-fancy.py` independently generates `dist-fancy/` and can be rerun safely.
 - [ ] All valid source product IDs have a modern detail page and appear in All Products exactly once; no DIY project records are included.
 - [ ] Simplified categories have valid mappings, no silently dropped products and a report of unmapped records.

@@ -1,25 +1,25 @@
 # dala-scraper project context
 
-Last reviewed: 2026-12-04. This describes the checked-in implementation and available local artifacts; the live website was not checked. Paths below are relative to `dala-scraper/`.
+Last updated: 2026-12-21. This describes the checked-in implementation and available local artifacts; the live website was not checked. Paths below are relative to `dala-scraper/`.
 
 ## Purpose and architecture
 
-Reconstruct the public Dala website (`https://www.dala.co.za`) as a static website. The pipeline separates source HTML, structured content, and presentation:
+Build the modern static Dala product catalogue from content scraped from `https://www.dala.co.za`. The pipeline separates source HTML, structured content, and presentation:
 
 ```text
 Public HTML -> scrape.py / scraper/core.py -> cache/ + data/*.json
-data/*.json + templates/ + static/ -> build.py -> dist/
-data/*.json + dist/ -> validate.py -> reports/validation.json
+data/*.json + config-fancy/ + templates-fancy/ + static-fancy/ -> build-fancy.py -> dist-fancy/
+data/*.json + dist-fancy/ -> validate-fancy.py -> reports/fancy-validation.json
 ```
 
-The output has no application server, database, CMS, analytics, or working submission backend. Images and downloadable documents remain remote; this is not a fully offline archive. Internal HTML navigation and product search support both direct `file://` browsing and HTTP serving.
+The output has no application server, database, CMS, analytics, or working submission backend. Images may be packaged from the local cache or reference remote URLs. Internal HTML navigation and product search support both direct `file://` browsing and HTTP serving.
 
 ## Rules for future AI work
 
 - Follow the parent `AGENTS.md`. Never access `private/`, any nested `private/`, `data/confidential/`, `.env`, `*.key`, or `*.pem`.
 - Never read spreadsheet/CSV pricing, including `BTS EXCL`, `DIST EXCL`, or currency columns.
 - New Python work must use standard-library imports; network-dependent pip installation is blocked. The existing application already imports third-party packages: requests, Beautiful Soup, Jinja2, and urllib3. Do not mistake that existing dependency set for permission to add dependencies.
-- Edit source templates/styles/scripts, not generated HTML. A build deletes and recreates `dist/`.
+- Edit source templates/styles/scripts, not generated HTML. A build regenerates `dist-fancy/`.
 - Keep scraped content independent of presentation. Preserve original content and spelling where possible.
 
 ## Project layout
@@ -29,24 +29,18 @@ The output has no application server, database, CMS, analytics, or working submi
 | `scrape.py` | CLI argument parsing; invokes `Crawler.run()` and prints the scrape summary. Executes at import time. |
 | `scraper/core.py` | URL filtering, HTTP/cache handling, crawling, HTML extraction, relationship repair, JSON/report generation. |
 | `scraper/__init__.py` | Package marker. |
-| `build.py` | Loads JSON, renders Jinja2 templates, rewrites local URLs, embeds search data, replaces `dist/`. |
-| `validate.py` | Audits content relationships and generated links; writes validation report. |
-| `templates/base.html` | Shared header/navigation/search strip/footer and CSS/JS references. |
-| `templates/home.html` | Hero images, banners, featured product sections. |
-| `templates/product_index.html` | Top-level category image links. |
-| `templates/category.html` | Both product and DIY categories: parent link, child filters, listing cards, search. |
-| `templates/detail.html` | Product gallery, breadcrumbs, code, summary, enquiry link, tabs, files. |
-| `templates/project.html` | DIY gallery and first instructions tab. |
-| `templates/page.html` | Informational HTML, with homepage hero images. |
-| `templates/search.html` | Search results container populated by JavaScript. |
-| `templates/components/card.html` | Shared listing card. |
-| `static/css/site.css` | All site styling, including successive overrides and mobile layout adjustments. |
-| `static/js/site.js` | Navigation toggle, product tabs, browser-local search. |
+| `build-fancy.py` | Loads JSON and configuration, maps categories, renders Jinja2 templates, generates search data and replaces `dist-fancy/`. |
+| `validate-fancy.py` | Audits generated pages, local links and product coverage. |
+| `templates-fancy/` | Shared layout, homepage, listings, product details, informational pages and product cards. |
+| `config-fancy/` | Category mappings, homepage sections, curated new products and site settings. |
+| `static-fancy/css/` | Design tokens, responsive layouts and component styles. |
+| `static-fancy/js/site.js` | Mobile navigation, product galleries, search, filtering and sorting. |
+| `static-fancy/images/` | Catalogue artwork and local image assets. |
+| `product_images.py` | Persistent source image cache and image packaging modes. |
 | `data/` | Generated structured JSON consumed by the builder. |
 | `cache/html/`, `cache/manifest.json` | Expected raw HTML cache and resumable crawl state; `cache/` was absent at review. |
 | `reports/` | Generated reports plus `visual-comparison.md` and screenshot pairs. |
-| `dist/` | Generated publishable website. |
-| `dist2/`, `dist.zip` | Additional output artifacts present locally; no active pipeline code reads or updates these. Their provenance was not verified. |
+| `dist-fancy/` | Generated publishable website used by the GitHub Pages workflow. |
 | `.venv/`, `requirements.txt` | Local environment and declared existing dependencies. |
 | `README.md` | Usage and historical crawl notes. |
 
@@ -86,19 +80,15 @@ Cards contain `id`, `name`, `url`, `source_url`, `image`, `subtitle`. Tabs conta
 
 `extract_all()` catches per-page extraction exceptions and reports them while continuing. It repairs Dala-host legacy links with numeric `id` query parameters to matching detail routes; unresolved Dala-host links in these fragments fall back to `/Products/`. It propagates DIY category types through parent relationships and reclassifies listed DIY items as projects. Related products are matched by exact case-insensitive names in related-tab paragraphs/list items.
 
-Rich-text extraction removes scripts/styles, event-handler attributes and selected spreadsheet metadata; converts forms to disabled static markup; normalizes remote assets and local page links. It is a targeted transformation for the known source HTML, not a general-purpose untrusted-HTML sanitizer. Templates render extracted fragments with `|safe`.
+Rich-text extraction removes scripts/styles, event-handler attributes and selected spreadsheet metadata; converts forms to disabled static markup; normalizes remote assets and local page links. It is a targeted transformation for the known source HTML, not a general-purpose untrusted-HTML sanitizer. The catalogue builder sanitizes extracted fragments again before rendering them.
 
 ## Build and browser behavior
 
-`build.py` requires at least one content record, then recreates `dist/`, copies CSS/JS, renders every record and an additional search page, and writes `reports/build.json`. Missing JSON files default to empty values; the builder does not require a complete crawl.
+`build-fancy.py` reads the scraped JSON and `config-fancy/`, maps products into the curated catalogue categories and renders a static site using `templates-fancy/` and `static-fancy/`. It writes `reports/fancy-build.json` with coverage and mapping diagnostics. The output directory is `dist-fancy/`.
 
-Source route `/Something/` becomes `dist/Something/index.html`; `/` becomes `dist/index.html`. After rendering, root-relative `href`, `src`, and `action` attributes become relative filesystem-compatible paths, preserving query/fragment components. Many navigation/category/card links are displayed only when their target exists in the extracted record set. This suppresses unavailable items in listings but does not repair every possible rich-text link.
+Products have stable routes at `products/<id>/index.html`. Category and subcategory paths use configured slugs. All Products, New, search, contact and about have generated pages. Relative paths support direct filesystem browsing and HTTP hosting.
 
-Search embeds `window.DALA_SEARCH_INDEX` directly in `search/index.html`, avoiding fetch calls under `file://`. It contains products only, in extraction order, with name, relative URL, first gallery image and first 240 description characters. Search is a case-insensitive substring match over name plus that description excerpt. There is no ranking, tokenization, code search, pagination, or DIY search. Empty queries show no results/message.
-
-JavaScript also toggles mobile navigation and active product tabs. Hero templates hide every slide after the first; there is no slideshow rotation logic. Gallery links open remote images in a new tab. Enquiry links go to the local contact page. Newsletter fields are disabled; extracted contact forms are static and disabled. Project detail renders the first tab only.
-
-Styling recreates the black background, red controls/headings, image cards and white content panels. CSS has many later overrides, including mobile overflow/layout behavior; inspect the full cascade before changing an earlier rule. Historical screenshot comparisons cover desktop 1440×900 and mobile 390×844.
+The browser loads product search data from `data/search-index.js`. The shared script handles search, filters, sorting, incremental loading and gallery selection. The design is configured by `static-fancy/css/theme.css` and `static-fancy/css/site.css`. See [README-FANCY.md](README-FANCY.md) for maintenance and image packaging details.
 
 ## Commands and verification
 
@@ -108,28 +98,27 @@ Use an existing environment with the declared dependencies. The README's pip set
 python scrape.py --reprocess-cache        # Requires existing manifest and HTML cache
 python scrape.py --limit 100              # Network crawl; saves remaining queue
 python scrape.py --refresh https://www.dala.co.za/Products
-python build.py                          # Deletes/recreates dist/
-python validate.py                       # Writes reports/validation.json
-python -m http.server 8000 --directory dist
+python build-fancy.py                    # Regenerates dist-fancy/
+python validate-fancy.py                 # Writes reports/fancy-validation.json
+python -m http.server 8000 --directory dist-fancy
 ```
 
 Add `--insecure` only if needed for an observed certificate failure. The README records a historical invalid certificate; its present state is unverified. Other crawl flags: `--delay`, `--timeout`, `--retries`.
 
-Validation reports missing discovered routes, duplicate product IDs, missing descriptions/images, invalid category relationships, unexpected structures, extraction warnings, broken local anchors, live Dala page anchors, and root-relative image references. Exit status is nonzero only for broken local links, live internal links, root-relative image references, or missing homepage/product index. Other report findings do not fail the command. Validation does not fetch remote assets, establish visual parity, or prove all findings are absent just because exit status is zero. There is no dedicated test suite among the inspected project source files.
+Validation checks local references, page structure, required routes, product detail coverage and All Products membership. A nonzero exit indicates hard validation failures. Inspect `reports/fancy-validation.json` for warnings and historical source data issues as well.
 
 ## Available evidence and limitations
 
-- Existing `reports/build.json` records 1,349 generated pages, 799 products, 424 categories, 116 projects, and both homepage/product index present. These are saved build results, not a fresh verification.
-- README historically reports 1,367 discovered URLs, 19 product URLs returning HTTP 500, and an Art Sand Sheets product without a description. These claims were not rechecked against the live site.
-- `reports/scrape.json`, `reports/validation.json`, and `cache/` were absent at review. The README references reports that are not currently available here. Do not infer a clean validation or resumable crawl from the README alone.
-- Remote images depend on the source server and browser TLS handling. No source assets are downloaded by the crawler.
-- No crawl, rebuild, or validation was run for this documentation update; generated output and existing datasets were left untouched.
+- The historical crawl reported 1,367 discovered URLs, 19 product URLs returning HTTP 500, and an Art Sand Sheets product without a description. These claims have not been rechecked against the live site.
+- Cache availability varies across checkouts. Builds use the checked-in JSON and can package available cached images without downloading them.
+- Remote images and catalogue availability depend on the source servers and browser TLS handling.
+- The old reconstruction screenshots are retained as historical comparison material.
 
 ## Where to make changes
 
 - Crawl scope, retries, caching, or extraction: `scraper/core.py`; CLI options also need `scrape.py` updates.
 - New record fields: extraction first, then JSON consumers/templates/search/validation as applicable. Reprocess only when a valid cache is available.
-- Layout/content rendering: relevant template plus `static/css/site.css`; rebuild afterward.
-- Browser interaction/search matching: `static/js/site.js`; search-index contents are assembled in `build.py`.
-- Route/file compatibility: `canonical()` / `local_url()` in core and `relative_target()` / `file_ready_html()` in build; validate direct-file navigation after changes.
-- Verification changes: `validate.py`; remember report findings and process failure conditions are separate.
+- Layout/content rendering: relevant template in `templates-fancy/` and CSS in `static-fancy/css/`; rebuild afterward.
+- Browser interaction/search matching: `static-fancy/js/site.js`; search-index contents are assembled in `build-fancy.py`.
+- Route/file compatibility: `canonical()` / `local_url()` in core and generated routes in `build-fancy.py`; validate direct-file navigation after changes.
+- Verification changes: `validate-fancy.py`; remember report findings and process failure conditions are separate.

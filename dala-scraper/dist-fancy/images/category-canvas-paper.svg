@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
+  <rect width="400" height="320" fill="#dedbd1"/>
+  <path d="M0 258h400v62H0z" fill="#fffaf0" opacity=".34"/>
+  <rect x="91" y="53" width="215" height="184" fill="#a67d5d"/><rect x="105" y="67" width="187" height="156" fill="#f8f5ec"/><path d="M132 170c39-54 57-57 85-18 20 28 39 28 61-16" fill="none" stroke="#c08b67" stroke-width="24" stroke-linecap="round"/><circle cx="237" cy="107" r="23" fill="#e4bd5d"/><path d="M76 243h244" stroke="#6f665e" stroke-width="8" stroke-linecap="round"/>
+  <text x="24" y="286" fill="#26302f" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">CANVAS &amp; PAPER</text>
+  <path d="M24 34h47" stroke="#c08b67" stroke-width="5" stroke-linecap="round"/>
+</svg>

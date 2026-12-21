@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
+  <rect width="400" height="320" fill="#e2d9c5"/>
+  <path d="M0 258h400v62H0z" fill="#fffaf0" opacity=".34"/>
+  <rect x="89" y="70" width="112" height="112" rx="9" fill="#d7775c"/><rect x="206" y="111" width="112" height="112" rx="9" fill="#5b9293"/><circle cx="145" cy="126" r="24" fill="#f4e7cb"/><path d="M236 141h52v52h-52z" fill="#f4e7cb"/><circle cx="109" cy="218" r="21" fill="#d6ac5e"/>
+  <text x="24" y="286" fill="#26302f" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">KIDS &amp; KITS</text>
+  <path d="M24 34h47" stroke="#d7775c" stroke-width="5" stroke-linecap="round"/>
+</svg>

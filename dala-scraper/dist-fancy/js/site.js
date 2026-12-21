@@ -6,13 +6,23 @@
   const byId = new Map(rows.map((row, index) => [row.id, { ...row, index }]));
   const root = document.body.dataset.root || "";
   const productUrl = row => root + row.route;
+  const productImageUrl = value => value && !/^https?:\/\//i.test(value) ? root + value : value;
   const normalize = value => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
   const searchUrl = query => root + "search/index.html?q=" + encodeURIComponent(query);
   const params = () => new URLSearchParams(location.search);
 
+  function tryRemoteImage(image) {
+    const remote = image.dataset.remoteSrc;
+    if (!remote || image.src === remote) return false;
+    image.removeAttribute("data-remote-src");
+    image.src = remote;
+    return true;
+  }
+
   function watchCardImage(image) {
     const fail = () => {
       if (!image.isConnected) return;
+      if (tryRemoteImage(image)) return;
       const missing = document.createElement("span");
       missing.className = "image-missing";
       missing.setAttribute("role", "img");
@@ -20,7 +30,7 @@
       missing.textContent = "Image unavailable";
       image.replaceWith(missing);
     };
-    image.addEventListener("error", fail, { once: true });
+    image.addEventListener("error", fail);
     if (image.complete && image.naturalWidth === 0) fail();
   }
 
@@ -28,14 +38,15 @@
     const logo = document.querySelector(".brand img");
     if (logo) {
       const fail = () => {
+        if (tryRemoteImage(logo)) return;
         logo.hidden = true;
         const word = document.querySelector(".brand-word");
         if (word) word.hidden = false;
       };
-      logo.addEventListener("error", fail, { once: true });
+      logo.addEventListener("error", fail);
       if (logo.complete && logo.naturalWidth === 0) fail();
     }
-    for (const image of document.querySelectorAll(".product-card__image img")) watchCardImage(image);
+    for (const image of document.querySelectorAll(".product-card__image img, .gallery-thumb img, .rich-content img")) watchCardImage(image);
   }
 
   function search(query) {
@@ -150,7 +161,8 @@
         link.setAttribute("role", "option");
         if (row.image) {
           const img = document.createElement("img");
-          img.src = row.image;
+          img.src = productImageUrl(row.image);
+          img.dataset.remoteSrc = row.remote_image || "";
           img.alt = "";
           img.loading = "lazy";
           link.append(img);
@@ -164,6 +176,8 @@
         name.textContent = row.name;
         link.append(name);
         panel.append(link);
+        const suggestionImage = link.querySelector("img");
+        if (suggestionImage) watchCardImage(suggestionImage);
       }
       const all = document.createElement("a");
       all.className = "suggestion suggestion--all";
@@ -210,7 +224,8 @@
     imageBox.className = "product-card__image";
     if (row.image) {
       const image = document.createElement("img");
-      image.src = row.image;
+      image.src = productImageUrl(row.image);
+      image.dataset.remoteSrc = row.remote_image || "";
       image.alt = row.name;
       image.loading = "lazy";
       image.decoding = "async";
@@ -343,13 +358,18 @@
     missing.textContent = "Image unavailable";
     missing.hidden = true;
     main.parentElement.append(missing);
-    const fail = () => { main.hidden = true; missing.hidden = false; };
+    const fail = () => {
+      if (tryRemoteImage(main)) return;
+      main.hidden = true;
+      missing.hidden = false;
+    };
     main.addEventListener("error", fail);
     if (main.complete && main.naturalWidth === 0) fail();
     for (const button of document.querySelectorAll(".gallery-thumb")) {
       button.addEventListener("click", () => {
         main.hidden = false;
         missing.hidden = true;
+        main.dataset.remoteSrc = button.dataset.galleryRemote || "";
         main.src = button.dataset.gallerySrc;
         main.alt = button.dataset.galleryAlt;
         for (const thumb of document.querySelectorAll(".gallery-thumb")) {

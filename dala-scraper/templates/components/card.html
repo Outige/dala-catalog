@@ -1,6 +1,0 @@
-<article class="card">
-  <a class="card-image" href="{{ card.url }}">{% if card.image %}<img src="{{ product_image(card.id, card.image.remote_url) }}" alt="{{ card.image.alt_text or card.name }}" loading="lazy">{% endif %}</a>
-  <h6><a href="{{ card.url }}">{{ card.name }}</a></h6>
-  <div class="card-subtitle">{{ card.subtitle or '' }}</div>
-  <div class="card-action"><a href="{{ card.url }}" class="btn btn-listing">View</a></div>
-</article>

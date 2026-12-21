@@ -1,6 +1,6 @@
 # Modern Dala catalogue
 
-The modern catalogue is generated from the existing scraped JSON. It has its own builder, templates, configuration, assets, output and reports. The original reconstruction still uses `build.py`, `templates/`, `static/` and `dist/`.
+The modern catalogue is generated from the existing scraped JSON. It is the static website produced by this project, with its builder, templates, configuration, assets, output and reports.
 
 ## Build and preview
 
@@ -12,7 +12,7 @@ python3 validate-fancy.py
 python3 -m http.server 8000 --directory dist-fancy
 ```
 
-Open `dist-fancy/index.html` directly for `file://` browsing, or `http://localhost:8000/` for a server preview. The original site is built separately with `python3 build.py` and appears in `dist/`. The modern build only replaces `dist-fancy/`. Its report is `reports/fancy-build.json`; validation writes `reports/fancy-validation.json`.
+Open `dist-fancy/index.html` directly for `file://` browsing, or `http://localhost:8000/` for a server preview. The build replaces `dist-fancy/`, which GitHub Pages publishes. Its report is `reports/fancy-build.json`; validation writes `reports/fancy-validation.json`.
 
 Scraped images are cached persistently in `cache/product-images/`. Cache missing images with `python3 scrape.py --cache-images --insecure` (omit `--insecure` when the certificate works), then rebuild. Builds never download images. `build-fancy.py` accepts `--image-mode primary-local` (the default: package main product images only), `--image-mode remote-only` (all scraped images stay remote), and `--image-mode all-local` (package all cached product-gallery and other source images). Missing cache entries stay remote and are reported. Packaged images keep their remote URL as a browser fallback. No production deployment is part of this build.
 
@@ -94,7 +94,7 @@ Change palette, typography, spacing, maximum width, gutter, card image aspect ra
 
 ## Incorporate newly scraped products
 
-Use the existing scraper workflow only when a fresh crawl is needed, then rebuild both sites as required:
+Use the existing scraper workflow only when a fresh crawl is needed, then rebuild the catalogue:
 
 ```bash
 python3 scrape.py --insecure
@@ -102,7 +102,7 @@ python3 build-fancy.py
 python3 validate-fancy.py
 ```
 
-Use `--insecure` only if the source certificate actually requires it. `python3 scrape.py --reprocess-cache` requires a valid `cache/manifest.json` and cached HTML; without them it can empty the generated JSON. Check the cache before using that option. After any scrape, inspect the mapping report for unmapped products and invalid source IDs, review New/featured curation, and check newly generated detail pages. The modern builder never changes `data/`, the scraper or the original output.
+Use `--insecure` only if the source certificate actually requires it. `python3 scrape.py --reprocess-cache` requires a valid `cache/manifest.json` and cached HTML; without them it can empty the generated JSON. Check the cache before using that option. After any scrape, inspect the mapping report for unmapped products and invalid source IDs, review New/featured curation, and check newly generated detail pages. The builder reads `data/` as source input.
 
 ## Validate and troubleshoot
 
