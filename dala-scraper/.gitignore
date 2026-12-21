@@ -1,7 +1,0 @@
-.venv/
-__pycache__/
-cache/
-dist*
-*-reference.html
-*-reference.css
-reports/*.json

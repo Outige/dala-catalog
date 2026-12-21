@@ -1,0 +1,369 @@
+(() => {
+  "use strict";
+
+  const rows = Array.isArray(window.DALA_SEARCH_INDEX) ? window.DALA_SEARCH_INDEX : [];
+  const taxonomy = Array.isArray(window.DALA_CATEGORIES) ? window.DALA_CATEGORIES : [];
+  const byId = new Map(rows.map((row, index) => [row.id, { ...row, index }]));
+  const root = document.body.dataset.root || "";
+  const productUrl = row => root + row.route;
+  const normalize = value => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
+  const searchUrl = query => root + "search/index.html?q=" + encodeURIComponent(query);
+  const params = () => new URLSearchParams(location.search);
+
+  function watchCardImage(image) {
+    const fail = () => {
+      if (!image.isConnected) return;
+      const missing = document.createElement("span");
+      missing.className = "image-missing";
+      missing.setAttribute("role", "img");
+      missing.setAttribute("aria-label", "Image unavailable");
+      missing.textContent = "Image unavailable";
+      image.replaceWith(missing);
+    };
+    image.addEventListener("error", fail, { once: true });
+    if (image.complete && image.naturalWidth === 0) fail();
+  }
+
+  function setupImageFallbacks() {
+    const logo = document.querySelector(".brand img");
+    if (logo) {
+      const fail = () => {
+        logo.hidden = true;
+        const word = document.querySelector(".brand-word");
+        if (word) word.hidden = false;
+      };
+      logo.addEventListener("error", fail, { once: true });
+      if (logo.complete && logo.naturalWidth === 0) fail();
+    }
+    for (const image of document.querySelectorAll(".product-card__image img")) watchCardImage(image);
+  }
+
+  function search(query) {
+    const clean = normalize(query);
+    if (!clean) return [];
+    const tokens = clean.split(" ").filter(Boolean);
+    const found = [];
+    for (const row of rows) {
+      const name = normalize(row.name);
+      const codes = (row.codes || []).map(normalize);
+      const cats = normalize((row.category_names || []).join(" "));
+      const description = normalize(row.description);
+      let score = 0;
+      let matched = true;
+      for (const token of tokens) {
+        let part = Infinity;
+        if (codes.includes(token) || name === token) part = 0;
+        else if (name.startsWith(token) || codes.some(code => code.startsWith(token))) part = 1;
+        else if (name.includes(token) || codes.some(code => code.includes(token))) part = 2;
+        else if (cats.includes(token)) part = 3;
+        else if (description.includes(token)) part = 4;
+        if (!Number.isFinite(part)) { matched = false; break; }
+        score += part;
+      }
+      if (matched) {
+        if (codes.includes(clean) || name === clean) score -= 10;
+        found.push({ row, score });
+      }
+    }
+    found.sort((a, b) => a.score - b.score || a.row.index - b.row.index);
+    return found.map(item => item.row);
+  }
+
+  function setQuery(values, push = true) {
+    const next = new URL(location.href);
+    for (const [key, value] of Object.entries(values)) {
+      if (value === null || value === "" || value === undefined) next.searchParams.delete(key);
+      else next.searchParams.set(key, String(value));
+    }
+    try {
+      history[push ? "pushState" : "replaceState"]({ scrollY: window.scrollY }, "", next.href);
+      window.dispatchEvent(new Event("dala:querychange"));
+    } catch (_) {
+      location.href = next.href;
+    }
+  }
+
+  function setupNavigation() {
+    const menu = document.querySelector(".menu-toggle");
+    const nav = document.querySelector(".primary-nav");
+    const category = document.querySelector(".category-toggle");
+    const panel = document.querySelector(".category-menu");
+    if (!menu || !nav || !category || !panel) return;
+    const closeCategory = () => { panel.hidden = true; category.setAttribute("aria-expanded", "false"); };
+    const closeMenu = () => { nav.classList.remove("is-open"); menu.setAttribute("aria-expanded", "false"); closeCategory(); };
+    menu.addEventListener("click", () => {
+      const opened = nav.classList.toggle("is-open");
+      menu.setAttribute("aria-expanded", String(opened));
+      if (!opened) closeCategory();
+    });
+    category.addEventListener("click", () => {
+      panel.hidden = !panel.hidden;
+      category.setAttribute("aria-expanded", String(!panel.hidden));
+    });
+    document.addEventListener("click", event => {
+      if (!event.target.closest(".nav-category")) closeCategory();
+      if (matchMedia("(max-width: 1050px)").matches && !event.target.closest(".site-header")) closeMenu();
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && (!panel.hidden || nav.classList.contains("is-open"))) {
+        closeMenu();
+        category.focus();
+      }
+    });
+    addEventListener("resize", () => { if (innerWidth > 1050) nav.classList.remove("is-open"); });
+  }
+
+  function setupSearch() {
+    const form = document.querySelector(".site-search");
+    const input = document.querySelector("#site-search-input");
+    const panel = document.querySelector("#search-suggestions");
+    if (!form || !input || !panel) return;
+    if (document.body.dataset.page === "search") input.value = params().get("q") || "";
+    let active = -1;
+    let timer;
+    const options = () => [...panel.querySelectorAll("a")];
+    const close = () => {
+      panel.hidden = true;
+      panel.replaceChildren();
+      active = -1;
+      input.setAttribute("aria-expanded", "false");
+      input.removeAttribute("aria-activedescendant");
+    };
+    const select = index => {
+      const links = options();
+      active = Math.max(-1, Math.min(index, links.length - 1));
+      links.forEach((link, i) => link.classList.toggle("is-active", i === active));
+      if (active >= 0) {
+        input.setAttribute("aria-activedescendant", links[active].id);
+        links[active].scrollIntoView({ block: "nearest" });
+      } else input.removeAttribute("aria-activedescendant");
+    };
+    const show = () => {
+      const query = input.value.trim();
+      close();
+      if (!query) return;
+      for (const row of search(query).slice(0, 7)) {
+        const link = document.createElement("a");
+        link.className = "suggestion";
+        link.href = productUrl(row);
+        link.id = "suggestion-" + panel.children.length;
+        link.setAttribute("role", "option");
+        if (row.image) {
+          const img = document.createElement("img");
+          img.src = row.image;
+          img.alt = "";
+          img.loading = "lazy";
+          link.append(img);
+        } else {
+          const placeholder = document.createElement("span");
+          placeholder.className = "suggestion__placeholder";
+          placeholder.textContent = "No image";
+          link.append(placeholder);
+        }
+        const name = document.createElement("span");
+        name.textContent = row.name;
+        link.append(name);
+        panel.append(link);
+      }
+      const all = document.createElement("a");
+      all.className = "suggestion suggestion--all";
+      all.id = "suggestion-" + panel.children.length;
+      all.href = searchUrl(query);
+      all.setAttribute("role", "option");
+      all.textContent = "See all search results";
+      panel.append(all);
+      panel.hidden = false;
+      input.setAttribute("aria-expanded", "true");
+    };
+    input.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(show, 120); });
+    input.addEventListener("focus", () => { if (input.value.trim()) show(); });
+    input.addEventListener("keydown", event => {
+      if (event.key === "Escape") { close(); return; }
+      if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+        if (panel.hidden) show();
+        const links = options();
+        if (links.length) {
+          event.preventDefault();
+          select(event.key === "ArrowDown" ? (active + 1) % links.length : (active - 1 + links.length) % links.length);
+        }
+      } else if (event.key === "Enter" && active >= 0 && !panel.hidden) {
+        event.preventDefault();
+        location.href = options()[active].href;
+      }
+    });
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      const query = input.value.trim();
+      close();
+      location.href = searchUrl(query);
+    });
+    document.addEventListener("click", event => { if (!form.contains(event.target)) close(); });
+    document.addEventListener("keydown", event => { if (event.key === "Escape") close(); });
+  }
+
+  function createCard(row) {
+    const link = document.createElement("a");
+    link.className = "product-card";
+    link.href = productUrl(row);
+    link.dataset.productId = row.id;
+    const imageBox = document.createElement("span");
+    imageBox.className = "product-card__image";
+    if (row.image) {
+      const image = document.createElement("img");
+      image.src = row.image;
+      image.alt = row.name;
+      image.loading = "lazy";
+      image.decoding = "async";
+      image.width = 360;
+      image.height = 360;
+      imageBox.append(image);
+    } else {
+      const missing = document.createElement("span");
+      missing.className = "image-missing";
+      missing.setAttribute("role", "img");
+      missing.setAttribute("aria-label", "Image unavailable");
+      missing.textContent = "Image unavailable";
+      imageBox.append(missing);
+    }
+    const name = document.createElement("span");
+    name.className = "product-card__name";
+    name.textContent = row.name;
+    link.append(imageBox, name);
+    return link;
+  }
+
+  function setupListing() {
+    const page = document.querySelector(".listing-page");
+    if (!page) return;
+    const grid = document.querySelector("#product-grid");
+    const count = document.querySelector("#matching-count");
+    const sort = document.querySelector("#sort-select");
+    const load = document.querySelector("#load-more");
+    const empty = document.querySelector("#empty-listing");
+    const searchMessage = document.querySelector("#search-message");
+    const subFilters = document.querySelector("#subcategory-filters");
+    const originalIds = JSON.parse(document.querySelector("#listing-ids").textContent);
+    const kind = page.dataset.listingKind;
+    const fixedCategory = page.dataset.activeCategory;
+    const fixedChild = page.dataset.activeChild;
+    let visible = 48;
+    let current = [];
+
+    function updateSubfilters(categoryId, selected) {
+      if (!subFilters) return;
+      subFilters.replaceChildren();
+      const category = taxonomy.find(x => x.id === categoryId);
+      if (!category || !category.children.length) { subFilters.hidden = true; return; }
+      subFilters.hidden = false;
+      const add = (label, id) => {
+        const link = document.createElement("a");
+        link.className = "filter-chip" + (selected === id ? " is-active" : "");
+        const next = new URL(location.href);
+        if (id) next.searchParams.set("sub", id);
+        else next.searchParams.delete("sub");
+        link.href = next.href;
+        link.dataset.sub = id;
+        link.textContent = label;
+        subFilters.append(link);
+      };
+      add("All " + category.name, "");
+      for (const child of category.children) add(child.name, child.id);
+    }
+
+    function render() {
+      const query = params();
+      const term = query.get("q") || "";
+      const categoryId = fixedCategory || query.get("cat") || "";
+      const childId = query.has("sub") ? (query.get("sub") === "all" ? "" : query.get("sub") || "") : fixedChild;
+      const sortValue = ["default", "az", "za"].includes(query.get("sort")) ? query.get("sort") : "default";
+      const requested = Number.parseInt(query.get("n") || "48", 10);
+      visible = Number.isFinite(requested) ? Math.max(48, Math.min(9999, requested)) : 48;
+      sort.value = sortValue;
+      const initial = kind === "search" ? search(term) : originalIds.map(id => byId.get(id)).filter(Boolean);
+      const childKey = categoryId && childId ? categoryId + "/" + childId : "";
+      const filtered = initial.filter(row => (!categoryId || row.categories.includes(categoryId))
+        && (!childKey || (row.subcategories || []).includes(childKey)));
+      if (sortValue !== "default") {
+        filtered.sort((a, b) => (sortValue === "az" ? 1 : -1) * a.name.localeCompare(b.name, undefined, { sensitivity: "base" }) || a.index - b.index);
+      }
+      current = filtered;
+      count.textContent = String(filtered.length);
+      grid.replaceChildren(...filtered.slice(0, visible).map(createCard));
+      for (const image of grid.querySelectorAll(".product-card__image img")) watchCardImage(image);
+      load.hidden = visible >= filtered.length;
+      empty.hidden = Boolean(filtered.length) || (kind === "search" && !term.trim());
+      if (kind === "search") {
+        searchMessage.hidden = Boolean(term.trim());
+        empty.textContent = term.trim() ? "No products match this search. Try a name, product code or category." : "";
+        const field = document.querySelector("#site-search-input");
+        if (field && document.activeElement !== field) field.value = term;
+      } else if (kind !== "new") {
+        empty.textContent = "No products match these filters. Choose another category.";
+      }
+      for (const chip of page.querySelectorAll("[data-category]")) chip.classList.toggle("is-active", chip.dataset.category === categoryId);
+      for (const chip of page.querySelectorAll("[data-sub]")) chip.classList.toggle("is-active", chip.dataset.sub === childId);
+      updateSubfilters(categoryId, childId);
+    }
+
+    page.addEventListener("click", event => {
+      const link = event.target.closest("a[data-category], a[data-sub]");
+      if (!link || !page.contains(link)) return;
+      event.preventDefault();
+      const values = { n: null };
+      if (link.hasAttribute("data-category")) { values.cat = link.dataset.category; values.sub = null; }
+      else values.sub = link.dataset.sub || (fixedChild ? "all" : null);
+      setQuery(values);
+    });
+    sort.addEventListener("change", () => setQuery({ sort: sort.value === "default" ? null : sort.value, n: null }));
+    load.addEventListener("click", () => setQuery({ n: Math.min(visible + 48, current.length) }, false));
+    page.addEventListener("click", event => {
+      if (!event.target.closest(".product-card")) return;
+      try {
+        sessionStorage.setItem("dala-return:" + location.pathname + location.search, String(window.scrollY));
+        history.replaceState({ scrollY: window.scrollY }, "", location.href);
+      } catch (_) { /* file browsing may deny storage */ }
+    });
+    addEventListener("dala:querychange", render);
+    addEventListener("popstate", () => { render(); requestAnimationFrame(() => scrollTo(0, history.state?.scrollY || 0)); });
+    render();
+    let y = history.state?.scrollY;
+    if (y == null) {
+      try { y = Number(sessionStorage.getItem("dala-return:" + location.pathname + location.search)); } catch (_) { /* unavailable */ }
+    }
+    if (Number.isFinite(y) && y > 0) requestAnimationFrame(() => requestAnimationFrame(() => scrollTo(0, y)));
+  }
+
+  function setupGallery() {
+    const main = document.querySelector("#gallery-main");
+    if (!main) return;
+    const missing = document.createElement("span");
+    missing.className = "image-missing";
+    missing.setAttribute("role", "img");
+    missing.setAttribute("aria-label", "Image unavailable");
+    missing.textContent = "Image unavailable";
+    missing.hidden = true;
+    main.parentElement.append(missing);
+    const fail = () => { main.hidden = true; missing.hidden = false; };
+    main.addEventListener("error", fail);
+    if (main.complete && main.naturalWidth === 0) fail();
+    for (const button of document.querySelectorAll(".gallery-thumb")) {
+      button.addEventListener("click", () => {
+        main.hidden = false;
+        missing.hidden = true;
+        main.src = button.dataset.gallerySrc;
+        main.alt = button.dataset.galleryAlt;
+        for (const thumb of document.querySelectorAll(".gallery-thumb")) {
+          const active = thumb === button;
+          thumb.classList.toggle("is-active", active);
+          thumb.setAttribute("aria-pressed", String(active));
+        }
+      });
+    }
+  }
+
+  setupNavigation();
+  setupImageFallbacks();
+  setupSearch();
+  setupListing();
+  setupGallery();
+})();

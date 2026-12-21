@@ -1,0 +1,21 @@
+:root {
+  --page: #f1f1f1;
+  --surface: #fff;
+  --ink: #171717;
+  --muted: #595959;
+  --line: #d9d9d9;
+  --focus: #1e5eb6;
+  --content: 1680px;
+  --gutter: clamp(16px, 2.7vw, 40px);
+  --font: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --radius: 6px;
+  --card-ratio: 1 / 1;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+}
