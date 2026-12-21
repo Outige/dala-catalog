@@ -1,0 +1,10 @@
+<section class="campaign-hero">
+{% render 'dala-picture', desktop: section.settings.desktop, mobile: section.settings.mobile, eager: true %}
+<div class="campaign-hero__content">
+{% if section.settings.eyebrow != blank %}<p class="eyebrow">{{ section.settings.eyebrow | escape }}</p>{% endif %}
+<h1>{{ section.settings.heading | escape }}</h1>
+{% if section.settings.link != blank %}<a class="button button--light" href="{{ section.settings.link }}">{{ section.settings.button | escape }}</a>{% endif %}
+</div></section>
+{% schema %}
+{"name":"Dala hero","settings":[{"type":"image_picker","id":"desktop","label":"Desktop image"},{"type":"image_picker","id":"mobile","label":"Mobile image"},{"type":"text","id":"eyebrow","label":"Eyebrow","default":"Dala catalogue"},{"type":"text","id":"heading","label":"Heading","default":"Explore Dala products"},{"type":"text","id":"button","label":"Button text","default":"Explore products"},{"type":"url","id":"link","label":"Button link"}],"presets":[{"name":"Dala hero"}]}
+{% endschema %}

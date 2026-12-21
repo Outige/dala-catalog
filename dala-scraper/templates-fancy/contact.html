@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-shell info-page">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ href(routes.home) }}">Home</a><span aria-hidden="true">/</span><span>Contact Us</span></nav>
+  <h1>Contact Us</h1>
+  <div class="info-grid">
+    <section><h2>Get in touch</h2>{% if contact.email %}<p><strong>Email</strong><br><a href="mailto:{{ contact.email }}">{{ contact.email }}</a></p>{% endif %}
+      {% if contact.telephone %}<p><strong>Telephone</strong><br>{% for number in contact.telephone %}{{ number }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>{% endif %}
+      {% if contact.business_hours %}<p><strong>Business hours</strong><br>{% for line in contact.business_hours %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>{% endif %}
+    </section>
+    <section>{% if contact.physical_address %}<h2>Physical address</h2><p>{% for line in contact.physical_address %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>{% endif %}
+      {% if contact.postal_address %}<h2>Postal address</h2><p>{% for line in contact.postal_address %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>{% endif %}
+    </section>
+  </div>
+</div>
+{% endblock %}

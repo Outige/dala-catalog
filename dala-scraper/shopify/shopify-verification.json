@@ -1,0 +1,53 @@
+{
+  "theme": {
+    "name": "Dala 3.0 Catalogue",
+    "id": "181927706817",
+    "role": "UNPUBLISHED",
+    "publicStorefront": "Passcode page"
+  },
+  "products": 799,
+  "variants": 3089,
+  "missingProducts": [],
+  "duplicateHandles": [],
+  "missingDescriptions": [
+    "0257fdc991477f43",
+    "798c4d320826df5e",
+    "e9a2986e6fe52679"
+  ],
+  "productsWithoutMedia": [],
+  "variantPriceStockAndPolicyExceptions": [],
+  "collectionsMatchedByMembershipAndOrder": 43,
+  "collectionsReordered": 34,
+  "collectionExceptions": [],
+  "productsInPasswordProtectedOnlineStore": 799,
+  "relatedProductLists": 696,
+  "localImagesInShopifyFiles": 3165,
+  "sourceMissingImageReferences": 9,
+  "invalidSourceBarcodesKeptInTables": 11,
+  "verifiedPreview": [
+    "Home",
+    "Collection listing",
+    "Product detail",
+    "Contact Us",
+    "Exact SKU search"
+  ],
+  "catalogueRoute": {
+    "nativeUrl": "/collections/all",
+    "previousUrlRedirect": "/collections/dala-all",
+    "exactSourceOrderVerifiedForAll799Products": true,
+    "collectionCountsMatched": 43,
+    "categoriesMenuVerifiedOnDesktopAndMobile": true,
+    "categoryGroups": 11,
+    "subcategoryLinks": 30,
+    "savedDraftRevision": "1dd4751bfd044beac228c22e5b4bd7fad2adeeb6"
+  },
+  "pendingPreviewVerification": [
+    "Same-page filtering, sorting and loading more via storefront background requests. The preview tool returned the published theme to background requests. The native category, Z–A and page two routes rendered in the Dala preview.",
+    "Category-scoped search after the background request. The exact SKU lookup and its product page rendered in the Dala preview."
+  ],
+  "intentionalDifferences": [
+    "Desktop and mobile hero/banner image pickers start unselected.",
+    "The Digital catalogue retains its Adobe link; the source does not contain a local copy."
+  ],
+  "catalogueMode": "Enabled. Shopify independently blocks purchases for imported variants because stock is tracked at zero and inventory policy is DENY."
+}

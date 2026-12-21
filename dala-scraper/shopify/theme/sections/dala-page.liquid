@@ -1,0 +1,5 @@
+<div class="page-shell info-page">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ routes.root_url }}">Home</a><span aria-hidden="true">/</span><span>{{ page.title | escape }}</span></nav>
+<h1>{{ page.title | escape }}</h1>{{ page.content }}
+</div>
+{% schema %}{"name":"Page content","settings":[]}{% endschema %}

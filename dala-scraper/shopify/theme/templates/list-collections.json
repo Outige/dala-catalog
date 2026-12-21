@@ -1,0 +1,106 @@
+{
+  "sections": {
+    "categories": {
+      "type": "dala-categories",
+      "settings": {
+        "heading": "Categories",
+        "copy": "Explore Dala products by type."
+      },
+      "blocks": {
+        "cat0": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-paint",
+            "source_art": "category-paint.svg"
+          }
+        },
+        "cat1": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-clay-dough",
+            "source_art": "clay.jpg"
+          }
+        },
+        "cat2": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-drawing",
+            "source_art": "category-drawing.svg"
+          }
+        },
+        "cat3": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-craft",
+            "source_art": "category-craft.svg"
+          }
+        },
+        "cat4": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-decoupage",
+            "source_art": "category-decoupage.svg"
+          }
+        },
+        "cat5": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-brushes",
+            "source_art": "category-brushes.svg"
+          }
+        },
+        "cat6": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-canvas-paper",
+            "source_art": "category-canvas-paper.svg"
+          }
+        },
+        "cat7": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-dyes",
+            "source_art": "category-dyes.svg"
+          }
+        },
+        "cat8": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-kids",
+            "source_art": "category-kids.svg"
+          }
+        },
+        "cat9": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-stationery",
+            "source_art": "category-stationery.svg"
+          }
+        },
+        "cat10": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-tools",
+            "source_art": "category-tools.svg"
+          }
+        }
+      },
+      "block_order": [
+        "cat0",
+        "cat1",
+        "cat2",
+        "cat3",
+        "cat4",
+        "cat5",
+        "cat6",
+        "cat7",
+        "cat8",
+        "cat9",
+        "cat10"
+      ]
+    }
+  },
+  "order": [
+    "categories"
+  ]
+}

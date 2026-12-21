@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "dala-listing",
+      "settings": {
+        "menu": "dala-catalogue"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

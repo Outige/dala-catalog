@@ -1,0 +1,11 @@
+{% doc %}
+ A catalogue card for a native Shopify product.
+ @param {product} item - Product to show
+{% enddoc %}
+<a class="product-card" href="{{ item.url }}">
+<span class="product-card__image">
+{% if item.featured_image %}{{ item.featured_image | image_url: width: 720 | image_tag: widths: '180, 360, 540, 720', sizes: '(min-width: 1440px) 14vw, (min-width: 1100px) 17vw, (min-width: 768px) 25vw, 50vw', loading: 'lazy', alt: '' }}
+{% else %}<span class="image-missing" role="img" aria-label="Image unavailable">Image unavailable</span>{% endif %}
+</span><span class="product-card__name">{{ item.title | escape }}</span>
+{% unless settings.catalogue_mode %}<span>{{ item.price | money }}{% unless item.available %} · Sold out{% endunless %}</span>{% endunless %}
+</a>

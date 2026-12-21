@@ -1,0 +1,14 @@
+{% doc %}
+ Renders images selected separately for desktop and mobile.
+ @param {image} [desktop] - Desktop image
+ @param {image} [mobile] - Mobile image
+ @param {boolean} [eager] - Load at high priority
+{% enddoc %}
+{% assign fallback = desktop | default: mobile %}
+{% if fallback %}
+<picture>
+{% if mobile and desktop %}<source media="(max-width: 700px)" srcset="{{ mobile | image_url: width: 700 }} 700w, {{ mobile | image_url: width: 1400 }} 1400w" sizes="100vw">{% endif %}
+{% if eager %}{{ fallback | image_url: width: 2400 | image_tag: widths: '400, 700, 1000, 1400, 1800, 2400', sizes: '100vw', fetchpriority: 'high' }}
+{% else %}{{ fallback | image_url: width: 2000 | image_tag: widths: '400, 700, 1000, 1400, 2000', sizes: '100vw', loading: 'lazy' }}{% endif %}
+</picture>
+{% endif %}

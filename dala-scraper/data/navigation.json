@@ -1,0 +1,30 @@
+[
+  {
+    "label": "Home",
+    "url": "/"
+  },
+  {
+    "label": "About Us",
+    "url": "/About-Dala/"
+  },
+  {
+    "label": "Products",
+    "url": "/Products/"
+  },
+  {
+    "label": "DIY Projects",
+    "url": "/DIY-Projects/"
+  },
+  {
+    "label": "Social Responsibility",
+    "url": "/Social-Responsibility/"
+  },
+  {
+    "label": "Downloads",
+    "url": "/Downloads/"
+  },
+  {
+    "label": "Contact Us",
+    "url": "/Contact-Us/"
+  }
+]

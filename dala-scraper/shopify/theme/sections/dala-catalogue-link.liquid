@@ -1,0 +1,6 @@
+<section class="section-wrap"><div class="catalogue-banner"><div>
+<p class="eyebrow">{{ section.settings.eyebrow | escape }}</p><h2>{{ section.settings.heading | escape }}</h2><p>{{ section.settings.copy | escape }}</p>
+</div>{% if section.settings.link != blank %}<a class="button button--dark" href="{{ section.settings.link }}" target="_blank" rel="noopener">{{ section.settings.button | escape }} <span aria-hidden="true">↗</span></a>{% endif %}</div></section>
+{% schema %}
+{"name":"Digital catalogue link","settings":[{"type":"text","id":"eyebrow","label":"Eyebrow","default":"Dala"},{"type":"text","id":"heading","label":"Heading","default":"Digital catalogue"},{"type":"text","id":"copy","label":"Description","default":"Browse the catalogue document."},{"type":"text","id":"button","label":"Button text","default":"Open catalogue"},{"type":"url","id":"link","label":"Catalogue document"}],"presets":[{"name":"Digital catalogue link"}]}
+{% endschema %}

@@ -1,0 +1,37 @@
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="{{ routes.root_url }}" aria-label="Dala home">
+{% if section.settings.logo %}{{ section.settings.logo | image_url: width: 236 | image_tag: width: 118, height: 64, alt: 'Dala' }}
+{% else %}<img src="{{ '43633dca620896163b0a967344929eaada261cd1736219708892471711b9f672.png' | file_url }}" alt="Dala" width="118" height="64">{% endif %}
+</a>
+<form class="site-search" role="search" action="{{ routes.search_url }}" method="get" autocomplete="off">
+<label class="sr-only" for="site-search-input">{{ section.settings.search_label | escape }}</label>
+<input id="site-search-input" name="q" type="search" value="{{ search.terms | split: ' AND tag:"' | first | escape }}" placeholder="{{ section.settings.search_label | escape }}" aria-controls="search-suggestions" aria-expanded="false" role="combobox" aria-autocomplete="list">
+<input type="hidden" name="type" value="product">
+<input type="hidden" name="options[prefix]" value="last">
+<input type="hidden" name="options[unavailable_products]" value="show">
+<button type="submit" aria-label="Search products">Search</button>
+<div id="search-suggestions" class="suggestions" role="listbox" aria-label="Product suggestions" hidden></div>
+</form>
+<button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">Menu</button>
+<nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+{% for link in section.settings.menu.links %}
+  {% if link.links.size > 0 %}
+  <div class="nav-category">
+    <button class="category-toggle" type="button" aria-controls="category-menu-{{ forloop.index }}" aria-expanded="false">{{ link.title | escape }} <span class="category-toggle__chevron" aria-hidden="true"></span></button>
+    <div id="category-menu-{{ forloop.index }}" class="category-menu" hidden>
+      <div class="category-menu__head"><a href="{{ link.url }}">View all {{ link.title | downcase | escape }}</a></div>
+      <div class="category-menu__grid">
+      {% for parent in link.links %}<div class="category-menu__group"><a href="{{ parent.url }}">{{ parent.title | escape }}</a>
+        {% for child in parent.links %}<a href="{{ child.url }}">{{ child.title | escape }}</a>{% endfor %}
+      </div>{% endfor %}
+      </div>
+    </div>
+  </div>
+  {% else %}<a href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>{% endif %}
+{% endfor %}
+{% unless settings.catalogue_mode %}<a href="{{ routes.cart_url }}">Cart{% if cart.item_count > 0 %} ({{ cart.item_count }}){% endif %}</a>{% endunless %}
+</nav>
+</div></header>
+{% schema %}
+{"name":"Dala header","settings":[{"type":"image_picker","id":"logo","label":"Logo"},{"type":"link_list","id":"menu","label":"Main menu"},{"type":"text","id":"search_label","label":"Search placeholder","default":"Search products or codes"}]}
+{% endschema %}

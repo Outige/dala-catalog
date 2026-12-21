@@ -1,0 +1,2 @@
+{% extends 'base.html' %}
+{% block content %}<section class="container product-index"><h4>Products</h4><div class="category-images">{% for category in item.categories %}{% if category.url in available %}<a href="{{ category.url }}" title="{{ category.name }}">{% if category.image %}<img src="{{ category.image.remote_url }}" alt="{{ category.name }}" loading="lazy">{% else %}{{ category.name }}{% endif %}</a>{% endif %}{% endfor %}</div></section>{% endblock %}

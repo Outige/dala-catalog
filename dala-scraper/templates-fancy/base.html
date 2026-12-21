@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page_description }}">
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="{{ href('css/theme.css') }}">
+  <link rel="stylesheet" href="{{ href('css/site.css') }}">
+  <script defer src="{{ href('data/search-index.js') }}"></script>
+  <script defer src="{{ href('js/site.js') }}"></script>
+</head>
+<body data-root="{{ root_prefix }}" data-page="{{ kind|default('page') }}" data-route="{{ route }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="{{ href(routes.home) }}" aria-label="Dala home">
+        {% if site.logo_url %}<img src="{{ image_href(site.logo_url) }}" data-remote-src="{{ site.logo_url }}" alt="Dala" width="118" height="64"><span class="brand-word" hidden>Dala</span>{% else %}<span class="brand-word">Dala</span>{% endif %}
+      </a>
+      <form class="site-search" role="search" action="{{ href(routes.search) }}" method="get" autocomplete="off">
+        <label class="sr-only" for="site-search-input">Search products</label>
+        <input id="site-search-input" name="q" type="search" placeholder="Search products or codes" aria-controls="search-suggestions" aria-expanded="false">
+        <button type="submit" aria-label="Search products">Search</button>
+        <div id="search-suggestions" class="suggestions" role="listbox" aria-label="Product suggestions" hidden></div>
+      </form>
+      <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">Menu</button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        {% for item in site.navigation %}
+        {% if item.route == 'categories' %}
+        <div class="nav-category">
+          <button class="category-toggle" type="button" aria-controls="category-menu" aria-expanded="false">{{ item.label }} <span class="category-toggle__chevron" aria-hidden="true"></span></button>
+          <div id="category-menu" class="category-menu" hidden>
+            <div class="category-menu__head"><a href="{{ href(routes.categories) }}">View all categories</a></div>
+            <div class="category-menu__grid">
+            {% for category in categories if category.product_ids %}
+              <div class="category-menu__group">
+                <a href="{{ href(category.route) }}">{{ category.name }}</a>
+                {% for child in category.children if child.product_ids %}<a href="{{ href(child.route) }}">{{ child.name }}</a>{% endfor %}
+              </div>
+            {% endfor %}
+            </div>
+          </div>
+        </div>
+        {% elif item.route == 'catalogue' %}
+          {% if catalogue_url %}<a href="{{ catalogue_url }}" target="_blank" rel="noopener">{{ item.label }}</a>{% else %}<span class="nav-disabled" aria-disabled="true" title="Catalogue link pending">{{ item.label }}</span>{% endif %}
+        {% else %}
+        <a href="{{ href(routes[item.route]) }}" {% if route == routes[item.route] %}aria-current="page"{% endif %}>{{ item.label }}</a>
+        {% endif %}
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  <main id="main">{% block content %}{% endblock %}</main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><a href="{{ href(routes.home) }}">Dala</a><p>Product catalogue</p></div>
+      <div><h2>Explore</h2><a href="{{ href(routes.categories) }}">Categories</a><a href="{{ href(routes['all-products']) }}">All Products</a></div>
+      <div><h2>Information</h2>{% if catalogue_url %}<a href="{{ catalogue_url }}" target="_blank" rel="noopener">Digital catalogue</a>{% else %}<span>Digital catalogue link pending</span>{% endif %}<a href="{{ href(routes.about) }}">About Dala</a><a href="{{ href(routes.contact) }}">Contact Us</a></div>
+      <div><h2>Contact</h2>{% if site.contact.email %}<a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>{% endif %}{% if site.contact.telephone %}<a href="tel:{{ site.contact.telephone[0]|replace(' ', '') }}">{{ site.contact.telephone[0] }}</a>{% endif %}</div>
+    </div>
+  </footer>
+</body>
+</html>

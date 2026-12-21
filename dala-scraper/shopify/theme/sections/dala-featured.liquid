@@ -1,0 +1,5 @@
+<section class="section-wrap"><div class="section-heading"><h2>{{ section.settings.heading | escape }}</h2></div>
+<div class="featured-ranges">{% for item in section.settings.collections %}<a href="{{ item.url }}"><span>{{ item.title | escape }}</span><span aria-hidden="true">↗</span></a>{% endfor %}</div></section>
+{% schema %}
+{"name":"Featured ranges","settings":[{"type":"text","id":"heading","label":"Heading","default":"Featured ranges"},{"type":"collection_list","id":"collections","label":"Collections"}],"presets":[{"name":"Featured ranges"}]}
+{% endschema %}

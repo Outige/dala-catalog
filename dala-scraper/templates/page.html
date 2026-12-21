@@ -1,0 +1,3 @@
+{% extends 'base.html' %}
+{% block presearch %}{% if home.slides %}<div class="slider">{% for slide in home.slides %}<img src="{{ slide.remote_url }}" alt="{{ slide.alt_text }}"{% if not loop.first %} hidden{% endif %}>{% endfor %}</div>{% endif %}{% endblock %}
+{% block content %}<section class="container content-panel information-page">{{ item.content_html | safe }}</section>{% endblock %}

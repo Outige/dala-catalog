@@ -1,0 +1,473 @@
+{
+  "id": "181b45db8fb6e868",
+  "source_url": "https://www.dala.co.za/",
+  "url": "/",
+  "title": "Welcome to Dala",
+  "navigation": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "About Us",
+      "url": "/About-Dala/"
+    },
+    {
+      "label": "Products",
+      "url": "/Products/"
+    },
+    {
+      "label": "DIY Projects",
+      "url": "/DIY-Projects/"
+    },
+    {
+      "label": "Social Responsibility",
+      "url": "/Social-Responsibility/"
+    },
+    {
+      "label": "Downloads",
+      "url": "/Downloads/"
+    },
+    {
+      "label": "Contact Us",
+      "url": "/Contact-Us/"
+    }
+  ],
+  "footer_links": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "About Us",
+      "url": "/About-Dala/"
+    },
+    {
+      "label": "Products",
+      "url": "/Products/"
+    },
+    {
+      "label": "DIY Projects",
+      "url": "/DIY-Projects/"
+    },
+    {
+      "label": "Social Responsibility",
+      "url": "/Social-Responsibility/"
+    },
+    {
+      "label": "Downloads",
+      "url": "/Downloads/"
+    },
+    {
+      "label": "Contact Us",
+      "url": "/Contact-Us/"
+    },
+    {
+      "label": "Terms & Conditions",
+      "url": "/Terms--Conditions/"
+    }
+  ],
+  "discovered_links": [
+    "https://www.dala.co.za/",
+    "https://www.dala.co.za/About-Dala",
+    "https://www.dala.co.za/Products",
+    "https://www.dala.co.za/DIY-Projects",
+    "https://www.dala.co.za/Social-Responsibility",
+    "https://www.dala.co.za/Downloads",
+    "https://www.dala.co.za/Contact-Us",
+    "https://www.dala.co.za/0-Pearlescent-Acrylic-Paint-27",
+    "https://www.dala.co.za/0-Redimix-Liquid-Tempera-Paint-Standard-Colours-131",
+    "https://www.dala.co.za/0-Craft-Paint-Standard-Colours-139",
+    "https://www.dala.co.za/0-Teddy-Dough-Kit-4-x-100g-Primary-Colours-255",
+    "https://www.dala.co.za/0-6-Piece-Artist-Sketch-Pencil-Set-1091",
+    "https://www.dala.co.za/0-500g-Buckets-of-Dough-Pastel-Colours-1197",
+    "https://www.dala.co.za/0-Face-Paint-Pens-6pc-SA-Flag-Colours-NEW-ITEM-1202",
+    "https://www.dala.co.za/0-Teddy-Play-Sand-500g-Dinosaur-Set-NEW-ITEM-1216",
+    "https://www.dala.co.za/0-Artist-Quality-Soft-Pastels-NEW-ITEM-1226",
+    "https://www.dala.co.za/0-Single-Chalk-Markers-1248",
+    "https://www.dala.co.za/0-123-Dough-Numbers-Set-400g-1257",
+    "https://www.dala.co.za/0-3-Split-Silicon-Pouring-Cup-1270",
+    "https://www.dala.co.za/0-Plaster-Plus-1262",
+    "https://www.dala.co.za/0-2pc-Kneadable-Erasers-1269",
+    "https://www.dala.co.za/0-Economy-Stretch-Canvas-1272",
+    "https://www.dala.co.za/0-Artist-Clear-Varnish-Matte-1274",
+    "https://www.dala.co.za/0-Twisties-1275",
+    "https://www.dala.co.za/0-Cloud-Slime-Kit-1283",
+    "https://www.dala.co.za/0-Slime-Lab-Kit-1285",
+    "https://www.dala.co.za/0-Twin-Pack-White-Slime-Glue-Activator-1286",
+    "https://www.dala.co.za/0-Acrylic-Paint-24",
+    "https://www.dala.co.za/0-Complete-Tie-Dye-Kit-497",
+    "https://www.dala.co.za/0-Standard-Fabric-Paint-147",
+    "https://www.dala.co.za/0-Flow-Acrylic-Medium-610",
+    "https://www.dala.co.za/Terms--Conditions"
+  ],
+  "type": "home",
+  "logo": {
+    "remote_url": "https://www.dala.co.za/images/logo.png",
+    "local_path": null,
+    "alt_text": "logo"
+  },
+  "social": [
+    {
+      "url": "https://www.facebook.com/DalaArtSupplies/",
+      "image": {
+        "remote_url": "https://www.dala.co.za/images/facebook.png",
+        "local_path": null,
+        "alt_text": ""
+      }
+    },
+    {
+      "url": "https://www.instagram.com/kv_art_dala/",
+      "image": {
+        "remote_url": "https://www.dala.co.za/images/instagram.png",
+        "local_path": null,
+        "alt_text": ""
+      }
+    },
+    {
+      "url": "https://www.youtube.com/channel/UCmxkxsoLf5jDKCMX7J1YB6A",
+      "image": {
+        "remote_url": "https://www.dala.co.za/images/youtube.png",
+        "local_path": null,
+        "alt_text": ""
+      }
+    },
+    {
+      "url": "https://za.pinterest.com/kvartdala/",
+      "image": {
+        "remote_url": "https://www.dala.co.za/images/pinterest.png",
+        "local_path": null,
+        "alt_text": ""
+      }
+    }
+  ],
+  "slides": [
+    {
+      "remote_url": "https://www.dala.co.za/files/slider_Wkw5.jpg",
+      "local_path": null,
+      "alt_text": ""
+    }
+  ],
+  "banners": [
+    {
+      "image": {
+        "remote_url": "https://www.dala.co.za/images/dalabanner2026.jpg",
+        "local_path": null,
+        "alt_text": ""
+      },
+      "link": "https://indd.adobe.com/view/4cfe9dd9-c1e6-4bd5-8273-4237b3a3384f"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Featured Products",
+      "cards": [
+        {
+          "id": "f4ec7dd2380a9ab7",
+          "name": "Pearlescent Acrylic Paint",
+          "url": "/0-Pearlescent-Acrylic-Paint-27/",
+          "source_url": "https://www.dala.co.za/0-Pearlescent-Acrylic-Paint-27",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/27_Ji09_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "5ae3000a35ef637a",
+          "name": "Redimix Liquid Tempera Paint - Standard Colours",
+          "url": "/0-Redimix-Liquid-Tempera-Paint-Standard-Colours-131/",
+          "source_url": "https://www.dala.co.za/0-Redimix-Liquid-Tempera-Paint-Standard-Colours-131",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/131_a5H9_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "2ded75cde402c3af",
+          "name": "Craft Paint - Standard Colours",
+          "url": "/0-Craft-Paint-Standard-Colours-139/",
+          "source_url": "https://www.dala.co.za/0-Craft-Paint-Standard-Colours-139",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/139_qo8y_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "8d42257c4b34e608",
+          "name": "Teddy Dough Kit 4 x 100g - Primary Colours",
+          "url": "/0-Teddy-Dough-Kit-4-x-100g-Primary-Colours-255/",
+          "source_url": "https://www.dala.co.za/0-Teddy-Dough-Kit-4-x-100g-Primary-Colours-255",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/255_NWc9_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "08e9a3d3f8187e20",
+          "name": "6 Piece Artist Sketch Pencil Set",
+          "url": "/0-6-Piece-Artist-Sketch-Pencil-Set-1091/",
+          "source_url": "https://www.dala.co.za/0-6-Piece-Artist-Sketch-Pencil-Set-1091",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1091_VfXJ_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "1857ac84a1d478bb",
+          "name": "500g Buckets of Dough - Pastel Colours",
+          "url": "/0-500g-Buckets-of-Dough-Pastel-Colours-1197/",
+          "source_url": "https://www.dala.co.za/0-500g-Buckets-of-Dough-Pastel-Colours-1197",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1197_81mi_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "8f640b0f87dbca92",
+          "name": "Face Paint Pens 6pc - SA Flag Colours",
+          "url": "/0-Face-Paint-Pens-6pc-SA-Flag-Colours-NEW-ITEM-1202/",
+          "source_url": "https://www.dala.co.za/0-Face-Paint-Pens-6pc-SA-Flag-Colours-NEW-ITEM-1202",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1202_YcPa_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": "NEW ITEM"
+        },
+        {
+          "id": "a3ce74eeee3bc2bb",
+          "name": "Teddy Play Sand 500g Dinosaur Set",
+          "url": "/0-Teddy-Play-Sand-500g-Dinosaur-Set-NEW-ITEM-1216/",
+          "source_url": "https://www.dala.co.za/0-Teddy-Play-Sand-500g-Dinosaur-Set-NEW-ITEM-1216",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1216_Zx90_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": "NEW ITEM"
+        },
+        {
+          "id": "125f45f1b989dbcf",
+          "name": "Artist Quality Soft Pastels",
+          "url": "/0-Artist-Quality-Soft-Pastels-NEW-ITEM-1226/",
+          "source_url": "https://www.dala.co.za/0-Artist-Quality-Soft-Pastels-NEW-ITEM-1226",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1226_JM9U_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": "NEW ITEM"
+        },
+        {
+          "id": "e84881f0db70fa8b",
+          "name": "Single Chalk Markers",
+          "url": "/0-Single-Chalk-Markers-1248/",
+          "source_url": "https://www.dala.co.za/0-Single-Chalk-Markers-1248",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1248_JdPO_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "78974fcacf5eb9f6",
+          "name": "123 Dough Numbers Set 400g",
+          "url": "/0-123-Dough-Numbers-Set-400g-1257/",
+          "source_url": "https://www.dala.co.za/0-123-Dough-Numbers-Set-400g-1257",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1257_Mglh_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "c34bfcee0c6260d0",
+          "name": "3-Split Silicon Pouring Cup",
+          "url": "/0-3-Split-Silicon-Pouring-Cup-1270/",
+          "source_url": "https://www.dala.co.za/0-3-Split-Silicon-Pouring-Cup-1270",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1270_bpnK_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "f2617b66dbc23e03",
+          "name": "Plaster Plus",
+          "url": "/0-Plaster-Plus-1262/",
+          "source_url": "https://www.dala.co.za/0-Plaster-Plus-1262",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1262_ozuB_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "c91d94c50005b320",
+          "name": "2pc Kneadable Erasers",
+          "url": "/0-2pc-Kneadable-Erasers-1269/",
+          "source_url": "https://www.dala.co.za/0-2pc-Kneadable-Erasers-1269",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1269_U2RY_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "2a1c22ae8c90863f",
+          "name": "Economy Stretch Canvas",
+          "url": "/0-Economy-Stretch-Canvas-1272/",
+          "source_url": "https://www.dala.co.za/0-Economy-Stretch-Canvas-1272",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1272_JxXe_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "a13303e9d3b6485b",
+          "name": "Artist Clear Varnish - Matte",
+          "url": "/0-Artist-Clear-Varnish-Matte-1274/",
+          "source_url": "https://www.dala.co.za/0-Artist-Clear-Varnish-Matte-1274",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1274_1x4S_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "9e879881ed87a3e4",
+          "name": "Twisties",
+          "url": "/0-Twisties-1275/",
+          "source_url": "https://www.dala.co.za/0-Twisties-1275",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1275_AiGP_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "6750331604ccfcab",
+          "name": "Cloud Slime Kit",
+          "url": "/0-Cloud-Slime-Kit-1283/",
+          "source_url": "https://www.dala.co.za/0-Cloud-Slime-Kit-1283",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1283_8GL8_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "96f539c3d8ffd459",
+          "name": "Slime Lab Kit",
+          "url": "/0-Slime-Lab-Kit-1285/",
+          "source_url": "https://www.dala.co.za/0-Slime-Lab-Kit-1285",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1285_uMnZ_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "aa3796782fc8089b",
+          "name": "Twin Pack White Slime Glue & Activator",
+          "url": "/0-Twin-Pack-White-Slime-Glue-Activator-1286/",
+          "source_url": "https://www.dala.co.za/0-Twin-Pack-White-Slime-Glue-Activator-1286",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/1286_eOsj_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        }
+      ]
+    },
+    {
+      "title": "Most Viewed Products",
+      "cards": [
+        {
+          "id": "e8da508d7d7246a2",
+          "name": "Acrylic Paint",
+          "url": "/0-Acrylic-Paint-24/",
+          "source_url": "https://www.dala.co.za/0-Acrylic-Paint-24",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/24_LbQc_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "afa27d17a73659ff",
+          "name": "Complete Tie Dye Kit",
+          "url": "/0-Complete-Tie-Dye-Kit-497/",
+          "source_url": "https://www.dala.co.za/0-Complete-Tie-Dye-Kit-497",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/497_a2Xy_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "2ded75cde402c3af",
+          "name": "Craft Paint - Standard Colours",
+          "url": "/0-Craft-Paint-Standard-Colours-139/",
+          "source_url": "https://www.dala.co.za/0-Craft-Paint-Standard-Colours-139",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/139_qo8y_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "9ad13fb21b5838e0",
+          "name": "Standard Fabric Paint",
+          "url": "/0-Standard-Fabric-Paint-147/",
+          "source_url": "https://www.dala.co.za/0-Standard-Fabric-Paint-147",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/147_4xkQ_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        },
+        {
+          "id": "57da0235be20456d",
+          "name": "Flow Acrylic Medium",
+          "url": "/0-Flow-Acrylic-Medium-610/",
+          "source_url": "https://www.dala.co.za/0-Flow-Acrylic-Medium-610",
+          "image": {
+            "remote_url": "https://www.dala.co.za/files/610_605y_t.jpg",
+            "local_path": null,
+            "alt_text": ""
+          },
+          "subtitle": ""
+        }
+      ]
+    }
+  ]
+}

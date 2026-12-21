@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
+  <rect width="400" height="320" fill="#e8cfc1"/>
+  <path d="M0 258h400v62H0z" fill="#fffaf0" opacity=".34"/>
+  <circle cx="244" cy="151" r="75" fill="#fff9ed"/><circle cx="244" cy="151" r="55" fill="#d8634e"/><circle cx="244" cy="151" r="22" fill="#fff9ed"/><path d="M74 220l135-164 18 14L92 234z" fill="#354c4b"/><path d="M209 56l23-30 17 15-22 29z" fill="#e8af59"/>
+  <text x="24" y="286" fill="#26302f" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">PAINT &amp; MEDIUMS</text>
+  <path d="M24 34h47" stroke="#d8634e" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% from "components/card.html" import product_card with context %}
+{% block content %}
+<div class="page-shell product-page">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ href(routes.home) }}">Home</a><span aria-hidden="true">/</span><a href="{{ href(routes['all-products']) }}">All Products</a>{% if product_categories %}<span aria-hidden="true">/</span><a href="{{ href(product_categories[0].route) }}">{{ product_categories[0].name }}</a>{% endif %}<span aria-hidden="true">/</span><span>{{ product.name }}</span></nav>
+  <div class="product-layout">
+    <div class="product-gallery">
+      <div class="product-gallery__main">
+      {% if gallery %}<img id="gallery-main" src="{{ gallery[0].url }}" data-remote-src="{{ gallery[0].remote_url }}" alt="{{ gallery[0].alt }}" width="700" height="700" fetchpriority="high">
+      {% else %}<span class="image-missing" role="img" aria-label="Image unavailable">Image unavailable</span>{% endif %}
+      </div>
+      {% if gallery|length > 1 %}<div class="gallery-thumbs" role="group" aria-label="Product images">
+      {% for image in gallery %}<button type="button" class="gallery-thumb {% if loop.first %}is-active{% endif %}" data-gallery-src="{{ image.url }}" data-gallery-remote="{{ image.remote_url }}" data-gallery-alt="{{ image.alt }}" aria-label="Show image {{ loop.index }} of {{ gallery|length }}" aria-pressed="{{ 'true' if loop.first else 'false' }}"><img src="{{ image.url }}" data-remote-src="{{ image.remote_url }}" alt="" loading="lazy" width="90" height="90"></button>{% endfor %}
+      </div>{% endif %}
+    </div>
+    <div class="product-info">
+      <p class="eyebrow">Dala product</p>
+      <h1>{{ product.name }}</h1>
+      {% if product.code or product.product_codes %}<div class="product-info__block"><h2>Product codes</h2><p class="code-list">{% if product.code %}<span>{{ product.code }}</span>{% endif %}{% for code in product.product_codes if code != product.code %}<span>{{ code }}</span>{% endfor %}</p></div>{% endif %}
+      {% if show_summary %}<p class="product-summary">{{ product.summary }}</p>{% endif %}
+      {% if description_html %}<div class="product-info__block"><h2>Description</h2><div class="rich-content">{{ description_html|safe }}</div></div>
+      {% elif product.description %}<div class="product-info__block"><h2>Description</h2><p>{{ product.description }}</p></div>{% endif %}
+      {% if product.sizes %}<div class="product-info__block"><h2>Available sizes and variants</h2><ul>{% for size in product.sizes %}<li>{{ size }}</li>{% endfor %}</ul></div>{% endif %}
+      {% if product_categories %}<div class="product-info__block"><h2>Explore categories</h2><div class="inline-links">{% for category in product_categories %}<a href="{{ href(category.route) }}">{{ category.name }}</a>{% endfor %}</div></div>{% endif %}
+    </div>
+  </div>
+  {% if tabs %}<section class="product-details" aria-labelledby="details-heading"><h2 id="details-heading">Product information</h2>
+    {% for tab in tabs %}<details {% if loop.first %}open{% endif %}><summary>{{ tab.label }}</summary><div class="rich-content">{{ tab.html|safe }}</div></details>{% endfor %}
+  </section>{% endif %}
+  {% if related %}<section class="related-products" aria-labelledby="related-heading"><div class="section-heading"><h2 id="related-heading">Related products</h2></div><div class="product-rail">{% for card in related %}{{ product_card(card, route) }}{% endfor %}</div></section>{% endif %}
+</div>
+{% endblock %}

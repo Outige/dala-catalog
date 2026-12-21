@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "dala-product",
+      "settings": {
+        "all_url": "/collections/all"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

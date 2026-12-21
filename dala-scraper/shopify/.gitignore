@@ -1,0 +1,7 @@
+.inventory.json
+.shopify-state.json
+.products.jsonl
+.recovery-products.jsonl
+.transfer-*.json
+__pycache__/
+dala-theme.zip

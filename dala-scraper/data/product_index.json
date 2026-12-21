@@ -1,0 +1,215 @@
+{
+  "id": "cc3bff4c6b0904c7",
+  "source_url": "https://www.dala.co.za/Products",
+  "url": "/Products/",
+  "title": "Products",
+  "navigation": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "About Us",
+      "url": "/About-Dala/"
+    },
+    {
+      "label": "Products",
+      "url": "/Products/"
+    },
+    {
+      "label": "DIY Projects",
+      "url": "/DIY-Projects/"
+    },
+    {
+      "label": "Social Responsibility",
+      "url": "/Social-Responsibility/"
+    },
+    {
+      "label": "Downloads",
+      "url": "/Downloads/"
+    },
+    {
+      "label": "Contact Us",
+      "url": "/Contact-Us/"
+    }
+  ],
+  "footer_links": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "About Us",
+      "url": "/About-Dala/"
+    },
+    {
+      "label": "Products",
+      "url": "/Products/"
+    },
+    {
+      "label": "DIY Projects",
+      "url": "/DIY-Projects/"
+    },
+    {
+      "label": "Social Responsibility",
+      "url": "/Social-Responsibility/"
+    },
+    {
+      "label": "Downloads",
+      "url": "/Downloads/"
+    },
+    {
+      "label": "Contact Us",
+      "url": "/Contact-Us/"
+    },
+    {
+      "label": "Terms & Conditions",
+      "url": "/Terms--Conditions/"
+    }
+  ],
+  "discovered_links": [
+    "https://www.dala.co.za/",
+    "https://www.dala.co.za/About-Dala",
+    "https://www.dala.co.za/Products",
+    "https://www.dala.co.za/DIY-Projects",
+    "https://www.dala.co.za/Social-Responsibility",
+    "https://www.dala.co.za/Downloads",
+    "https://www.dala.co.za/Contact-Us",
+    "https://www.dala.co.za/BRUSHES",
+    "https://www.dala.co.za/CANVAS--PAPER",
+    "https://www.dala.co.za/CLAY--DOUGH",
+    "https://www.dala.co.za/CRAFTING",
+    "https://www.dala.co.za/DECOUPAGE-CUT--PASTE",
+    "https://www.dala.co.za/DRAWING",
+    "https://www.dala.co.za/DYESTUFF",
+    "https://www.dala.co.za/KIDS-PRODUCTS",
+    "https://www.dala.co.za/PAINTS-AND-MEDIUMS",
+    "https://www.dala.co.za/STATIONERY",
+    "https://www.dala.co.za/TOOLS--ACCESSORIES",
+    "https://www.dala.co.za/Terms--Conditions"
+  ],
+  "type": "product_index",
+  "categories": [
+    {
+      "id": "69854c43334c628e",
+      "name": "BRUSHES",
+      "url": "/BRUSHES/",
+      "source_url": "https://www.dala.co.za/BRUSHES",
+      "image": {
+        "remote_url": "https://www.dala.co.za/files/cat50_img.jpg",
+        "local_path": null,
+        "alt_text": ""
+      }
+    },
+    {
+      "id": "4f3e045155cdd77b",
+      "name": "CANVAS & PAPER",
+      "url": "/CANVAS--PAPER/",
+      "source_url": "https://www.dala.co.za/CANVAS--PAPER",
+      "image": {
+        "remote_url": "https://www.dala.co.za/files/cat42_img.jpg",
+        "local_path": null,
+        "alt_text": ""
+      }
+    },
+    {
+      "id": "3a758c676f5b8b7e",
+      "name": "CLAY & DOUGH",
+      "url": "/CLAY--DOUGH/",
+      "source_url": "https://www.dala.co.za/CLAY--DOUGH",
+      "image": {
+        "remote_url": "https://www.dala.co.za/files/cat215_img.jpg",
+        "local_path": null,
+        "alt_text": ""
+      }
+    },
+    {
+      "id": "835d23ff7292a220",
+      "name": "CRAFTING",
+      "url": "/CRAFTING/",
+      "source_url": "https://www.dala.co.za/CRAFTING",
+      "image": {
+        "remote_url": "https://www.dala.co.za/files/cat206_img.jpg",
+        "local_path": null,
+        "alt_text": ""
+      }
+    },
+    {
+      "id": "bc8c0a28e8ec481b",
+      "name": "DECOUPAGE CUT & PASTE",
+      "url": "/DECOUPAGE-CUT--PASTE/",
+      "source_url": "https://www.dala.co.za/DECOUPAGE-CUT--PASTE",
+      "image": {
+        "remote_url": "https://www.dala.co.za/files/cat208_img.jpg",
+        "local_path": null,
+        "alt_text": ""
+      }
+    },
+    {
+      "id": "3d99f0b789a302d5",
+      "name": "DRAWING",
+      "url": "/DRAWING/",
+      "source_url": "https://www.dala.co.za/DRAWING",
+      "image": {
+        "remote_url": "https://www.dala.co.za/files/cat218_img.jpg",
+        "local_path": null,
+        "alt_text": ""
+      }
+    },
+    {
+      "id": "45267d1740971de0",
+      "name": "DYESTUFF",
+      "url": "/DYESTUFF/",
+      "source_url": "https://www.dala.co.za/DYESTUFF",
+      "image": {
+        "remote_url": "https://www.dala.co.za/files/cat401_img.jpg",
+        "local_path": null,
+        "alt_text": ""
+      }
+    },
+    {
+      "id": "273e551c887a9f44",
+      "name": "KIDS PRODUCTS",
+      "url": "/KIDS-PRODUCTS/",
+      "source_url": "https://www.dala.co.za/KIDS-PRODUCTS",
+      "image": {
+        "remote_url": "https://www.dala.co.za/files/cat217_img.jpg",
+        "local_path": null,
+        "alt_text": ""
+      }
+    },
+    {
+      "id": "2272055d114df9e8",
+      "name": "PAINTS AND MEDIUMS",
+      "url": "/PAINTS-AND-MEDIUMS/",
+      "source_url": "https://www.dala.co.za/PAINTS-AND-MEDIUMS",
+      "image": {
+        "remote_url": "https://www.dala.co.za/files/cat216_img.jpg",
+        "local_path": null,
+        "alt_text": ""
+      }
+    },
+    {
+      "id": "c999640b4f224b47",
+      "name": "STATIONERY",
+      "url": "/STATIONERY/",
+      "source_url": "https://www.dala.co.za/STATIONERY",
+      "image": {
+        "remote_url": "https://www.dala.co.za/files/cat394_img.jpg",
+        "local_path": null,
+        "alt_text": ""
+      }
+    },
+    {
+      "id": "9c2550a502b18409",
+      "name": "TOOLS & ACCESSORIES",
+      "url": "/TOOLS--ACCESSORIES/",
+      "source_url": "https://www.dala.co.za/TOOLS--ACCESSORIES",
+      "image": {
+        "remote_url": "https://www.dala.co.za/files/cat34_img.jpg",
+        "local_path": null,
+        "alt_text": ""
+      }
+    }
+  ]
+}

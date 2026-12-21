@@ -1,0 +1,42 @@
+{
+  "type": "footer",
+  "name": "Footer",
+  "sections": {
+    "footer": {
+      "type": "dala-footer",
+      "settings": {},
+      "blocks": {
+        "explore": {
+          "type": "column",
+          "settings": {
+            "heading": "Explore",
+            "menu": "dala-footer-explore"
+          }
+        },
+        "information": {
+          "type": "column",
+          "settings": {
+            "heading": "Information",
+            "menu": "dala-footer-info"
+          }
+        },
+        "contact": {
+          "type": "column",
+          "settings": {
+            "heading": "Contact",
+            "email": "kevin@dala.co.za",
+            "phone": "+ 27 (0)21 557 8003"
+          }
+        }
+      },
+      "block_order": [
+        "explore",
+        "information",
+        "contact"
+      ]
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

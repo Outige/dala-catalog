@@ -1,0 +1,145 @@
+{% assign navigation = section.settings.menu.links.first %}
+{% assign active_parent = nil %}
+{% for parent in navigation.links %}
+  {% if parent.object.handle == collection.handle %}{% assign active_parent = parent %}{% break %}{% endif %}
+  {% for child in parent.links %}
+    {% if child.object.handle == collection.handle %}{% assign active_parent = parent %}{% break %}{% endif %}
+  {% endfor %}
+  {% if active_parent %}{% break %}{% endif %}
+{% endfor %}
+{% if request.page_type == 'search' %}
+  {% assign title = section.settings.search_title %}
+{% else %}
+  {% assign title = collection.title %}
+{% endif %}
+<div class="page-shell listing-page"{% if request.page_type == 'search' and settings.catalogue_mode %} data-dala-search="{{ section.settings.index_collection.url | default: routes.all_products_collection_url }}"{% endif %}>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ routes.root_url }}">Home</a><span aria-hidden="true">/</span>
+{% if active_parent %}<a href="{{ routes.collections_url }}">Categories</a><span aria-hidden="true">/</span>{% unless active_parent.object.handle == collection.handle %}<a href="{{ active_parent.url }}">{{ active_parent.title | escape }}</a><span aria-hidden="true">/</span>{% endunless %}{% endif %}
+<span>{{ title | escape }}</span></nav>
+<div class="page-intro"><h1>{{ title | escape }}</h1>
+{% if request.page_type != 'search' and collection.handle != 'all' %}{{ collection.description }}{% endif %}
+</div>
+{% if request.page_type == 'search' %}
+  {% if settings.catalogue_mode %}
+    <script defer src="{{ 'dala-search.js' | asset_url }}"></script>
+    <script type="application/json" data-search-taxonomy>[
+    {% for parent in navigation.links %}{% unless forloop.first %},{% endunless %}
+    {"key":{{ parent.object.handle | json }},"url":{{ parent.url | json | replace: '<', '\u003c' }},"title":{{ parent.title | json | replace: '<', '\u003c' }},"children":[
+    {% for child in parent.links %}{% unless forloop.first %},{% endunless %}
+    {"key":{{ child.object.handle | json }},"url":{{ child.url | json | replace: '<', '\u003c' }},"title":{{ child.title | json | replace: '<', '\u003c' }}}
+    {% endfor %}]}
+    {% endfor %}]</script>
+  {% endif %}
+  {% assign search_parts = search.terms | split: ' AND tag:"' %}
+  {% assign user_query = search_parts | first %}
+  {% assign category_query = search_parts[1] | remove: '"' %}
+  {% assign child_query = search_parts[2] | remove: '"' %}
+  {% assign selected_sort = search.sort_by | default: search.default_sort_by %}
+  {% paginate search.results by 48 %}
+  <div class="browse-toolbar">
+    <div class="filter-group" aria-label="Product categories">
+      <a data-search-category="" class="filter-chip{% if category_query == blank %} is-active{% endif %}" href="{{ routes.search_url }}?q={{ user_query | url_encode }}&amp;type=product&amp;options[unavailable_products]=show&amp;sort_by={{ selected_sort }}">All</a>
+      {% for parent in navigation.links %}
+        {% if user_query != blank %}
+          {% capture scoped_query %}{{ user_query }} AND tag:"{{ parent.title }}"{% endcapture %}
+          <a data-search-category="{{ parent.object.handle }}" class="filter-chip{% if parent.title == category_query %} is-active{% endif %}" href="{{ routes.search_url }}?q={{ scoped_query | url_encode }}&amp;type=product&amp;options[unavailable_products]=show&amp;sort_by={{ selected_sort }}">{{ parent.title | escape }}</a>
+        {% else %}
+          <a data-search-category="{{ parent.object.handle }}" class="filter-chip" href="{{ parent.url }}">{{ parent.title | escape }}</a>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <div class="browse-meta">
+      <p class="result-count" role="status">{{ search.results_count }} products</p>
+      {% if settings.catalogue_mode %}
+        <div class="search-sort"><label for="dala-search-sort">Sort</label><select id="dala-search-sort" data-search-sort>
+          <option value="">Featured order</option><option value="az">A–Z</option><option value="za">Z–A</option>
+        </select></div>
+      {% endif %}
+      {% if search.performed %}
+      <form action="{{ routes.search_url }}" method="get" data-sort data-native-search>
+        <input type="hidden" name="q" value="{{ search.terms | escape }}">
+        <input type="hidden" name="type" value="product">
+        <input type="hidden" name="options[unavailable_products]" value="show">
+        <label for="sort-select">Sort</label><select id="sort-select" name="sort_by">
+        {% for option in search.sort_options %}
+          {% case option.value %}
+            {% when 'relevance' %}{% assign option_label = 'Featured order' %}
+            {% when 'title-ascending' %}{% assign option_label = 'A–Z' %}
+            {% when 'title-descending' %}{% assign option_label = 'Z–A' %}
+            {% else %}{% continue %}
+          {% endcase %}
+          <option value="{{ option.value }}"{% if selected_sort == option.value %} selected{% endif %}>{{ option_label }}</option>
+        {% endfor %}
+        </select><noscript><button>Apply</button></noscript>
+      </form>
+      {% endif %}
+    </div>
+  </div>
+  {% if settings.catalogue_mode %}<div class="filter-group filter-group--sub" aria-label="Subcategories" data-search-children hidden></div>{% endif %}
+  {% for parent in navigation.links %}
+    {% if parent.title == category_query and parent.links.size > 0 %}
+      <div class="filter-group filter-group--sub" aria-label="Subcategories" data-native-search>
+        {% capture parent_query %}{{ user_query }} AND tag:"{{ parent.title }}"{% endcapture %}
+        <a class="filter-chip{% if child_query == blank %} is-active{% endif %}" href="{{ routes.search_url }}?q={{ parent_query | url_encode }}&amp;type=product&amp;options[unavailable_products]=show&amp;sort_by={{ selected_sort }}">All {{ parent.title | escape }}</a>
+        {% for child in parent.links %}
+          {% capture scoped_query %}{{ parent_query }} AND tag:"{{ child.title }}"{% endcapture %}
+          <a class="filter-chip{% if child.title == child_query %} is-active{% endif %}" href="{{ routes.search_url }}?q={{ scoped_query | url_encode }}&amp;type=product&amp;options[unavailable_products]=show&amp;sort_by={{ selected_sort }}">{{ child.title | escape }}</a>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endfor %}
+  {% if search.performed %}<p class="search-message">Results for “{{ user_query | escape }}”</p>{% else %}<p class="search-message">Enter a product name or code to search.</p>{% endif %}
+  <div id="product-grid" class="product-grid">{% for item in search.results %}{% if item.object_type == 'product' %}{% render 'dala-card', item: item %}{% endif %}{% endfor %}</div>
+  {% if search.performed and search.results_count == 0 %}<p class="empty-listing" data-native-search>No products match this search.</p>{% endif %}
+  <div data-native-search>{% render 'dala-next', pagination: paginate %}</div>
+  {% if settings.catalogue_mode %}<div class="load-more-wrap"><button type="button" class="button button--outline" data-search-more hidden>Load more</button></div>{% endif %}
+  {% endpaginate %}
+{% else %}
+  <script defer src="{{ 'dala-listing.js' | asset_url }}"></script>
+  {% paginate collection.products by 48 %}
+  <div data-collection-listing data-collection-key="{{ collection.handle | escape }}" data-section-id="{{ section.id }}"{% if collection.handle == 'all' %} data-catalogue-all{% endif %}>
+  <div class="browse-toolbar">
+  <div class="filter-group" aria-label="Product categories">
+  {% if active_parent %}
+    <a class="filter-chip{% if active_parent.object.handle == collection.handle %} is-active{% endif %}" href="{{ active_parent.url }}">All {{ active_parent.title | escape }}</a>
+    {% for child in active_parent.links %}<a class="filter-chip{% if child.object.handle == collection.handle %} is-active{% endif %}" href="{{ child.url }}">{{ child.title | escape }}</a>{% endfor %}
+  {% else %}
+    <a class="filter-chip is-active" href="{{ collection.url }}"{% if collection.handle == 'all' %} data-catalogue-category="" aria-current="true"{% endif %}>All</a>
+    {% for parent in navigation.links %}
+      <a class="filter-chip" href="{{ parent.url }}"{% if collection.handle == 'all' %} data-catalogue-category="{{ parent.object.handle | escape }}"{% endif %}>{{ parent.title | escape }}</a>
+    {% endfor %}
+  {% endif %}
+  </div>
+  <div class="browse-meta"><p class="result-count" role="status" aria-live="polite"><span data-catalogue-count>{{ collection.products_count }}</span> products</p>
+  <form method="get" data-sort>
+  {% assign selected_sort = collection.sort_by | default: collection.default_sort_by %}
+  <label for="sort-select">Sort</label><select id="sort-select" name="sort_by">
+  <option value="manual"{% if selected_sort == 'manual' %} selected{% endif %}>Featured order</option>
+  <option value="title-ascending"{% if selected_sort == 'title-ascending' %} selected{% endif %}>A–Z</option>
+  <option value="title-descending"{% if selected_sort == 'title-descending' %} selected{% endif %}>Z–A</option>
+  </select><noscript><button>Apply</button></noscript>
+  </form></div>
+  </div>
+  {% if collection.handle == 'all' %}
+    <div class="filter-group filter-group--sub" aria-label="Subcategories" data-catalogue-subfilters hidden></div>
+    {% for parent in navigation.links %}
+      {% if parent.links.size > 0 %}
+        <template data-catalogue-children="{{ parent.object.handle | escape }}">
+          <a class="filter-chip" href="{{ parent.url }}" data-catalogue-child="">All {{ parent.title | escape }}</a>
+          {% for child in parent.links %}<a class="filter-chip" href="{{ child.url }}" data-catalogue-child="{{ child.object.handle | escape }}">{{ child.title | escape }}</a>{% endfor %}
+        </template>
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+  <div data-catalogue-results>
+    <div id="product-grid" class="product-grid">{% for item in collection.products %}{% render 'dala-card', item: item %}{% endfor %}</div>
+    {% if collection.products_count == 0 %}<p class="empty-listing">{{ section.settings.empty | escape }}</p>{% endif %}
+    <div data-catalogue-pagination>{% render 'dala-next', pagination: paginate %}</div>
+  </div>
+  </div>
+  {% endpaginate %}
+{% endif %}
+</div>
+{% schema %}
+{"name":"Product listing","settings":[{"type":"link_list","id":"menu","label":"Category navigation menu"},{"type":"collection","id":"index_collection","label":"Collection to search in Catalogue Mode"},{"type":"text","id":"empty","label":"Empty collection message","default":"No products match these filters."},{"type":"text","id":"search_title","label":"Search heading","default":"Search Results"}]}
+{% endschema %}

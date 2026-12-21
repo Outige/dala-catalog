@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
+  <rect width="400" height="320" fill="#dcdccf"/>
+  <path d="M0 258h400v62H0z" fill="#fffaf0" opacity=".34"/>
+  <rect x="92" y="67" width="147" height="161" transform="rotate(-15 92 67)" fill="#789486"/><rect x="148" y="60" width="143" height="173" transform="rotate(12 148 60)" fill="#f8f4e8"/><path d="M185 107l50 50-50 50-50-50z" fill="#d58b6c"/><circle cx="284" cy="203" r="29" fill="#e0b85f"/>
+  <text x="24" y="286" fill="#26302f" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">DECOUPAGE &amp; ADHESIVES</text>
+  <path d="M24 34h47" stroke="#789486" stroke-width="5" stroke-linecap="round"/>
+</svg>

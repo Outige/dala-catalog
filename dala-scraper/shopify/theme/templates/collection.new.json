@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "dala-listing",
+      "settings": {
+        "menu": "dala-catalogue",
+        "empty": "New products will appear here when selected."
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

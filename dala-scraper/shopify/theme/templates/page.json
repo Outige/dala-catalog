@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "main": {
+      "type": "dala-page",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

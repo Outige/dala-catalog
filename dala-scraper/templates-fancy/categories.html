@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-shell">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ href(routes.home) }}">Home</a><span aria-hidden="true">/</span><span>Categories</span></nav>
+  <div class="page-intro"><h1>Categories</h1><p>Explore Dala products by type.</p></div>
+  <div class="category-tiles category-tiles--index">
+  {% for category in categories if category.product_ids %}
+    <a class="category-tile category-tile--{{ loop.index % 6 }}" href="{{ href(category.route) }}">
+      <span class="category-tile__image"><img src="{{ image_href(category.image) }}" alt="" loading="lazy" width="400" height="320"></span>
+      <span class="category-tile__label">{{ category.name }} <span aria-hidden="true">↗</span></span>
+    </a>
+  {% endfor %}
+  </div>
+</div>
+{% endblock %}

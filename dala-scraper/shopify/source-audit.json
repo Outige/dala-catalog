@@ -1,0 +1,58 @@
+{
+  "products": 799,
+  "categories": 41,
+  "categories_top_level": 11,
+  "new_products": 0,
+  "local_images": 3165,
+  "images_by_format": {
+    ".jpg": 3143,
+    ".svg": 16,
+    ".png": 6
+  },
+  "referenced_images_missing": [
+    [
+      "products/32177f431d59b44f/index.html",
+      "https://www.dala.co.za/files/63_NNUI.jpg"
+    ],
+    [
+      "products/391fb6128a99f424/index.html",
+      "https://www.dala.co.za/files/509_Se9n.jpg"
+    ],
+    [
+      "products/3b97cd2f18a3dc74/index.html",
+      "https://www.dala.co.za/files/826_FpuZ.jpg"
+    ],
+    [
+      "products/43583ea5649c9399/index.html",
+      "https://www.dala.co.za/files/1097_PCDP.jpg"
+    ],
+    [
+      "products/46add6aaef63ac8a/index.html",
+      "https://www.dala.co.za/files/1054_c3A3.jpg"
+    ],
+    [
+      "products/5e1877f996de0bb4/index.html",
+      "https://www.dala.co.za/files/1093_Z86g.jpg"
+    ],
+    [
+      "products/5e1877f996de0bb4/index.html",
+      "https://www.dala.co.za/files/1093_cvUg.jpg"
+    ],
+    [
+      "products/6a638b15caeea0a4/index.html",
+      "https://www.dala.co.za/files/570_TlCT.jpg"
+    ],
+    [
+      "products/d7335d1b58824548/index.html",
+      "https://www.dala.co.za/files/1062_Stcl.jpg"
+    ]
+  ],
+  "products_without_local_gallery": [],
+  "products_without_description": [
+    "0257fdc991477f43",
+    "798c4d320826df5e",
+    "e9a2986e6fe52679"
+  ],
+  "products_without_codes": 389,
+  "product_detail_links_to_review": []
+}

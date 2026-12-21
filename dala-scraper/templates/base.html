@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ item.title }} - Dala</title>
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+  <header id="header">
+    <nav id="main-menu" aria-label="Main navigation">
+      <div class="container nav-container">
+        <a class="brand" href="/" title="Dala"><img src="{{ logo }}" alt="Dala" id="headerlogo"></a>
+        <div class="nav-side">
+          <div class="enquiry">Enquire Now: 021 557 8003 or 021 557 8002 or 021 557 8211 or 021 557 8061 | kevin@dala.co.za</div>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="sr-only">Toggle navigation</span><span></span><span></span><span></span></button>
+          <ul id="nav-links" class="nav-links">
+            {% for link in nav %}{% if link.url in available or link.url == '/' %}<li><a href="{{ link.url }}"{% if item.url == link.url %} class="active"{% endif %}>{{ link.label }}</a></li>{% endif %}{% endfor %}
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  {% block presearch %}{% endblock %}
+  {% if item.type in ['home', 'product', 'page'] or item.url == '/search/' %}<section class="search-strip">
+    <div class="container">
+      <form id="site-search" action="/search/" method="get" role="search">
+        <input type="search" name="q" id="search-box_main" placeholder="Know what you are looking for? find it here..." aria-label="Search products">
+        <button type="submit" class="btn btn-primary" id="search-but-main">Search</button>
+      </form>
+    </div>
+  </section>{% endif %}
+  <main>{% block content %}{% endblock %}</main>
+  <footer id="footer">
+    <div class="container footer-grid">
+      <div class="footer-left"><div class="footer-links">{% for link in home.footer_links %}{% if link.url in available or link.url == '/' %}<a href="{{ link.url }}">{{ link.label }}</a> | {% endif %}{% endfor %}<a href="https://www.dala.co.za/files/KVArt_PAIA_2023.pdf" target="_blank" rel="noopener noreferrer">PAIA</a></div><div class="newsletter"><label for="newsletter-email">Subscribe to our newsletter:</label><div><input id="newsletter-email" type="email" disabled><button class="btn btn-primary" type="button" disabled>Subscribe</button></div></div></div>
+      <div class="footer-right"><div>Check us out and follow us here!</div><div class="social-links">{% for link in home.social %}{% if link.image %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer"><img src="{{ link.image.remote_url }}" alt="{{ link.image.alt_text or 'Social media' }}"></a>{% endif %}{% endfor %}</div><p>Ⓒ 2019 KV Art Pty Ltd. All rights reserved</p><p>Development by: <a href="http://www.blufusion.co.za/" target="_blank" rel="noopener noreferrer">blufusion.co.za</a></p></div>
+    </div>
+  </footer>
+  <script src="/js/site.js" defer></script>
+</body>
+</html>

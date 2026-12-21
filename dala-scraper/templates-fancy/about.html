@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-shell info-page">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ href(routes.home) }}">Home</a><span aria-hidden="true">/</span><span>About Dala</span></nav>
+  <h1>About Dala</h1>
+  {% if about_html %}<div class="rich-content about-content">{{ about_html|safe }}</div>{% else %}<p>Company information is currently unavailable.</p>{% endif %}
+</div>
+{% endblock %}
