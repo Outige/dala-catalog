@@ -1,38 +1,37 @@
 {% extends "base.html" %}
 {% from "components/card.html" import product_card with context %}
-{% macro category_chip(category, label, active, current) -%}
-<a class="filter-chip{% if active %} is-active{% endif %}" href="{{ href(category.route) }}"{% if category.key == current.key %} aria-current="page"{% endif %}>{{ label }}</a>
-{%- endmacro %}
 {% block content %}
-{% if current_category %}{% set category_path = category_ancestors + [current_category] %}{% set active_keys = category_path|map(attribute='key')|list %}{% set top_category = category_path[0] %}{% endif %}
-<div class="page-shell listing-page" data-listing-kind="{{ kind }}" data-active-category="{{ active_category or '' }}" data-active-child="{{ active_child or '' }}">
+{% set show_sidebar = current_category or kind == 'all' %}
+<div class="page-shell listing-page{% if show_sidebar %} catalogue-layout{% endif %}" data-listing-kind="{{ kind }}" data-active-category="{{ active_category or '' }}" data-active-child="{{ active_child or '' }}">
+  {%- if show_sidebar %}
+  {%- include "components/category-sidebar.html" %}
+  <div class="catalogue-content">
+  {%- endif %}
   <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ href(routes.home) }}">Home</a><span aria-hidden="true">/</span>{% if current_category %}<a href="{{ href(routes.categories) }}">Categories</a><span aria-hidden="true">/</span>{% for ancestor in category_ancestors %}<a href="{{ href(ancestor.route) }}">{{ ancestor.name }}</a><span aria-hidden="true">/</span>{% endfor %}{% endif %}<span>{{ title }}</span></nav>
   <div class="page-intro"><h1>{{ title }}</h1>{% if description %}<p>{{ description }}</p>{% endif %}</div>
   <div class="browse-toolbar">
+    {%- if show_sidebar %}
+    <button class="catalogue-drawer-toggle button button--outline" type="button" aria-controls="catalogue-sidebar" aria-expanded="false">Categories</button>
+    {%- else %}
     <div class="filter-group" aria-label="Product categories">
-      {% if current_category %}
-        {{ category_chip(top_category, 'All ' ~ top_category.name, top_category.key == current_category.key, current_category) }}
-        {%- for child in top_category.children -%}{{ category_chip(child, child.name, child.key in active_keys, current_category) }}{%- endfor %}
-      {% else %}
-        <a class="filter-chip is-active" href="{{ href(route) }}" data-category="">All</a>
-        {% for category in page_categories %}<a class="filter-chip" href="{{ href(category.route) }}" data-category="{{ category.id }}">{{ category.name }}</a>{% endfor %}
-      {% endif %}
+      <a class="filter-chip is-active" href="{{ href(route) }}" data-category="">All</a>
+      {%- for category in page_categories %}<a class="filter-chip" href="{{ href(category.route) }}" data-category="{{ category.id }}">{{ category.name }}</a>{%- endfor %}
     </div>
+    {%- endif %}
     <div class="browse-meta"><p class="result-count" role="status" aria-live="polite"><span id="matching-count">{{ listing_ids|length }}</span> products</p><label for="sort-select">Sort</label><select id="sort-select"><option value="default">Featured order</option><option value="az">A–Z</option><option value="za">Z–A</option></select></div>
   </div>
-  {%- if current_category %}
-    {%- for branch in category_path[1:] if branch.children %}
-    <div class="filter-group filter-group--sub" aria-label="Subcategories of {{ branch.name }}">
-      {%- for child in branch.children -%}{{ category_chip(child, child.name, child.key in active_keys, current_category) }}{%- endfor %}
-    </div>
-    {%- endfor %}
-  {%- else %}
+  {%- if not show_sidebar %}
   <div id="subcategory-filters" aria-label="Subcategories" hidden></div>
   {%- endif %}
-  {% if kind == 'search' %}<div id="search-message" class="search-message">Enter a product name or code to search.</div>{% endif %}
+  {%- if kind == 'search' %}
+  <div id="search-message" class="search-message">Enter a product name or code to search.</div>
+  {%- endif %}
   <div id="product-grid" class="product-grid">{% for card in cards %}{{ product_card(card, route) }}{% endfor %}</div>
   <div id="empty-listing" class="empty-listing" {% if listing_ids %}hidden{% endif %}>{% if kind == 'new' %}New products will appear here when selected.{% elif kind == 'search' %}{% else %}No products match these filters.{% endif %}</div>
   <button id="load-more" class="button button--outline load-more" type="button" {% if listing_ids|length <= 48 %}hidden{% endif %}>Load more</button>
   <script id="listing-ids" type="application/json">{{ listing_json|safe }}</script>
+  {%- if show_sidebar %}
+  </div>
+  {%- endif %}
 </div>
 {% endblock %}

@@ -21,6 +21,8 @@ class PageParser(HTMLParser):
         self.refs = []
         self.card_ids = []
         self.category_links = []
+        self.sidebar_links = []
+        self.sidebar_current_links = []
         self.in_category_links = False
         self.listing_data = []
         self.in_listing = False
@@ -34,6 +36,10 @@ class PageParser(HTMLParser):
             self.in_category_links = True
         if self.in_category_links and tag == "a" and attrs.get("href"):
             self.category_links.append(attrs["href"])
+        if tag == "a" and "category-tree__link" in attrs.get("class", "").split() and attrs.get("href"):
+            self.sidebar_links.append(attrs["href"])
+            if attrs.get("aria-current") == "page":
+                self.sidebar_current_links.append(attrs["href"])
         if tag in {"a", "link"} and attrs.get("href"):
             self.refs.append((tag, attrs["href"]))
         if tag in {"script", "img"} and attrs.get("src"):
@@ -137,6 +143,16 @@ def validate_source_taxonomy(index_script, products, source_categories, product_
     actual_routes = {route for route in page_parsers if route.startswith("category/")}
     if expected_routes != actual_routes:
         hard.append("Generated category routes differ from the source category tree.")
+    sidebar_routes = expected_routes | {"all-products/index.html"}
+    for route, parser in page_parsers.items():
+        if route in sidebar_routes:
+            expected_sidebar = {relpath(target, Path(route).parent.as_posix()) for target in sidebar_routes}
+            if set(parser.sidebar_links) != expected_sidebar or len(parser.sidebar_links) != len(expected_sidebar):
+                hard.append(f"Category sidebar differs from source route tree: {route}")
+            if parser.sidebar_current_links != ["index.html"]:
+                hard.append(f"Category sidebar has an incorrect active route: {route}")
+        elif parser.sidebar_links:
+            hard.append(f"Category sidebar appears outside catalogue listings: {route}")
     for key in keys.values():
         route = f"category/{key}/index.html"
         parser = page_parsers.get(route)

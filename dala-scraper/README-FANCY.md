@@ -76,6 +76,8 @@ The catalogue follows `data/product_index.json` and the recursive `children` lin
 
 To replace tile art, update the `image` path. The source controls category labels, order, children and product memberships; refresh the scraped data to update those. Subcategory routes use slugs derived from the source URLs and retain the full hierarchy.
 
+All Products and category listings render a shared navigation tree from the source taxonomy. The desktop sidebar stays visible while browsing the product grid. On screens up to 1024px, use the Categories button to open the drawer. Category labels navigate to their existing routes; chevrons independently expand branches. The current path is revealed automatically, and branch expansion is retained within the browser session when storage is available.
+
 Review `reports/category-source-audit.json` for the December 2026 source comparison, and `reports/fancy-build.json` for coverage, listing-only products, unmapped products and empty categories. `validate-fancy.py` verifies every source category, listing membership and product tag.
 
 ## Edit site settings and styles

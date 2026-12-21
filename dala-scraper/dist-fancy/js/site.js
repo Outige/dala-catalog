@@ -246,6 +246,161 @@
     return link;
   }
 
+  function setupCatalogueNavigation() {
+    const page = document.querySelector(".catalogue-layout");
+    if (!page) return;
+    const sidebar = page.querySelector(".catalogue-sidebar");
+    const trigger = page.querySelector(".catalogue-drawer-toggle");
+    const close = sidebar.querySelector(".catalogue-drawer-close");
+    const backdrop = page.querySelector(".catalogue-drawer-backdrop");
+    const mobile = matchMedia("(max-width: 1024px)");
+    const storageKey = "dala:catalogue:expanded";
+    const nodes = new Map();
+    for (const item of sidebar.querySelectorAll(".category-tree__item")) {
+      const row = item.firstElementChild;
+      const link = row.querySelector(".category-tree__link");
+      const button = row.querySelector(".category-tree__toggle");
+      const group = button ? document.getElementById(button.getAttribute("aria-controls")) : null;
+      nodes.set(item.dataset.categoryKey, { row, link, button, group });
+    }
+
+    function setExpanded(node, expanded) {
+      if (!node.button) return;
+      node.group.hidden = !expanded;
+      node.button.setAttribute("aria-expanded", String(expanded));
+      node.button.setAttribute("aria-label", (expanded ? "Collapse " : "Expand ") + node.link.textContent.trim());
+    }
+
+    function saveExpanded() {
+      const expanded = [...nodes].filter(([, node]) => node.group && !node.group.hidden).map(([key]) => key);
+      try { sessionStorage.setItem(storageKey, JSON.stringify(expanded)); } catch (_) { /* file browsing may deny storage */ }
+    }
+
+    try {
+      const stored = JSON.parse(sessionStorage.getItem(storageKey) || "[]");
+      if (Array.isArray(stored)) {
+        for (const key of stored) {
+          if (nodes.has(key)) setExpanded(nodes.get(key), true);
+        }
+      }
+    } catch (_) { /* retain the default tree */ }
+
+    let activeKey = null;
+
+    function revealActive() {
+      const row = nodes.get(activeKey)?.row;
+      if (!row || !sidebar.getClientRects().length) return;
+      const bounds = sidebar.getBoundingClientRect();
+      const selected = row.getBoundingClientRect();
+      if (selected.bottom > bounds.bottom) sidebar.scrollTop += selected.bottom - bounds.bottom + 12;
+      else if (selected.top < bounds.top) sidebar.scrollTop -= bounds.top - selected.top + 12;
+    }
+
+    function updateActive() {
+      const query = params();
+      const category = page.dataset.activeCategory || query.get("cat") || "";
+      const sub = page.dataset.activeCategory ? page.dataset.activeChild : query.get("sub") || "";
+      const requested = category && sub && sub !== "all" ? category + "/" + sub : category;
+      const next = nodes.has(requested) ? requested : nodes.has(category) ? category : "";
+      if (next === activeKey) return;
+      activeKey = next;
+      for (const [key, node] of nodes) {
+        const current = key === activeKey;
+        const ancestor = Boolean(key && activeKey.startsWith(key + "/"));
+        node.row.classList.toggle("is-active", current);
+        node.row.classList.toggle("is-ancestor", ancestor);
+        if (current) node.link.setAttribute("aria-current", "page");
+        else node.link.removeAttribute("aria-current");
+        if (current || ancestor) setExpanded(node, true);
+      }
+      saveExpanded();
+      requestAnimationFrame(revealActive);
+    }
+
+    for (const node of nodes.values()) {
+      if (node.button) {
+        node.button.addEventListener("click", () => {
+          setExpanded(node, node.group.hidden);
+          saveExpanded();
+        });
+      }
+    }
+    updateActive();
+    addEventListener("dala:querychange", updateActive);
+    addEventListener("popstate", updateActive);
+
+    const background = [
+      document.querySelector(".skip-link"),
+      document.querySelector(".site-header"),
+      page.querySelector(".catalogue-content"),
+      document.querySelector(".site-footer"),
+    ].filter(Boolean);
+    let previousInert = [];
+    let drawerOpen = false;
+
+    function openDrawer() {
+      if (!mobile.matches || drawerOpen) return;
+      drawerOpen = true;
+      sidebar.classList.add("is-open");
+      sidebar.setAttribute("role", "dialog");
+      sidebar.setAttribute("aria-modal", "true");
+      trigger.setAttribute("aria-expanded", "true");
+      backdrop.hidden = false;
+      document.body.classList.add("catalogue-drawer-open");
+      previousInert = background.map(element => element.inert);
+      background.forEach(element => { element.inert = true; });
+      close.focus();
+      revealActive();
+    }
+
+    function closeDrawer(restoreFocus = true) {
+      if (!drawerOpen) return;
+      drawerOpen = false;
+      const wasCloseFocused = document.activeElement === close;
+      sidebar.classList.remove("is-open");
+      sidebar.removeAttribute("role");
+      sidebar.removeAttribute("aria-modal");
+      trigger.setAttribute("aria-expanded", "false");
+      backdrop.hidden = true;
+      document.body.classList.remove("catalogue-drawer-open");
+      background.forEach((element, index) => { element.inert = previousInert[index]; });
+      if (restoreFocus) trigger.focus();
+      else if (wasCloseFocused && !mobile.matches) nodes.get(activeKey)?.link.focus();
+    }
+
+    trigger.addEventListener("click", openDrawer);
+    close.addEventListener("click", () => closeDrawer());
+    backdrop.addEventListener("click", () => closeDrawer());
+    sidebar.addEventListener("click", event => {
+      if (event.target.closest(".category-tree__link")) {
+        saveExpanded();
+        closeDrawer();
+      }
+    });
+    mobile.addEventListener("change", event => {
+      if (!event.matches) closeDrawer(false);
+    });
+    document.addEventListener("keydown", event => {
+      if (!drawerOpen) return;
+      if (event.key === "Escape") {
+        event.preventDefault();
+        closeDrawer();
+      } else if (event.key === "Tab") {
+        const focusable = [...sidebar.querySelectorAll("a[href], button:not([disabled])")]
+          .filter(element => element.getClientRects().length);
+        const first = focusable[0], last = focusable[focusable.length - 1];
+        if (event.shiftKey && (document.activeElement === first || !sidebar.contains(document.activeElement))) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && (document.activeElement === last || !sidebar.contains(document.activeElement))) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+    });
+    page.classList.add("is-enhanced");
+  }
+
   function setupListing() {
     const page = document.querySelector(".listing-page");
     if (!page) return;
@@ -417,6 +572,7 @@
   setupImageFallbacks();
   setupSearch();
   setupListing();
+  setupCatalogueNavigation();
   setupGallery();
   setupContactForm();
 })();
