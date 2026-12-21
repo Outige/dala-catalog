@@ -203,7 +203,10 @@ def scan():
                              collections=[*row["categories"], *row["subcategories"], "all"]))
 
     for dirname in ("images", "assets/images/site", "assets/images/products"):
-        for file in sorted(safe_file(SOURCE, dirname).iterdir()):
+        directory = safe_file(SOURCE, dirname)
+        if not directory.exists():
+            continue
+        for file in sorted(directory.iterdir()):
             if file.suffix.lower() in IMAGE_EXTENSIONS:
                 add_image("index.html", file.relative_to(SOURCE).as_posix())
     for collection in collections:

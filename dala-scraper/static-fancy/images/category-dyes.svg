@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
-  <rect width="400" height="320" fill="#d2ddd9"/>
-  <path d="M0 258h400v62H0z" fill="#fffaf0" opacity=".34"/>
-  <path d="M192 41c-19 61-87 101-87 155a87 87 0 0 0 174 0c0-54-68-94-87-155z" fill="#3e8c90"/><path d="M138 185c8 39 29 52 55 52" fill="none" stroke="#a9d5d0" stroke-width="17" stroke-linecap="round"/><circle cx="306" cy="133" r="24" fill="#e4b55a"/><circle cx="82" cy="133" r="16" fill="#cc755e"/>
-  <text x="24" y="286" fill="#26302f" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">DYES</text>
-  <path d="M24 34h47" stroke="#3e8c90" stroke-width="5" stroke-linecap="round"/>
-</svg>

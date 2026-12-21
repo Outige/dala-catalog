@@ -6,7 +6,7 @@
   <div class="category-tiles category-tiles--index">
   {% for category in categories if category.product_ids %}
     <a class="category-tile category-tile--{{ loop.index % 6 }}" href="{{ href(category.route) }}">
-      <span class="category-tile__image"><img src="{{ image_href(category.image) }}" alt="" loading="lazy" width="400" height="320"></span>
+      {% if category.image %}<span class="category-tile__image"><img src="{{ image_href(category.image) }}" alt="" loading="lazy" width="400" height="320"></span>{% endif %}
       <span class="category-tile__label">{{ category.name }} <span aria-hidden="true">↗</span></span>
     </a>
   {% endfor %}

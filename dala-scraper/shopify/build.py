@@ -33,7 +33,6 @@ def package_theme():
     data = scan()
     cats = {f"cat{i}": {"type": "category", "settings": {
         "collection": cat["handle"],
-        "source_art": "clay.jpg" if cat["key"] == "clay-dough" else f"category-{cat['key']}.svg",
     }} for i, cat in enumerate(c for c in data["collections"][:-2] if not c["parent"])}
     home_tiles = section("categories", all_url=ALL)
     home_tiles.update(blocks=cats, block_order=list(cats))

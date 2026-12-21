@@ -1,9 +1,9 @@
 {
   "sections": [
-    {"type": "hero", "image": "images/hero-studio.svg", "mobile_image": "images/hero-studio-mobile.svg", "eyebrow": "Dala catalogue", "title": "Explore Dala products", "link": "all-products", "link_label": "Explore products"},
+    {"type": "hero", "image": "images/hero-shopify.jpg", "mobile_image": null, "eyebrow": "Dala catalogue", "title": "Explore Dala products", "link": "all-products", "link_label": "Explore products"},
     {"type": "categories", "title": "Explore categories"},
     {"type": "new_products", "title": "New products", "enabled": false},
-    {"type": "banner", "image": "images/collection-banner.svg", "mobile_image": "images/collection-banner-mobile.svg", "title": "Explore the full collection", "link": "all-products", "link_label": "View all products"},
+    {"type": "banner", "image": "images/banner-shopify.jpg", "mobile_image": null, "title": "Explore the full collection", "link": "all-products", "link_label": "View all products"},
     {"type": "featured", "title": "Featured ranges", "product_ids": [], "category_ids": ["paint", "craft", "drawing"]},
     {"type": "catalogue", "title": "Digital catalogue"}
   ]

@@ -1,58 +1,58 @@
 {
   "categories": [
-    {"id": "paint", "name": "Paint & Mediums", "image": "images/category-paint.svg", "source_category_ids": ["2272055d114df9e8"], "children": [
+    {"id": "paint", "name": "Paint & Mediums", "image": "images/category-paint.jpg", "source_category_ids": ["2272055d114df9e8"], "children": [
       {"id": "acrylic", "name": "Acrylic", "source_category_ids": ["49636f8273a97fee"]},
       {"id": "craft-paint", "name": "Craft paint", "source_category_ids": ["815fba7ffe046381", "715a6852088397e0", "54a9579031cfdc9e"]},
       {"id": "fabric", "name": "Fabric paint", "source_category_ids": ["6f29e682d3b1f763"]},
       {"id": "fine-art", "name": "Fine art paint", "source_category_ids": ["79d1694d07ce50cd", "ce78e74e3d01a2d9", "9f8f1229868d2afa"]}
     ]},
-    {"id": "clay-dough", "name": "Clay & Dough", "image": "images/clay.jpg", "source_category_ids": ["3a758c676f5b8b7e"], "children": [
+    {"id": "clay-dough", "name": "Clay & Dough", "image": "images/category-clay-dough.jpg", "source_category_ids": ["3a758c676f5b8b7e"], "children": [
       {"id": "dough", "name": "Dough", "source_category_ids": ["1e74d2ae6215a129"]},
       {"id": "clay", "name": "Clay", "source_category_ids": ["b91cd655d819b904", "1ea6e05fe2ed66e1", "cbd8e0fb9fd66c3e", "376612786ad509b9"]},
       {"id": "sand-foam", "name": "Sand & foam", "source_category_ids": ["3e3fbabd7934d079", "defdfce3f0ba9347"]}
     ]},
-    {"id": "drawing", "name": "Drawing", "image": "images/category-drawing.svg", "source_category_ids": ["3d99f0b789a302d5"], "children": [
+    {"id": "drawing", "name": "Drawing", "image": "images/category-drawing.jpg", "source_category_ids": ["3d99f0b789a302d5"], "children": [
       {"id": "pencils", "name": "Pencils", "source_category_ids": ["f4d86481e4740af6"]},
       {"id": "markers-ink", "name": "Markers & ink", "source_category_ids": ["a7d9d8ac722b2ec1", "5531e2a2c64a3dcd"]},
       {"id": "pastels-crayons", "name": "Pastels & crayons", "source_category_ids": ["a39918661593fa30", "463916228020c0c6"]}
     ]},
-    {"id": "craft", "name": "Craft Materials", "image": "images/category-craft.svg", "source_category_ids": ["835d23ff7292a220"], "children": [
+    {"id": "craft", "name": "Craft Materials", "image": "images/category-craft.jpg", "source_category_ids": ["835d23ff7292a220"], "children": [
       {"id": "beads", "name": "Beads & embellishments", "source_category_ids": ["e99b29019a9c203c", "1dfce648bbb7882b"]},
       {"id": "foam-sheets", "name": "Foam & sheets", "source_category_ids": ["52684b04909869b4", "5c6ec65bd66546a3", "36e4e30f452594d3"]},
       {"id": "wood-natural", "name": "Wood & natural materials", "source_category_ids": ["8bef824a8997c8f2", "add78165324960e7"]}
     ]},
-    {"id": "decoupage", "name": "Decoupage & Adhesives", "image": "images/category-decoupage.svg", "source_category_ids": ["bc8c0a28e8ec481b"], "children": [
+    {"id": "decoupage", "name": "Decoupage & Adhesives", "image": "images/category-decoupage.jpg", "source_category_ids": ["bc8c0a28e8ec481b"], "children": [
       {"id": "adhesives", "name": "Adhesives", "source_category_ids": ["169cfc0dc9a4ee4d"]},
       {"id": "decoupage", "name": "Decoupage", "source_category_ids": ["c9649b54c90d598a"]},
       {"id": "cutting", "name": "Cutting tools", "source_category_ids": ["84239c3299add5c1"]}
     ]},
-    {"id": "brushes", "name": "Brushes", "image": "images/category-brushes.svg", "source_category_ids": ["69854c43334c628e"], "children": [
+    {"id": "brushes", "name": "Brushes", "image": "images/category-brushes.jpg", "source_category_ids": ["69854c43334c628e"], "children": [
       {"id": "brush-sets", "name": "Brush sets", "source_category_ids": ["b06e1d906eeed373"]},
       {"id": "applicators", "name": "Applicators", "source_category_ids": ["7084a8b6eef787c8"]}
     ]},
-    {"id": "canvas-paper", "name": "Canvas & Paper", "image": "images/category-canvas-paper.svg", "source_category_ids": ["4f3e045155cdd77b"], "children": [
+    {"id": "canvas-paper", "name": "Canvas & Paper", "image": "images/category-canvas-paper.jpg", "source_category_ids": ["4f3e045155cdd77b"], "children": [
       {"id": "canvas", "name": "Canvas", "source_category_ids": ["a0a197701307c86c", "0c327b23bc17be71", "7b01c28e1340fbab", "004c4af81b2f5124", "b89481175a78c80a", "db68d05b5ee3e105", "9bb12f1c3569cc36"]},
       {"id": "paper", "name": "Paper", "source_category_ids": ["fc1151f54c1c7a54"]},
       {"id": "panels", "name": "Art panels", "source_category_ids": ["e760cfc835678965", "5a0fae8296c3dcab"]}
     ]},
-    {"id": "dyes", "name": "Dyes", "image": "images/category-dyes.svg", "source_category_ids": ["45267d1740971de0"], "children": [
+    {"id": "dyes", "name": "Dyes", "image": "images/category-dyes.jpg", "source_category_ids": ["45267d1740971de0"], "children": [
       {"id": "dye-kits", "name": "Dye kits", "source_category_ids": ["4d0e5eaf54756fba"]},
       {"id": "fibre-dyes", "name": "Fibre dyes", "source_category_ids": ["e283f26bdc676f37", "010920811097473a"]}
     ]},
-    {"id": "kids", "name": "Kids & Kits", "image": "images/category-kids.svg", "source_category_ids": ["273e551c887a9f44"], "children": [
+    {"id": "kids", "name": "Kids & Kits", "image": "images/category-kids.jpg", "source_category_ids": ["273e551c887a9f44"], "children": [
       {"id": "kits", "name": "Creative kits", "source_category_ids": ["3af6443285a72d72", "d1dec9a109bb8441"]},
       {"id": "slime", "name": "Slime", "source_category_ids": ["03c9815687bc6fec"]}
     ]},
-    {"id": "stationery", "name": "Stationery", "image": "images/category-stationery.svg", "source_category_ids": ["c999640b4f224b47"], "children": [
+    {"id": "stationery", "name": "Stationery", "image": "images/category-stationery.jpg", "source_category_ids": ["c999640b4f224b47"], "children": [
       {"id": "writing", "name": "Pens & pencils", "source_category_ids": ["478c43159fcebd86", "004fced1755b3d45"]},
       {"id": "essentials", "name": "Essentials", "source_category_ids": ["02093d2e8f066b33", "617bbb1da30f9611", "7bc76d38ed2c4e07", "953ab8ba61926301"]}
     ]},
-    {"id": "tools", "name": "Tools & Accessories", "image": "images/category-tools.svg", "source_category_ids": ["9c2550a502b18409"], "children": [
+    {"id": "tools", "name": "Tools & Accessories", "image": "images/category-tools.jpg", "source_category_ids": ["9c2550a502b18409"], "children": [
       {"id": "artist-tools", "name": "Artist tools", "source_category_ids": ["f1840f739bc2fc54", "5816d1b581cee4f1", "0113e4d83f2c326b"]},
       {"id": "wearables", "name": "Aprons", "source_category_ids": ["4518fcf84b1d618f"]},
       {"id": "sculpting", "name": "Sculpting tools", "source_category_ids": ["37c432928cf0e184", "d776377e04d985d5"]}
     ]}
   ],
-  "fallback": {"id": "other", "name": "Other Products", "image": "images/category-other.svg"},
+  "fallback": {"id": "other", "name": "Other Products", "image": null},
   "product_overrides": {}
 }

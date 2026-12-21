@@ -5,7 +5,7 @@
   {% if section.get('enabled', true) %}
   {% if section.type == 'hero' %}
   <section class="campaign-hero" aria-labelledby="hero-title">
-    <picture>{% if section.mobile_image %}<source media="(max-width: 700px)" srcset="{{ image_href(section.mobile_image) }}">{% endif %}<img src="{{ image_href(section.image) }}" alt="" width="1600" height="680" fetchpriority="high"></picture>
+    <picture>{% if section.mobile_image %}<source media="(max-width: 700px)" srcset="{{ image_href(section.mobile_image) }}">{% endif %}<img src="{{ image_href(section.image) }}" alt="" width="2172" height="724" fetchpriority="high"></picture>
     <div class="campaign-hero__content">
       {% if section.eyebrow %}<p class="eyebrow">{{ section.eyebrow }}</p>{% endif %}
       <h1 id="hero-title">{{ section.title }}</h1>
@@ -18,7 +18,7 @@
     <div class="category-tiles">
     {% for category in categories if category.product_ids %}
       <a class="category-tile category-tile--{{ loop.index % 6 }}" href="{{ href(category.route) }}">
-        <span class="category-tile__image"><img src="{{ image_href(category.image) }}" alt="" loading="lazy" width="400" height="320"></span>
+        {% if category.image %}<span class="category-tile__image"><img src="{{ image_href(category.image) }}" alt="" loading="lazy" width="400" height="320"></span>{% endif %}
         <span class="category-tile__label">{{ category.name }} <span aria-hidden="true">↗</span></span>
       </a>
     {% endfor %}
@@ -33,7 +33,7 @@
   </section>
   {% elif section.type == 'banner' %}
   <section class="section-wrap"><div class="promo-banner">
-    <picture>{% if section.mobile_image %}<source media="(max-width: 700px)" srcset="{{ image_href(section.mobile_image) }}">{% endif %}<img src="{{ image_href(section.image) }}" alt="" loading="lazy" width="1400" height="460"></picture>
+    <picture>{% if section.mobile_image %}<source media="(max-width: 700px)" srcset="{{ image_href(section.mobile_image) }}">{% endif %}<img src="{{ image_href(section.image) }}" alt="" loading="lazy" width="2172" height="724"></picture>
     <div><h2>{{ section.title }}</h2>{% if section.link %}<a class="button button--light" href="{{ href(logical_route(section.link)) }}">{{ section.link_label|default('Explore') }}</a>{% endif %}</div>
   </div></section>
   {% elif section.type == 'featured' %}

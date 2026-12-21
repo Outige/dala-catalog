@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Dala contact details.">
   <title>Contact Us | Dala</title>
+  <link rel="icon" href="../images/dala-logo.png">
   <link rel="stylesheet" href="../css/theme.css">
   <link rel="stylesheet" href="../css/site.css">
   <script defer src="../data/search-index.js"></script>
@@ -15,7 +16,7 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="../index.html" aria-label="Dala home">
-        <img src="https://www.dala.co.za/images/logo.png" data-remote-src="https://www.dala.co.za/images/logo.png" alt="Dala" width="118" height="64"><span class="brand-word" hidden>Dala</span>
+        <img src="../images/dala-logo-white.png" data-remote-src="https://www.dala.co.za/images/logo.png" alt="Dala" width="118" height="64"><span class="brand-word" hidden>Dala</span>
       </a>
       <form class="site-search" role="search" action="../search/index.html" method="get" autocomplete="off">
         <label class="sr-only" for="site-search-input">Search products</label>
@@ -109,27 +110,61 @@
     </div>
   </header>
   <main id="main">
-<div class="page-shell info-page">
+<div class="page-shell info-page contact-page">
   <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><span>Contact Us</span></nav>
-  <h1>Contact Us</h1>
-  <div class="info-grid">
-    <section><h2>Get in touch</h2><p><strong>Email</strong><br><a href="mailto:kevin@dala.co.za">kevin@dala.co.za</a></p>
-      <p><strong>Telephone</strong><br>+ 27 (0)21 557 8003<br>+ 27 (0)21 557 8002<br>+ 27 (0)21 557 8211<br>+27 (0)21 577 8061</p>
-      <p><strong>Business hours</strong><br>Mon - Thurs: 8.00am - 4.30pm<br>Fri: 8.00am - 4.00pm</p>
-    </section>
-    <section><h2>Physical address</h2><p>16 Killarney Ave<br>Killarney Gardens<br>Milnerton, 7441<br>Western Cape, RSA</p>
-      <h2>Postal address</h2><p>PO Box 430<br>Tableview, 7439<br>Western Cape, RSA</p>
-    </section>
+  <div class="page-intro">
+    <h1>Contact Us</h1>
+    <p>Have a question about Dala or our products? Get in touch.</p>
+  </div>
+  <div class="contact-layout">
+    <form class="contact-form" method="post" aria-labelledby="contact-form-title">
+      <h2 id="contact-form-title">Send us a message</h2>
+      <div class="contact-fields">
+        <div class="contact-field">
+          <label for="contact-name">Name</label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+        </div>
+        <div class="contact-field">
+          <label for="contact-email">Email address</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        </div>
+        <div class="contact-field contact-field--wide">
+          <label for="contact-subject">Subject</label>
+          <input id="contact-subject" name="subject" type="text" placeholder="How can we help?" required>
+        </div>
+        <div class="contact-field contact-field--wide">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="6" placeholder="Write your message here" required></textarea>
+        </div>
+      </div>
+      <div class="contact-actions">
+        <button class="button button--dark" type="submit" disabled>Send message <span aria-hidden="true">&#8599;</span></button>
+        <p class="contact-form__status" role="status">Prototype form. Please use email to send a message.</p>
+      </div>
+    </form>
+    <aside class="contact-details">
+      <h2>Get in touch</h2>
+      <div class="contact-detail"><h3>Email</h3><a href="mailto:tieg@dala.co.za">tieg@dala.co.za</a></div>
+      <div class="contact-detail"><h3>Business hours</h3><p>Mon - Thurs: 8.00am - 4.30pm<br>Fri: 8.00am - 4.00pm</p></div>
+      <div class="contact-detail"><h3>Physical address</h3><p>16 Killarney Ave<br>Killarney Gardens<br>Milnerton, 7441<br>Western Cape, RSA</p></div>
+      <div class="contact-detail"><h3>Postal address</h3><p>PO Box 430<br>Tableview, 7439<br>Western Cape, RSA</p></div>
+    </aside>
   </div>
 </div>
 </main>
   <footer class="site-footer">
     <div class="footer-inner">
-      <div class="footer-brand"><a href="../index.html">Dala</a><p>Product catalogue</p></div>
+      <div class="footer-brand">
+        <a href="../index.html" aria-label="Dala home">
+          <img src="../images/dala-logo-white.png" data-remote-src="https://www.dala.co.za/images/logo.png" alt="Dala" width="118" height="74"><span class="brand-word" hidden>Dala</span>
+        </a>
+        <p>Product catalogue</p>
+      </div>
       <div><h2>Explore</h2><a href="../categories/index.html">Categories</a><a href="../all-products/index.html">All Products</a></div>
       <div><h2>Information</h2><a href="https://indd.adobe.com/view/4cfe9dd9-c1e6-4bd5-8273-4237b3a3384f" target="_blank" rel="noopener">Digital catalogue</a><a href="../about/index.html">About Dala</a><a href="index.html">Contact Us</a></div>
-      <div><h2>Contact</h2><a href="mailto:kevin@dala.co.za">kevin@dala.co.za</a><a href="tel:+27(0)215578003">+ 27 (0)21 557 8003</a></div>
+      <div><h2>Contact</h2><a href="mailto:tieg@dala.co.za">tieg@dala.co.za</a></div>
     </div>
+    <div class="footer-credit">Powered by <a href="https://evensoft.co.za/">EvenSoft</a></div>
   </footer>
 </body>
 </html>

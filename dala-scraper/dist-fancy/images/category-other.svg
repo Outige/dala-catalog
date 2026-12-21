@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
-  <rect width="400" height="320" fill="#dcded9"/>
-  <path d="M0 258h400v62H0z" fill="#fffaf0" opacity=".34"/>
-  <rect x="83" y="96" width="104" height="126" rx="8" fill="#68817b"/><rect x="165" y="60" width="125" height="159" rx="8" fill="#e4b65e"/><circle cx="268" cy="194" r="52" fill="#c87963"/><circle cx="268" cy="194" r="18" fill="#f8f4e9"/>
-  <text x="24" y="286" fill="#26302f" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">OTHER PRODUCTS</text>
-  <path d="M24 34h47" stroke="#68817b" stroke-width="5" stroke-linecap="round"/>
-</svg>

@@ -1,6 +1,9 @@
 {
   "catalogue_url": "https://indd.adobe.com/view/4cfe9dd9-c1e6-4bd5-8273-4237b3a3384f",
   "logo_url": "https://www.dala.co.za/images/logo.png",
+  "logo_image": "images/dala-logo-white.png",
+  "favicon_image": "images/dala-logo.png",
+  "footer_logo_image": "images/dala-logo-white.png",
   "navigation": [
     {"label": "Categories", "route": "categories"},
     {"label": "All Products", "route": "all-products"},
@@ -8,8 +11,7 @@
     {"label": "Contact Us", "route": "contact"}
   ],
   "contact": {
-    "email": "kevin@dala.co.za",
-    "telephone": ["+ 27 (0)21 557 8003", "+ 27 (0)21 557 8002", "+ 27 (0)21 557 8211", "+27 (0)21 577 8061"],
+    "email": "tieg@dala.co.za",
     "business_hours": ["Mon - Thurs: 8.00am - 4.30pm", "Fri: 8.00am - 4.00pm"],
     "postal_address": ["PO Box 430", "Tableview, 7439", "Western Cape, RSA"],
     "physical_address": ["16 Killarney Ave", "Killarney Gardens", "Milnerton, 7441", "Western Cape, RSA"]

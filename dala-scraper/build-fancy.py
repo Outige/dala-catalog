@@ -245,6 +245,9 @@ def validate_config(mapping, new, home, site, products, source_categories):
                 raise ValueError("featured category_ids must be known slugs")
     external_url(site.get("catalogue_url"), "catalogue_url")
     external_url(site.get("logo_url"), "logo_url")
+    asset(site.get("logo_image"), "logo_image")
+    asset(site.get("favicon_image"), "favicon_image")
+    asset(site.get("footer_logo_image"), "footer_logo_image")
     nav = site.get("navigation")
     if not isinstance(nav, list) or not nav or any(x.get("route") not in {"new", "categories", "all-products", "catalogue", "contact"} for x in nav):
         raise ValueError("site-fancy.json navigation contains invalid routes")

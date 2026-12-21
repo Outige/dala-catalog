@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
-  <rect width="400" height="320" fill="#d5dfd7"/>
-  <path d="M0 258h400v62H0z" fill="#fffaf0" opacity=".34"/>
-  <g transform="rotate(19 200 155)"><path d="M102 47h30l-4 90h-22z" fill="#d3b37d"/><path d="M103 20c-3 24 4 30 14 30s17-6 14-30l-14-18z" fill="#d66553"/><rect x="106" y="137" width="22" height="151" rx="9" fill="#527b74"/><path d="M191 44h30l-4 93h-22z" fill="#d3b37d"/><path d="M193 19c-1 21 4 28 13 28s14-7 13-28L206 1z" fill="#e4ac50"/><rect x="195" y="137" width="22" height="151" rx="9" fill="#334b53"/><path d="M279 47h30l-4 90h-22z" fill="#d3b37d"/><path d="M280 20c-3 24 4 30 14 30s17-6 14-30L294 2z" fill="#7698aa"/><rect x="283" y="137" width="22" height="151" rx="9" fill="#527b74"/></g>
-  <text x="24" y="286" fill="#26302f" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">BRUSHES</text>
-  <path d="M24 34h47" stroke="#527b74" stroke-width="5" stroke-linecap="round"/>
-</svg>

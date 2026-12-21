@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
-  <rect width="400" height="320" fill="#d7dce1"/>
-  <path d="M0 258h400v62H0z" fill="#fffaf0" opacity=".34"/>
-  <rect x="89" y="48" width="206" height="211" rx="8" fill="#667795"/><rect x="107" y="48" width="188" height="211" rx="5" fill="#fcf9ed"/><path d="M135 96h119M135 128h119M135 160h99M135 192h119" stroke="#b5c1c7" stroke-width="5"/><path d="M291 34l25 8-56 183-25-8z" fill="#e0af59"/><path d="M235 217l25 8-25 35z" fill="#d9c19c"/>
-  <text x="24" y="286" fill="#26302f" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">STATIONERY</text>
-  <path d="M24 34h47" stroke="#667795" stroke-width="5" stroke-linecap="round"/>
-</svg>

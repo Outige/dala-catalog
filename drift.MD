@@ -1,0 +1,15 @@
+# Local prototype / Shopify drift
+
+Last reviewed 2026-12-21 against the live Dala 3.0 Catalogue Shopify theme. The local prototype is built from `dala-scraper/` into `dala-scraper/dist-fancy/`.
+
+| Area | Local prototype | Live Shopify |
+| --- | --- | --- |
+| Contact Us | Responsive contact form with name, email, subject and message. Required fields are validated in the browser. For now, submission is prevented and the form offers the email address for actual enquiries. | The catalogue contact page at `/pages/dala-contact` displays static contact details in the generic page template. |
+| Contact details | Displays `tieg@dala.co.za` on the contact page and in the footer. Telephone numbers have been removed. | Displays the previous contact email and telephone numbers on the catalogue contact page and in the footer. |
+| Browser favicon | Uses the Dala logo as the tab icon on every catalogue page. | The live theme has no explicit favicon setting or link. |
+| Header branding | Uses the supplied white Dala logo on a dark header with contrasting navigation. | The live theme uses its existing logo on a light header. |
+| Footer branding | Displays the supplied white Dala logo on the dark footer. | The footer displays the brand name as text. |
+| Website credit | Footer includes [Powered by EvenSoft](https://evensoft.co.za/). | The footer has no EvenSoft credit. |
+| Homepage artwork | The hero and secondary banner use locally downloaded artwork from Shopify Files. The same artwork is used on mobile with a responsive crop. | The live theme has hero and banner image pickers, with no images assigned in its homepage template at the time of review. |
+
+The local contact form layout and behavior are in `templates-fancy/contact.html`, `static-fancy/css/site.css` and `static-fancy/js/site.js` under `dala-scraper/`. Shared branding and contact settings are in `templates-fancy/base.html` and `config-fancy/site-fancy.json`. Homepage artwork is configured in `config-fancy/homepage-fancy.json`. Use this file to track local changes for a future Shopify sync.

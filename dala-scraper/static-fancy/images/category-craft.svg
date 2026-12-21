@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
-  <rect width="400" height="320" fill="#e2d6da"/>
-  <path d="M0 258h400v62H0z" fill="#fffaf0" opacity=".34"/>
-  <circle cx="157" cy="121" r="59" fill="#ac697e"/><circle cx="157" cy="121" r="17" fill="#e2d6da"/><circle cx="280" cy="173" r="68" fill="#dfad5d"/><circle cx="280" cy="173" r="18" fill="#e2d6da"/><path d="M65 212c42-28 72-22 96 3 31 33 63 27 93-5" fill="none" stroke="#44695e" stroke-width="12" stroke-linecap="round"/>
-  <text x="24" y="286" fill="#26302f" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">CRAFT MATERIALS</text>
-  <path d="M24 34h47" stroke="#ac697e" stroke-width="5" stroke-linecap="round"/>
-</svg>

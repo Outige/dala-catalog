@@ -35,12 +35,11 @@
   }
 
   function setupImageFallbacks() {
-    const logo = document.querySelector(".brand img");
-    if (logo) {
+    for (const logo of document.querySelectorAll(".brand img, .footer-brand img")) {
       const fail = () => {
         if (tryRemoteImage(logo)) return;
         logo.hidden = true;
-        const word = document.querySelector(".brand-word");
+        const word = logo.parentElement.querySelector(".brand-word");
         if (word) word.hidden = false;
       };
       logo.addEventListener("error", fail);
@@ -381,9 +380,21 @@
     }
   }
 
+  function setupContactForm() {
+    const form = document.querySelector(".contact-form");
+    if (!form) return;
+    const status = form.querySelector(".contact-form__status");
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      status.textContent = "Thanks for trying the form. Please use the email address to send your message.";
+    });
+    form.querySelector('button[type="submit"]').disabled = false;
+  }
+
   setupNavigation();
   setupImageFallbacks();
   setupSearch();
   setupListing();
   setupGallery();
+  setupContactForm();
 })();

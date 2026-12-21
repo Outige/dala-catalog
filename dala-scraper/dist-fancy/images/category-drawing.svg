@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
-  <rect width="400" height="320" fill="#d4dce1"/>
-  <path d="M0 258h400v62H0z" fill="#fffaf0" opacity=".34"/>
-  <g transform="rotate(-22 200 160)"><rect x="116" y="49" width="35" height="200" fill="#e5b85e"/><path d="M116 49h35l-17-37z" fill="#f6e7c4"/><path d="M128 25l6-13 6 13z" fill="#273c4c"/><rect x="116" y="226" width="35" height="23" fill="#db7662"/><rect x="184" y="67" width="35" height="200" fill="#546c9d"/><path d="M184 67h35l-17-37z" fill="#f6e7c4"/><rect x="252" y="43" width="35" height="200" fill="#4a9996"/><path d="M252 43h35l-17-37z" fill="#f6e7c4"/></g>
-  <text x="24" y="286" fill="#26302f" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">DRAWING</text>
-  <path d="M24 34h47" stroke="#546c9d" stroke-width="5" stroke-linecap="round"/>
-</svg>

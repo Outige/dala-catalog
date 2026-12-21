@@ -18,7 +18,7 @@ Scraped images are cached persistently in `cache/product-images/`. Cache missing
 
 ## Edit images and homepage sections
 
-Put local replacements in `static-fancy/images/`. Image paths in configuration start with `images/`, for example `images/summer-hero.jpg`. Allowed formats are SVG, PNG, JPG, JPEG and WebP. Paths cannot leave that image directory. HTTPS image URLs are also accepted. The current hero, banner and category tiles use original SVG artwork. Run `python3 generate-category-art.py` after editing the category artwork generator.
+Put local replacements in `static-fancy/images/`. Image paths in configuration start with `images/`, for example `images/summer-hero.jpg`. Allowed formats are SVG, PNG, JPG, JPEG and WebP. Paths cannot leave that image directory. HTTPS image URLs are also accepted. The category tiles use locally downloaded Shopify collection images. The hero and secondary banner use wide artwork downloaded from Shopify Files. The Other Products fallback has no collection image.
 
 PNG or JPEG works without template changes. Export at these dimensions or larger in the same aspect ratio:
 
@@ -33,7 +33,7 @@ Use JPEG for photographs and PNG for flat artwork or transparency. Compress befo
 Edit `config-fancy/homepage-fancy.json`. To replace the hero:
 
 ```json
-{"type": "hero", "image": "images/hero-studio.svg", "mobile_image": "images/hero-studio-mobile.svg", "title": "Explore Dala products", "link": "all-products"}
+{"type": "hero", "image": "images/hero-shopify.jpg", "mobile_image": null, "title": "Explore Dala products", "link": "all-products"}
 ```
 
 becomes:
@@ -42,7 +42,7 @@ becomes:
 {"type": "hero", "image": "images/summer-hero.jpg", "mobile_image": "images/summer-hero-mobile.jpg", "title": "Explore Dala products", "link": "paint"}
 ```
 
-The section array is ordered: `hero`, `categories`, `new_products`, `banner`, `featured`, `catalogue`. Keep each section once in that order. Add `"enabled": false` to hide a section, or change it to `true` to show it again. For example, `{"type": "banner", "enabled": false, "image": "images/collection-banner.svg"}` hides the second banner. Optional text, images and links can be cleared to simplify a section. The supported `link` values are `all-products`, `categories`, `new`, or a category slug such as `paint`. For a new campaign image, edit `banner.image` and optionally `banner.mobile_image` the same way. Change each category's `image` in `config-fancy/category-mapping.json` to swap a tile. Rebuild after every config or asset change.
+The section array is ordered: `hero`, `categories`, `new_products`, `banner`, `featured`, `catalogue`. Keep each section once in that order. Add `"enabled": false` to hide a section, or change it to `true` to show it again. For example, `{"type": "banner", "enabled": false, "image": "images/banner-shopify.jpg"}` hides the second banner. Optional text, images and links can be cleared to simplify a section. The supported `link` values are `all-products`, `categories`, `new`, or a category slug such as `paint`. For a new campaign image, edit `banner.image` and optionally `banner.mobile_image` the same way. Change each category's `image` in `config-fancy/category-mapping.json` to swap a tile. Rebuild after every config or asset change.
 
 ## Curate products
 
@@ -71,7 +71,7 @@ For featured products, edit the `featured.product_ids` array in `config-fancy/ho
 Example rename:
 
 ```json
-{"id": "paint", "name": "Paint & Mediums", "image": "images/category-paint.svg", "source_category_ids": ["2272055d114df9e8"]}
+{"id": "paint", "name": "Paint & Mediums", "image": "images/category-paint.jpg", "source_category_ids": ["2272055d114df9e8"]}
 ```
 
 Change only `name` to `"Paints & Mediums"` to keep links stable. To replace its tile art, change `image` to `"images/paint-tile.jpg"` after putting the file under `static-fancy/images/`. Reorder category objects to change navigation and homepage order. Slugs use lowercase letters, digits and hyphens; changing a slug changes the generated URL.
@@ -86,9 +86,9 @@ Overrides add memberships. `paint` alone adds the parent; `paint/acrylic` adds t
 
 ## Edit site settings and styles
 
-`config-fancy/site-fancy.json` holds `logo_url`, `catalogue_url`, ordered `navigation`, and verified `contact` values. Change a label or move an item in `navigation` to alter the header. Route keys are `new`, `categories`, `all-products`, `catalogue` and `contact`. The footer has its own minimal links in `templates-fancy/base.html`.
+`config-fancy/site-fancy.json` holds `logo_image`, `footer_logo_image`, `favicon_image`, the remote `logo_url` fallback, `catalogue_url`, ordered `navigation`, and `contact` values. Change a label or move an item in `navigation` to alter the header. Route keys are `new`, `categories`, `all-products`, `catalogue` and `contact`. The footer has its own minimal links in `templates-fancy/base.html`.
 
-The catalogue URL is set to the verified Adobe catalogue supplied by the site owner. To change it, replace `catalogue_url` with another verified HTTPS URL. The header, homepage and footer use it. The email, telephone, hours and addresses in `contact` were transcribed from `data/pages.json`'s Contact Us record; update them only when verified.
+The catalogue URL is set to the verified Adobe catalogue supplied by the site owner. To change it, replace `catalogue_url` with another verified HTTPS URL. The header, homepage and footer use it. The contact email is configured directly in `contact.email`. Hours and addresses come from the scraped Contact Us record. The prototype contact form validates locally and has no submission backend.
 
 Change palette, typography, spacing, maximum width, gutter, card image aspect ratio and radii in `static-fancy/css/theme.css`. For example, change `--page: #f1f1f1;` to `--page: #ececec;`. Change grid breakpoints and component layouts in `static-fancy/css/site.css`; the `.product-grid` rules set 2 columns on phones, 3 at 600px, 4 at 768px, 6 at 1100px and 7 at 1440px. Change `--card-ratio: 1 / 1` to `4 / 5` for taller white image containers; images themselves retain `object-fit: contain`.
 

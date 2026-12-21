@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
-  <rect width="400" height="320" fill="#ded9ce"/>
-  <path d="M0 258h400v62H0z" fill="#fffaf0" opacity=".34"/>
-  <path d="M112 67h51v165h-51z" fill="#6e817f"/><path d="M127 89h21M127 112h13M127 135h21M127 158h13M127 181h21" stroke="#f5f1e6" stroke-width="4"/><g transform="rotate(27 252 150)"><rect x="238" y="97" width="28" height="155" rx="8" fill="#d2a365"/><path d="M238 97h28l-7-80h-14z" fill="#a7afb1"/><path d="M245 17h14l-7-31z" fill="#4a5556"/></g><circle cx="285" cy="217" r="29" fill="#ca785d"/>
-  <text x="24" y="286" fill="#26302f" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">TOOLS &amp; ACCESSORIES</text>
-  <path d="M24 34h47" stroke="#6e817f" stroke-width="5" stroke-linecap="round"/>
-</svg>
