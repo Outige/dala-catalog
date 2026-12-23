@@ -256,6 +256,7 @@
     const mobile = matchMedia("(max-width: 1024px)");
     const storageKey = "dala:catalogue:expanded";
     const nodes = new Map();
+    const manuallyExpanded = new Set();
     for (const item of sidebar.querySelectorAll(".category-tree__item")) {
       const row = item.firstElementChild;
       const link = row.querySelector(".category-tree__link");
@@ -272,15 +273,14 @@
     }
 
     function saveExpanded() {
-      const expanded = [...nodes].filter(([, node]) => node.group && !node.group.hidden).map(([key]) => key);
-      try { sessionStorage.setItem(storageKey, JSON.stringify(expanded)); } catch (_) { /* file browsing may deny storage */ }
+      try { sessionStorage.setItem(storageKey, JSON.stringify([...manuallyExpanded])); } catch (_) { /* file browsing may deny storage */ }
     }
 
     try {
       const stored = JSON.parse(sessionStorage.getItem(storageKey) || "[]");
       if (Array.isArray(stored)) {
         for (const key of stored) {
-          if (nodes.has(key)) setExpanded(nodes.get(key), true);
+          if (nodes.get(key)?.button) manuallyExpanded.add(key);
         }
       }
     } catch (_) { /* retain the default tree */ }
@@ -311,16 +311,26 @@
         node.row.classList.toggle("is-ancestor", ancestor);
         if (current) node.link.setAttribute("aria-current", "page");
         else node.link.removeAttribute("aria-current");
-        if (current || ancestor) setExpanded(node, true);
+        setExpanded(node, current || ancestor || manuallyExpanded.has(key));
       }
-      saveExpanded();
       requestAnimationFrame(revealActive);
     }
 
-    for (const node of nodes.values()) {
+    for (const [key, node] of nodes) {
       if (node.button) {
         node.button.addEventListener("click", () => {
-          setExpanded(node, node.group.hidden);
+          const expanded = node.group.hidden;
+          setExpanded(node, expanded);
+          if (expanded) {
+            // Keep the deliberately opened branch reachable on other listings.
+            for (const [parentKey, parent] of nodes) {
+              if (parent.button && (parentKey === key || key.startsWith(parentKey + "/"))) {
+                manuallyExpanded.add(parentKey);
+              }
+            }
+          } else {
+            manuallyExpanded.delete(key);
+          }
           saveExpanded();
         });
       }
@@ -373,7 +383,6 @@
     backdrop.addEventListener("click", () => closeDrawer());
     sidebar.addEventListener("click", event => {
       if (event.target.closest(".category-tree__link")) {
-        saveExpanded();
         closeDrawer();
       }
     });

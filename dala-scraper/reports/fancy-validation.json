@@ -1,0 +1,3327 @@
+{
+  "status": "passed",
+  "pages_checked": 1214,
+  "product_details_checked": 813,
+  "all_products_count": 813,
+  "source_categories_checked": 394,
+  "hard_failures": [],
+  "broken_local_references": [],
+  "live_source_page_links": [],
+  "warnings": [
+    "New products collection is empty until IDs are curated.",
+    "Featured products are not curated; featured category links are used.",
+    "14 products use source listing cards because detail records are unavailable."
+  ],
+  "historical_data_issues": {
+    "missing_local_images": [
+      {
+        "product_id": "f4ec7dd2380a9ab7",
+        "url": "https://www.dala.co.za/files/27_Ji09.jpg"
+      },
+      {
+        "product_id": "5ae3000a35ef637a",
+        "url": "https://www.dala.co.za/files/131_a5H9.jpg"
+      },
+      {
+        "product_id": "2ded75cde402c3af",
+        "url": "https://www.dala.co.za/files/139_qo8y.jpg"
+      },
+      {
+        "product_id": "8d42257c4b34e608",
+        "url": "https://www.dala.co.za/files/255_NWc9.jpg"
+      },
+      {
+        "product_id": "08e9a3d3f8187e20",
+        "url": "https://www.dala.co.za/files/1091_VfXJ.jpg"
+      },
+      {
+        "product_id": "1857ac84a1d478bb",
+        "url": "https://www.dala.co.za/files/1197_81mi.jpg"
+      },
+      {
+        "product_id": "8f640b0f87dbca92",
+        "url": "https://www.dala.co.za/files/1202_YcPa.jpg"
+      },
+      {
+        "product_id": "a3ce74eeee3bc2bb",
+        "url": "https://www.dala.co.za/files/1216_Zx90.jpg"
+      },
+      {
+        "product_id": "125f45f1b989dbcf",
+        "url": "https://www.dala.co.za/files/1226_JM9U.jpg"
+      },
+      {
+        "product_id": "e84881f0db70fa8b",
+        "url": "https://www.dala.co.za/files/1248_JdPO.jpg"
+      },
+      {
+        "product_id": "78974fcacf5eb9f6",
+        "url": "https://www.dala.co.za/files/1257_Mglh.jpg"
+      },
+      {
+        "product_id": "c34bfcee0c6260d0",
+        "url": "https://www.dala.co.za/files/1270_bpnK.jpg"
+      },
+      {
+        "product_id": "f2617b66dbc23e03",
+        "url": "https://www.dala.co.za/files/1262_ozuB.jpg"
+      },
+      {
+        "product_id": "c91d94c50005b320",
+        "url": "https://www.dala.co.za/files/1269_U2RY.jpg"
+      },
+      {
+        "product_id": "2a1c22ae8c90863f",
+        "url": "https://www.dala.co.za/files/1272_JxXe.jpg"
+      },
+      {
+        "product_id": "a13303e9d3b6485b",
+        "url": "https://www.dala.co.za/files/1274_1x4S.jpg"
+      },
+      {
+        "product_id": "9e879881ed87a3e4",
+        "url": "https://www.dala.co.za/files/1275_AiGP.jpg"
+      },
+      {
+        "product_id": "6750331604ccfcab",
+        "url": "https://www.dala.co.za/files/1283_8GL8.jpg"
+      },
+      {
+        "product_id": "96f539c3d8ffd459",
+        "url": "https://www.dala.co.za/files/1285_uMnZ.jpg"
+      },
+      {
+        "product_id": "aa3796782fc8089b",
+        "url": "https://www.dala.co.za/files/1286_eOsj.jpg"
+      },
+      {
+        "product_id": "e8da508d7d7246a2",
+        "url": "https://www.dala.co.za/files/24_LbQc.jpg"
+      },
+      {
+        "product_id": "afa27d17a73659ff",
+        "url": "https://www.dala.co.za/files/497_a2Xy.jpg"
+      },
+      {
+        "product_id": "9ad13fb21b5838e0",
+        "url": "https://www.dala.co.za/files/147_4xkQ.jpg"
+      },
+      {
+        "product_id": "57da0235be20456d",
+        "url": "https://www.dala.co.za/files/610_605y.jpg"
+      },
+      {
+        "product_id": "7874e6137ecb7670",
+        "url": "https://www.dala.co.za/files/494_7RJb.jpg"
+      },
+      {
+        "product_id": "60e6210278c0b575",
+        "url": "https://www.dala.co.za/files/495_WZ1K.jpg"
+      },
+      {
+        "product_id": "9f64dfa09e957a31",
+        "url": "https://www.dala.co.za/files/498_B8hD.jpg"
+      },
+      {
+        "product_id": "09c4a72de6760cf5",
+        "url": "https://www.dala.co.za/files/148_AzjI.jpg"
+      },
+      {
+        "product_id": "883ef95972d6bd8a",
+        "url": "https://www.dala.co.za/files/151_cKVZ.jpg"
+      },
+      {
+        "product_id": "01db83c9d96ee671",
+        "url": "https://www.dala.co.za/files/84_1HIL.jpg"
+      },
+      {
+        "product_id": "ede9c2acf63bc231",
+        "url": "https://www.dala.co.za/files/83_ayvE.jpg"
+      },
+      {
+        "product_id": "5ce66748984adb8d",
+        "url": "https://www.dala.co.za/files/82_oQYg.jpg"
+      },
+      {
+        "product_id": "6a45801905b74191",
+        "url": "https://www.dala.co.za/files/598_inuy.jpg"
+      },
+      {
+        "product_id": "65d6572007f78576",
+        "url": "https://www.dala.co.za/files/85_lLCI.jpg"
+      },
+      {
+        "product_id": "2d6b70031fccbd42",
+        "url": "https://www.dala.co.za/files/141_LuX4.jpg"
+      },
+      {
+        "product_id": "5dc7b41b901dac10",
+        "url": "https://www.dala.co.za/files/140_gcFZ.jpg"
+      },
+      {
+        "product_id": "980274d3896816da",
+        "url": "https://www.dala.co.za/files/28_dO2p.jpg"
+      },
+      {
+        "product_id": "c47a8e667512d111",
+        "url": "https://www.dala.co.za/files/599_nHFX.jpg"
+      },
+      {
+        "product_id": "a66cbc7ed8df9757",
+        "url": "https://www.dala.co.za/files/74_CIYb.jpg"
+      },
+      {
+        "product_id": "85f18dae49980670",
+        "url": "https://www.dala.co.za/files/73_pHvW.jpg"
+      },
+      {
+        "product_id": "db1502f4bc5309b0",
+        "url": "https://www.dala.co.za/files/72_dZ2E.jpg"
+      },
+      {
+        "product_id": "794f0aacecb84740",
+        "url": "https://www.dala.co.za/files/582_bajT.jpg"
+      },
+      {
+        "product_id": "5bdfb9494f92729a",
+        "url": "https://www.dala.co.za/files/600_Hoit.jpg"
+      },
+      {
+        "product_id": "e3f6c11b13ea1e0c",
+        "url": "https://www.dala.co.za/files/101_rs9k.jpg"
+      },
+      {
+        "product_id": "76b0954bbbae6721",
+        "url": "https://www.dala.co.za/files/103_Fgj0.jpg"
+      },
+      {
+        "product_id": "3274e377e1d4c9d9",
+        "url": "https://www.dala.co.za/files/104_UmzW.jpg"
+      },
+      {
+        "product_id": "8e0e2479f75f4842",
+        "url": "https://www.dala.co.za/files/111_JVEe.jpg"
+      },
+      {
+        "product_id": "a3aabc3275e51766",
+        "url": "https://www.dala.co.za/files/109_P31r.jpg"
+      },
+      {
+        "product_id": "ebbcc6069d5f6abc",
+        "url": "https://www.dala.co.za/files/110_PXBb.jpg"
+      },
+      {
+        "product_id": "414f430bb73bd00b",
+        "url": "https://www.dala.co.za/files/526_eitm.jpg"
+      },
+      {
+        "product_id": "9f6e2bc33f194229",
+        "url": "https://www.dala.co.za/files/94_cVZf.jpg"
+      },
+      {
+        "product_id": "e64213ec013eb03f",
+        "url": "https://www.dala.co.za/files/102_1HGQ.jpg"
+      },
+      {
+        "product_id": "69de2cc0f3a0a9f2",
+        "url": "https://www.dala.co.za/files/100_vUlV.jpg"
+      },
+      {
+        "product_id": "5c15cecf6d038884",
+        "url": "https://www.dala.co.za/files/95_Y6Qz.jpg"
+      },
+      {
+        "product_id": "9de55fd1e5a5297e",
+        "url": "https://www.dala.co.za/files/584_KOpz.jpg"
+      },
+      {
+        "product_id": "8669c31afe5dc604",
+        "url": "https://www.dala.co.za/files/98_fOmH.jpg"
+      },
+      {
+        "product_id": "8f16bd98bc6b6be2",
+        "url": "https://www.dala.co.za/files/530_kmgK.jpg"
+      },
+      {
+        "product_id": "d09c7fceb47c4d83",
+        "url": "https://www.dala.co.za/files/97_XoL9.jpg"
+      },
+      {
+        "product_id": "99c187cbd3b7e85b",
+        "url": "https://www.dala.co.za/files/529_iFDz.jpg"
+      },
+      {
+        "product_id": "2c003bd6d3069430",
+        "url": "https://www.dala.co.za/files/520_mcRM.jpg"
+      },
+      {
+        "product_id": "4d798b06ee130946",
+        "url": "https://www.dala.co.za/files/521_vDVc.jpg"
+      },
+      {
+        "product_id": "bd2b8555561c64ce",
+        "url": "https://www.dala.co.za/files/519_XxQI.jpg"
+      },
+      {
+        "product_id": "63ac63be59d5081e",
+        "url": "https://www.dala.co.za/files/522_ZNdJ.jpg"
+      },
+      {
+        "product_id": "62f038bd3a8eaf64",
+        "url": "https://www.dala.co.za/files/585_wcz6.jpg"
+      },
+      {
+        "product_id": "d4c4c95492f9c6ab",
+        "url": "https://www.dala.co.za/files/106_7vW4.jpg"
+      },
+      {
+        "product_id": "1cfd01f32491fd94",
+        "url": "https://www.dala.co.za/files/583_zmZ9.jpg"
+      },
+      {
+        "product_id": "58d5200938279212",
+        "url": "https://www.dala.co.za/files/531_e3p2.jpg"
+      },
+      {
+        "product_id": "4371e7c0c8b2649e",
+        "url": "https://www.dala.co.za/files/624_XNz8.jpg"
+      },
+      {
+        "product_id": "f5a9837464f65db4",
+        "url": "https://www.dala.co.za/files/525_353U.jpg"
+      },
+      {
+        "product_id": "77d3d2637257a3a8",
+        "url": "https://www.dala.co.za/files/527_KxT9.jpg"
+      },
+      {
+        "product_id": "ce0e8b36d991d6ff",
+        "url": "https://www.dala.co.za/files/914_awCq.jpg"
+      },
+      {
+        "product_id": "64ed7568a529283f",
+        "url": "https://www.dala.co.za/files/528_vb6S.jpg"
+      },
+      {
+        "product_id": "c54562d5e8b41aed",
+        "url": "https://www.dala.co.za/files/99_NkFP.jpg"
+      },
+      {
+        "product_id": "37f1628a053f77c9",
+        "url": "https://www.dala.co.za/files/736_mY3S.jpg"
+      },
+      {
+        "product_id": "c3bc106578246135",
+        "url": "https://www.dala.co.za/files/524_RGTJ.jpg"
+      },
+      {
+        "product_id": "42029b2edec2e8bb",
+        "url": "https://www.dala.co.za/files/915_cTh7.jpg"
+      },
+      {
+        "product_id": "59ea074ee7360e1a",
+        "url": "https://www.dala.co.za/files/108_4zWU.jpg"
+      },
+      {
+        "product_id": "40c2955abfb5fb52",
+        "url": "https://www.dala.co.za/files/523_mthG.jpg"
+      },
+      {
+        "product_id": "79404184bc8ad0c1",
+        "url": "https://www.dala.co.za/files/105_HsLY.jpg"
+      },
+      {
+        "product_id": "7e24196822564ee7",
+        "url": "https://www.dala.co.za/files/107_DsuB.jpg"
+      },
+      {
+        "product_id": "af5c1c12ab237696",
+        "url": "https://www.dala.co.za/files/737_VZ33.jpg"
+      },
+      {
+        "product_id": "595ad471cdeb4411",
+        "url": "https://www.dala.co.za/files/877_z8N7.jpg"
+      },
+      {
+        "product_id": "8cad0a4bede5b76e",
+        "url": "https://www.dala.co.za/files/1121_0FVG.jpg"
+      },
+      {
+        "product_id": "50ebdccfb33003c1",
+        "url": "https://www.dala.co.za/files/1059_EJ80.jpg"
+      },
+      {
+        "product_id": "0022788efcf946ce",
+        "url": "https://www.dala.co.za/files/1113_Bcfv.jpg"
+      },
+      {
+        "product_id": "4c59d72e8a3d4e1e",
+        "url": "https://www.dala.co.za/files/1243_WZyb.jpg"
+      },
+      {
+        "product_id": "7478213bfc40aed2",
+        "url": "https://www.dala.co.za/files/864_a3V1.jpg"
+      },
+      {
+        "product_id": "fb61860e92507043",
+        "url": "https://www.dala.co.za/files/904_S3f2.jpg"
+      },
+      {
+        "product_id": "d6a1365244c8692a",
+        "url": "https://www.dala.co.za/files/1040_jNLA.jpg"
+      },
+      {
+        "product_id": "d22f4c30833b15bd",
+        "url": "https://www.dala.co.za/files/1213_FChb.jpg"
+      },
+      {
+        "product_id": "db2b503fc82d4c7e",
+        "url": "https://www.dala.co.za/files/1214_qYG1.jpg"
+      },
+      {
+        "product_id": "d5324b413ef38139",
+        "url": "https://www.dala.co.za/files/471_OtAR.jpg"
+      },
+      {
+        "product_id": "18a9ac57fde3b18b",
+        "url": "https://www.dala.co.za/files/475_tWtY.jpg"
+      },
+      {
+        "product_id": "f0fb06edcc416234",
+        "url": "https://www.dala.co.za/files/1058_SmIn.jpg"
+      },
+      {
+        "product_id": "e51459e3d45c994f",
+        "url": "https://www.dala.co.za/files/472_OMUQ.jpg"
+      },
+      {
+        "product_id": "d4d428320843f5c5",
+        "url": "https://www.dala.co.za/files/1099_hjQQ.jpg"
+      },
+      {
+        "product_id": "e213b493ced7d92f",
+        "url": "https://www.dala.co.za/files/1083_Fpso.jpg"
+      },
+      {
+        "product_id": "5f79681184d49b77",
+        "url": "https://www.dala.co.za/files/1217_8OU6.jpg"
+      },
+      {
+        "product_id": "ef8bf0e45fb784a8",
+        "url": "https://www.dala.co.za/files/1215_FlIr.jpg"
+      },
+      {
+        "product_id": "6d77dc0bcd0a3329",
+        "url": "https://www.dala.co.za/files/1218_PPzv.jpg"
+      },
+      {
+        "product_id": "d316af78a75205c3",
+        "url": "https://www.dala.co.za/files/1055_47oe.jpg"
+      },
+      {
+        "product_id": "e5fdb0cd245c8368",
+        "url": "https://www.dala.co.za/files/484_w8qJ.jpg"
+      },
+      {
+        "product_id": "622511a02b9c5758",
+        "url": "https://www.dala.co.za/files/485_OCPG.jpg"
+      },
+      {
+        "product_id": "fe1eeff68d0ccc39",
+        "url": "https://www.dala.co.za/files/621_gWpp.jpg"
+      },
+      {
+        "product_id": "4186d407e3d31210",
+        "url": "https://www.dala.co.za/files/593_F2Zh.jpg"
+      },
+      {
+        "product_id": "9dfb704abd1c2d1f",
+        "url": "https://www.dala.co.za/files/622_ZCei.jpg"
+      },
+      {
+        "product_id": "ac2865f1b2b4614f",
+        "url": "https://www.dala.co.za/files/488_u8zH.jpg"
+      },
+      {
+        "product_id": "7746c187fdb0ef8b",
+        "url": "https://www.dala.co.za/files/831_8Xrl.jpg"
+      },
+      {
+        "product_id": "ace0005e8516f574",
+        "url": "https://www.dala.co.za/files/897_ZkXZ.jpg"
+      },
+      {
+        "product_id": "8723e2cc8a69eb2a",
+        "url": "https://www.dala.co.za/files/1057_9BZQ.jpg"
+      },
+      {
+        "product_id": "d195cf71435a34b4",
+        "url": "https://www.dala.co.za/files/870_3pf8.jpg"
+      },
+      {
+        "product_id": "61a8a36d1a6d6ab0",
+        "url": "https://www.dala.co.za/files/961_Js2R.jpg"
+      },
+      {
+        "product_id": "32405d332895302f",
+        "url": "https://www.dala.co.za/files/1014_FaIT.jpg"
+      },
+      {
+        "product_id": "c3ade4c1f4c5ed12",
+        "url": "https://www.dala.co.za/files/1020_WBGB.jpg"
+      },
+      {
+        "product_id": "062b02095ff1122d",
+        "url": "https://www.dala.co.za/files/1024_NcxH.jpg"
+      },
+      {
+        "product_id": "3523c2ab81a0c213",
+        "url": "https://www.dala.co.za/files/1026_xJaB.jpg"
+      },
+      {
+        "product_id": "6538aa802a9de49e",
+        "url": "https://www.dala.co.za/files/1046_6zED.jpg"
+      },
+      {
+        "product_id": "25e575b9e69260f8",
+        "url": "https://www.dala.co.za/files/1078_0JEM.jpg"
+      },
+      {
+        "product_id": "cc06d4522311acf9",
+        "url": "https://www.dala.co.za/files/880_csDM.jpg"
+      },
+      {
+        "product_id": "ac4b2945f597981b",
+        "url": "https://www.dala.co.za/files/1066_Hnlj.jpg"
+      },
+      {
+        "product_id": "e5e92a70fbe6be57",
+        "url": "https://www.dala.co.za/files/1043_7xIC.jpg"
+      },
+      {
+        "product_id": "f56863d5dc3708b7",
+        "url": "https://www.dala.co.za/files/1199_oS36.jpg"
+      },
+      {
+        "product_id": "6cc58432507e8f23",
+        "url": "https://www.dala.co.za/files/632_zCv9.jpg"
+      },
+      {
+        "product_id": "8772073b7277e5be",
+        "url": "https://www.dala.co.za/files/898_4Jb5.jpg"
+      },
+      {
+        "product_id": "b0fb00f1e56c702d",
+        "url": "https://www.dala.co.za/files/712_mzAY.jpg"
+      },
+      {
+        "product_id": "0476a572283de4dc",
+        "url": "https://www.dala.co.za/files/916_icsf.jpg"
+      },
+      {
+        "product_id": "59b8c3b3e7c97e05",
+        "url": "https://www.dala.co.za/files/917_qODl.jpg"
+      },
+      {
+        "product_id": "44a567c0ae9b932e",
+        "url": "https://www.dala.co.za/files/1244_onwg.jpg"
+      },
+      {
+        "product_id": "45659273cef832ae",
+        "url": "https://www.dala.co.za/files/1131_3CNU.jpg"
+      },
+      {
+        "product_id": "75805cbc0192d69d",
+        "url": "https://www.dala.co.za/files/1245_tlXR.jpg"
+      },
+      {
+        "product_id": "146574cab30772fe",
+        "url": "https://www.dala.co.za/files/1132_f8Hf.jpg"
+      },
+      {
+        "product_id": "64b7af7f511966f0",
+        "url": "https://www.dala.co.za/files/1246_cKYH.jpg"
+      },
+      {
+        "product_id": "6161a95dfd01130f",
+        "url": "https://www.dala.co.za/files/1259_Ey67.jpg"
+      },
+      {
+        "product_id": "4b28ded88daa86e5",
+        "url": "https://www.dala.co.za/files/1247_S7AN.jpg"
+      },
+      {
+        "product_id": "2dcd31cd8f6cf520",
+        "url": "https://www.dala.co.za/files/1284_mW1n.jpg"
+      },
+      {
+        "product_id": "6dab7424c95bfd25",
+        "url": "https://www.dala.co.za/files/1282_BXBX.jpg"
+      },
+      {
+        "product_id": "816359524f98f41f",
+        "url": "https://www.dala.co.za/files/1287_sTNy.jpg"
+      },
+      {
+        "product_id": "f3b345bf71826f0b",
+        "url": "https://www.dala.co.za/files/260_CLDB.jpg"
+      },
+      {
+        "product_id": "d7b8c363ab2a6a4d",
+        "url": "https://www.dala.co.za/files/1135_D7VU.jpg"
+      },
+      {
+        "product_id": "51237bcd334526a9",
+        "url": "https://www.dala.co.za/files/138_iLaq.jpg"
+      },
+      {
+        "product_id": "5a0dcd6ea54de42d",
+        "url": "https://www.dala.co.za/files/588_iwEt.jpg"
+      },
+      {
+        "product_id": "58d8de1856372910",
+        "url": "https://www.dala.co.za/files/1136_UhSP.jpg"
+      },
+      {
+        "product_id": "ff63b08e18726c09",
+        "url": "https://www.dala.co.za/files/684_ZieF.jpg"
+      },
+      {
+        "product_id": "24c87692f66be913",
+        "url": "https://www.dala.co.za/files/683_O9iv.jpg"
+      },
+      {
+        "product_id": "2de778babeee89fc",
+        "url": "https://www.dala.co.za/files/1261_DoHU.jpg"
+      },
+      {
+        "product_id": "c9769c61e35195e9",
+        "url": "https://www.dala.co.za/files/223_Inbl.jpg"
+      },
+      {
+        "product_id": "ccdbabb2ba0e2bfe",
+        "url": "https://www.dala.co.za/files/881_cF3w.jpg"
+      },
+      {
+        "product_id": "6c4a73d6957d7ed0",
+        "url": "https://www.dala.co.za/files/692_qobX.jpg"
+      },
+      {
+        "product_id": "de40e09289a1c2a7",
+        "url": "https://www.dala.co.za/files/837_hEMG.jpg"
+      },
+      {
+        "product_id": "f732ac6035d88372",
+        "url": "https://www.dala.co.za/files/823_HZ6j.jpg"
+      },
+      {
+        "product_id": "46add6aaef63ac8a",
+        "url": "https://www.dala.co.za/files/1054_c3A3.jpg"
+      },
+      {
+        "product_id": "e473dd99a12a6355",
+        "url": "https://www.dala.co.za/files/835_WOwG.jpg"
+      },
+      {
+        "product_id": "74ddd4853f043742",
+        "url": "https://www.dala.co.za/files/834_4LOz.jpg"
+      },
+      {
+        "product_id": "d0d6404170911f84",
+        "url": "https://www.dala.co.za/files/1267_Gm2M.jpg"
+      },
+      {
+        "product_id": "c16d86b4f782297e",
+        "url": "https://www.dala.co.za/files/1266_cwvU.jpg"
+      },
+      {
+        "product_id": "d9dca7f65d6ea7b0",
+        "url": "https://www.dala.co.za/files/79_VMQi.jpg"
+      },
+      {
+        "product_id": "4f63a8a6b30460a7",
+        "url": "https://www.dala.co.za/files/830_GaFj.jpg"
+      },
+      {
+        "product_id": "9d2f434ef38a26e7",
+        "url": "https://www.dala.co.za/files/75_1Brm.jpg"
+      },
+      {
+        "product_id": "5d72767bf810d123",
+        "url": "https://www.dala.co.za/files/729_E1zU.jpg"
+      },
+      {
+        "product_id": "4084328eb8c9ee21",
+        "url": "https://www.dala.co.za/files/894_0mIg.jpg"
+      },
+      {
+        "product_id": "8fe26a9f3f582331",
+        "url": "https://www.dala.co.za/files/78_W1C9.jpg"
+      },
+      {
+        "product_id": "d84dd2070711bc9b",
+        "url": "https://www.dala.co.za/files/69_ouIZ.jpg"
+      },
+      {
+        "product_id": "d443be65eb4e055c",
+        "url": "https://www.dala.co.za/files/60_S7Ij.jpg"
+      },
+      {
+        "product_id": "de5057dd5456f646",
+        "url": "https://www.dala.co.za/files/77_J9On.jpg"
+      },
+      {
+        "product_id": "7f6e8c47a5b425c2",
+        "url": "https://www.dala.co.za/files/62_W0Rr.jpg"
+      },
+      {
+        "product_id": "9ae040e55b841c4e",
+        "url": "https://www.dala.co.za/files/66_IYAY.jpg"
+      },
+      {
+        "product_id": "d6e51cba8cc0a60d",
+        "url": "https://www.dala.co.za/files/57_9YMI.jpg"
+      },
+      {
+        "product_id": "e4f046061375181f",
+        "url": "https://www.dala.co.za/files/67_iqXd.jpg"
+      },
+      {
+        "product_id": "32177f431d59b44f",
+        "url": "https://www.dala.co.za/files/63_qlxu.jpg"
+      },
+      {
+        "product_id": "685431ae8488e7cb",
+        "url": "https://www.dala.co.za/files/58_sh4q.jpg"
+      },
+      {
+        "product_id": "ae43a885f6ff33a8",
+        "url": "https://www.dala.co.za/files/64_Av7Y.jpg"
+      },
+      {
+        "product_id": "9f487aaa01aa7767",
+        "url": "https://www.dala.co.za/files/895_qWLm.jpg"
+      },
+      {
+        "product_id": "030b5f1b3b6cdaa1",
+        "url": "https://www.dala.co.za/files/59_XZmj.jpg"
+      },
+      {
+        "product_id": "01c0c54748e7d0d9",
+        "url": "https://www.dala.co.za/files/56_lZju.jpg"
+      },
+      {
+        "product_id": "1e2c7bd17f8abf9f",
+        "url": "https://www.dala.co.za/files/68_92SO.jpg"
+      },
+      {
+        "product_id": "7af67714429c99f0",
+        "url": "https://www.dala.co.za/files/536_YYoc.jpg"
+      },
+      {
+        "product_id": "a461e004008f1929",
+        "url": "https://www.dala.co.za/files/391_lwVy.jpg"
+      },
+      {
+        "product_id": "dcdea790613c1894",
+        "url": "https://www.dala.co.za/files/999_VBPW.jpg"
+      },
+      {
+        "product_id": "d6fef485117215ff",
+        "url": "https://www.dala.co.za/files/592_7nIe.jpg"
+      },
+      {
+        "product_id": "0f375dce1634737f",
+        "url": "https://www.dala.co.za/files/1000_ZK2R.jpg"
+      },
+      {
+        "product_id": "5b4c3a53c6b054d3",
+        "url": "https://www.dala.co.za/files/1120_7Bqm.jpg"
+      },
+      {
+        "product_id": "81f4d71b25edf2cb",
+        "url": "https://www.dala.co.za/files/618_TDZB.jpg"
+      },
+      {
+        "product_id": "08f189e20c4feab1",
+        "url": "https://www.dala.co.za/files/1104_9gZy.jpg"
+      },
+      {
+        "product_id": "92760e00b08e2fdf",
+        "url": "https://www.dala.co.za/files/829_MDXJ.jpg"
+      },
+      {
+        "product_id": "11ee41190b8b6470",
+        "url": "https://www.dala.co.za/files/619_ozqV.jpg"
+      },
+      {
+        "product_id": "b9f51e4599b89bb7",
+        "url": "https://www.dala.co.za/files/1118_VP3V.jpg"
+      },
+      {
+        "product_id": "b95c5f4981afce24",
+        "url": "https://www.dala.co.za/files/1034_4Z5s.jpg"
+      },
+      {
+        "product_id": "128c5f1e4d52d591",
+        "url": "https://www.dala.co.za/files/840_nhlg.jpg"
+      },
+      {
+        "product_id": "7402f4a30152da14",
+        "url": "https://www.dala.co.za/files/911_LXhW.jpg"
+      },
+      {
+        "product_id": "8614d065170f174d",
+        "url": "https://www.dala.co.za/files/1103_OgTa.jpg"
+      },
+      {
+        "product_id": "68c443588a27e850",
+        "url": "https://www.dala.co.za/files/907_7jgu.jpg"
+      },
+      {
+        "product_id": "1c3c9c2497464554",
+        "url": "https://www.dala.co.za/files/910_rE1L.jpg"
+      },
+      {
+        "product_id": "c375fd9031172378",
+        "url": "https://www.dala.co.za/files/909_OogE.jpg"
+      },
+      {
+        "product_id": "bc12271441890f4a",
+        "url": "https://www.dala.co.za/files/1223_7Vy3.jpg"
+      },
+      {
+        "product_id": "47b63f0df8f43e2c",
+        "url": "https://www.dala.co.za/files/822_PIhd.jpg"
+      },
+      {
+        "product_id": "a09f86f271bc092f",
+        "url": "https://www.dala.co.za/files/1035_m5ZJ.jpg"
+      },
+      {
+        "product_id": "bb23a0e8309b696f",
+        "url": "https://www.dala.co.za/files/1184_NtRw.jpg"
+      },
+      {
+        "product_id": "af4a3e4b5da4e447",
+        "url": "https://www.dala.co.za/files/1148_t7Hi.jpg"
+      },
+      {
+        "product_id": "4c5337a4bba084c9",
+        "url": "https://www.dala.co.za/files/908_0TGf.jpg"
+      },
+      {
+        "product_id": "2b417d0056a6aa19",
+        "url": "https://www.dala.co.za/files/1100_8kOT.jpg"
+      },
+      {
+        "product_id": "317ff64f99aa6ae2",
+        "url": "https://www.dala.co.za/files/1240_h4Ng.jpg"
+      },
+      {
+        "product_id": "59f47470cd2f7342",
+        "url": "https://www.dala.co.za/files/1143_CUK7.jpg"
+      },
+      {
+        "product_id": "2b61043898ffa254",
+        "url": "https://www.dala.co.za/files/1185_4Si9.jpg"
+      },
+      {
+        "product_id": "47af119f451c1152",
+        "url": "https://www.dala.co.za/files/1138_cSlm.jpg"
+      },
+      {
+        "product_id": "9e01c7638cc9c392",
+        "url": "https://www.dala.co.za/files/1203_Y9B2.jpg"
+      },
+      {
+        "product_id": "ad8e1a4b2506bc83",
+        "url": "https://www.dala.co.za/files/1149_Udox.jpg"
+      },
+      {
+        "product_id": "135fc8265f9e89bb",
+        "url": "https://www.dala.co.za/files/1196_3MN4.jpg"
+      },
+      {
+        "product_id": "e5476d1078141b28",
+        "url": "https://www.dala.co.za/files/1177_bb2v.jpg"
+      },
+      {
+        "product_id": "dc02b7b04eb6b87e",
+        "url": "https://www.dala.co.za/files/1198_mByx.jpg"
+      },
+      {
+        "product_id": "ca48f887fb918208",
+        "url": "https://www.dala.co.za/files/1186_7bNr.jpg"
+      },
+      {
+        "product_id": "3d1385c8620a9575",
+        "url": "https://www.dala.co.za/files/1180_eNvY.jpg"
+      },
+      {
+        "product_id": "cd6667a73f2ed42e",
+        "url": "https://www.dala.co.za/files/1166_f0yc.jpg"
+      },
+      {
+        "product_id": "04849ec660f7502c",
+        "url": "https://www.dala.co.za/files/1280_EU6T.jpg"
+      },
+      {
+        "product_id": "46adfc17f4c26284",
+        "url": "https://www.dala.co.za/files/25_5HXg.jpg"
+      },
+      {
+        "product_id": "5a406569c924cf22",
+        "url": "https://www.dala.co.za/files/26_CCAl.jpg"
+      },
+      {
+        "product_id": "183ff518538cd662",
+        "url": "https://www.dala.co.za/files/29_YOkQ.jpg"
+      },
+      {
+        "product_id": "a1dfe81bbf5c197d",
+        "url": "https://www.dala.co.za/files/35_swSC.jpg"
+      },
+      {
+        "product_id": "9db9cb53fde6622f",
+        "url": "https://www.dala.co.za/files/31_O2GZ.jpg"
+      },
+      {
+        "product_id": "e0585b36d3aaf1a6",
+        "url": "https://www.dala.co.za/files/30_JcbN.jpg"
+      },
+      {
+        "product_id": "8e8ee2b60576cbde",
+        "url": "https://www.dala.co.za/files/38_7jez.jpg"
+      },
+      {
+        "product_id": "3bf742efe8791a82",
+        "url": "https://www.dala.co.za/files/32_mkVj.jpg"
+      },
+      {
+        "product_id": "51e4d589ff75738b",
+        "url": "https://www.dala.co.za/files/34_kTTQ.jpg"
+      },
+      {
+        "product_id": "8a49f76f3a6b20bc",
+        "url": "https://www.dala.co.za/files/394_tyDW.jpg"
+      },
+      {
+        "product_id": "30e0af69b59eeea2",
+        "url": "https://www.dala.co.za/files/37_rC67.jpg"
+      },
+      {
+        "product_id": "391fb6128a99f424",
+        "url": "https://www.dala.co.za/files/509_vCXU.jpg"
+      },
+      {
+        "product_id": "91f86a2ecb4888d2",
+        "url": "https://www.dala.co.za/files/40_Qlbz.jpg"
+      },
+      {
+        "product_id": "2b9890e8002e0909",
+        "url": "https://www.dala.co.za/files/39_IiA6.jpg"
+      },
+      {
+        "product_id": "9fe4959422ad90a1",
+        "url": "https://www.dala.co.za/files/644_EaQe.jpg"
+      },
+      {
+        "product_id": "d4d94c97b954e115",
+        "url": "https://www.dala.co.za/files/918_ujbO.jpg"
+      },
+      {
+        "product_id": "848fb7172074c36f",
+        "url": "https://www.dala.co.za/files/643_gXdr.jpg"
+      },
+      {
+        "product_id": "1d43803cbe89cade",
+        "url": "https://www.dala.co.za/files/1021_vfob.jpg"
+      },
+      {
+        "product_id": "9d77b874c0da3f26",
+        "url": "https://www.dala.co.za/files/1227_vZMH.jpg"
+      },
+      {
+        "product_id": "1ea95b3837c995c3",
+        "url": "https://www.dala.co.za/files/1165_pTmc.jpg"
+      },
+      {
+        "product_id": "d686147b5c77dcde",
+        "url": "https://www.dala.co.za/files/132_dN7R.jpg"
+      },
+      {
+        "product_id": "7de820317db22f1a",
+        "url": "https://www.dala.co.za/files/682_609a.jpg"
+      },
+      {
+        "product_id": "f148e96d6cf1b681",
+        "url": "https://www.dala.co.za/files/133_bBZO.jpg"
+      },
+      {
+        "product_id": "f61d24131316b2c6",
+        "url": "https://www.dala.co.za/files/613_TUxO.jpg"
+      },
+      {
+        "product_id": "6a638b15caeea0a4",
+        "url": "https://www.dala.co.za/files/570_Xg7h.jpg"
+      },
+      {
+        "product_id": "037538a102cb0b1a",
+        "url": "https://www.dala.co.za/files/134_YcLs.jpg"
+      },
+      {
+        "product_id": "eb66638b15a9f40a",
+        "url": "https://www.dala.co.za/files/135_TUti.jpg"
+      },
+      {
+        "product_id": "bf625b2cb66f7887",
+        "url": "https://www.dala.co.za/files/142_Rjhh.jpg"
+      },
+      {
+        "product_id": "dd43d3ea7995d61f",
+        "url": "https://www.dala.co.za/files/481_QmYA.jpg"
+      },
+      {
+        "product_id": "b0852e397f8513a8",
+        "url": "https://www.dala.co.za/files/480_vFN9.jpg"
+      },
+      {
+        "product_id": "fab417b7222c9f29",
+        "url": "https://www.dala.co.za/files/483_ImhK.jpg"
+      },
+      {
+        "product_id": "cfe2ff4f2a65cfc8",
+        "url": "https://www.dala.co.za/files/482_nh8q.jpg"
+      },
+      {
+        "product_id": "b0cb7b2a49e05af1",
+        "url": "https://www.dala.co.za/files/590_OHvO.jpg"
+      },
+      {
+        "product_id": "e4ece5ffe1a8ca89",
+        "url": "https://www.dala.co.za/files/611_McCr.jpg"
+      },
+      {
+        "product_id": "67b992e642fb54c4",
+        "url": "https://www.dala.co.za/files/679_92Qd.jpg"
+      },
+      {
+        "product_id": "984ef4d638cb93b5",
+        "url": "https://www.dala.co.za/files/1072_NEMH.jpg"
+      },
+      {
+        "product_id": "309d3cdc7a9bbc5b",
+        "url": "https://www.dala.co.za/files/1069_5Fvr.jpg"
+      },
+      {
+        "product_id": "8e9eb348bec61de4",
+        "url": "https://www.dala.co.za/files/254_I2Gd.jpg"
+      },
+      {
+        "product_id": "4a0cfa405a558c44",
+        "url": "https://www.dala.co.za/files/634_KILk.jpg"
+      },
+      {
+        "product_id": "f087c2906de2abaf",
+        "url": "https://www.dala.co.za/files/669_7IFQ.jpg"
+      },
+      {
+        "product_id": "c35b0ab3e1713953",
+        "url": "https://www.dala.co.za/files/1206_OTlj.jpg"
+      },
+      {
+        "product_id": "58228187cc728a0e",
+        "url": "https://www.dala.co.za/files/1209_nd5H.jpg"
+      },
+      {
+        "product_id": "bc8a55e7a24f7b15",
+        "url": "https://www.dala.co.za/files/1208_bfaz.jpg"
+      },
+      {
+        "product_id": "cc14683cdd0be2b7",
+        "url": "https://www.dala.co.za/files/1204_4ATC.jpg"
+      },
+      {
+        "product_id": "70f93b3c04dd1ae3",
+        "url": "https://www.dala.co.za/files/1207_fRRr.jpg"
+      },
+      {
+        "product_id": "706e3c5a816489e6",
+        "url": "https://www.dala.co.za/files/1205_rKQy.jpg"
+      },
+      {
+        "product_id": "58a7919ac8fba3da",
+        "url": "https://www.dala.co.za/files/554_jgIV.jpg"
+      },
+      {
+        "product_id": "71e7c9f77354efca",
+        "url": "https://www.dala.co.za/files/603_JIYZ.jpg"
+      },
+      {
+        "product_id": "c692cf654d22ed17",
+        "url": "https://www.dala.co.za/files/468_5URX.jpg"
+      },
+      {
+        "product_id": "a8812f98602e1c53",
+        "url": "https://www.dala.co.za/files/492_Ey69.jpg"
+      },
+      {
+        "product_id": "51a0d81e0789d146",
+        "url": "https://www.dala.co.za/files/466_w566.jpg"
+      },
+      {
+        "product_id": "8becce387e0cec36",
+        "url": "https://www.dala.co.za/files/491_PfP1.jpg"
+      },
+      {
+        "product_id": "ed0015dcd3ffd46f",
+        "url": "https://www.dala.co.za/files/1013_8hle.jpg"
+      },
+      {
+        "product_id": "0c649098897d2be6",
+        "url": "https://www.dala.co.za/files/1027_M30W.jpg"
+      },
+      {
+        "product_id": "80a87ce80bf52503",
+        "url": "https://www.dala.co.za/files/1183_ILMH.jpg"
+      },
+      {
+        "product_id": "9b6517abe5b44bb2",
+        "url": "https://www.dala.co.za/files/493_Mev5.jpg"
+      },
+      {
+        "product_id": "d7616954c180ac60",
+        "url": "https://www.dala.co.za/files/1032_cj8C.jpg"
+      },
+      {
+        "product_id": "b84b714c1d0cdc10",
+        "url": "https://www.dala.co.za/files/932_iNMw.jpg"
+      },
+      {
+        "product_id": "3952e578c1a2a68a",
+        "url": "https://www.dala.co.za/files/927_CX9l.jpg"
+      },
+      {
+        "product_id": "0b5342bacce00103",
+        "url": "https://www.dala.co.za/files/1047_O9eG.jpg"
+      },
+      {
+        "product_id": "8094bb0f10f2e69a",
+        "url": "https://www.dala.co.za/files/933_7U4m.jpg"
+      },
+      {
+        "product_id": "baf4790033828ab5",
+        "url": "https://www.dala.co.za/files/1077_cF7a.jpg"
+      },
+      {
+        "product_id": "8db7d6c7ac2a169b",
+        "url": "https://www.dala.co.za/files/929_r29G.jpg"
+      },
+      {
+        "product_id": "cf028f32f03078d8",
+        "url": "https://www.dala.co.za/files/928_G4FO.jpg"
+      },
+      {
+        "product_id": "e680b9b460f78ce8",
+        "url": "https://www.dala.co.za/files/1151_0HPY.jpg"
+      },
+      {
+        "product_id": "d0602d703784f416",
+        "url": "https://www.dala.co.za/files/1256_Tn6n.jpg"
+      },
+      {
+        "product_id": "9e88e9abf49000c7",
+        "url": "https://www.dala.co.za/files/1194_gnD3.jpg"
+      },
+      {
+        "product_id": "d421de439d4e15ec",
+        "url": "https://www.dala.co.za/files/1258_dUQd.jpg"
+      },
+      {
+        "product_id": "e85ea5e69f1e041f",
+        "url": "https://www.dala.co.za/files/1193_eTTV.jpg"
+      },
+      {
+        "product_id": "07feaba543336bbd",
+        "url": "https://www.dala.co.za/files/1265_zRQt.jpg"
+      },
+      {
+        "product_id": "834708f154660b06",
+        "url": "https://www.dala.co.za/files/1264_kuuu.jpg"
+      },
+      {
+        "product_id": "26d3664d6308b51f",
+        "url": "https://www.dala.co.za/files/1195_m4ie.jpg"
+      },
+      {
+        "product_id": "f2f1e9507ef815fa",
+        "url": "https://www.dala.co.za/files/1263_Qr1a.jpg"
+      },
+      {
+        "product_id": "7e64ec6edb0c52dd",
+        "url": "https://www.dala.co.za/files/1051_JgHl.jpg"
+      },
+      {
+        "product_id": "a8b83c7df6162c9f",
+        "url": "https://www.dala.co.za/files/1222_VE8a.jpg"
+      },
+      {
+        "product_id": "33102e3789cf63a3",
+        "url": "https://www.dala.co.za/files/616_KyDU.jpg"
+      },
+      {
+        "product_id": "082c181045f0a01f",
+        "url": "https://www.dala.co.za/files/625_1kQI.jpg"
+      },
+      {
+        "product_id": "43583ea5649c9399",
+        "url": "https://www.dala.co.za/files/1097_PCDP.jpg"
+      },
+      {
+        "product_id": "5e1877f996de0bb4",
+        "url": "https://www.dala.co.za/files/1093_Z86g.jpg"
+      },
+      {
+        "product_id": "7fc69cfa43ff3ac5",
+        "url": "https://www.dala.co.za/files/1094_AzhX.jpg"
+      },
+      {
+        "product_id": "58d679f65058f2f7",
+        "url": "https://www.dala.co.za/files/1098_qE7m.jpg"
+      },
+      {
+        "product_id": "277d17c73c26737b",
+        "url": "https://www.dala.co.za/files/1096_D5kL.jpg"
+      },
+      {
+        "product_id": "03ab0da36e186a21",
+        "url": "https://www.dala.co.za/files/1276_D5cz.jpg"
+      },
+      {
+        "product_id": "3653b688a5e30b52",
+        "url": "https://www.dala.co.za/files/1268_YEeR.jpg"
+      },
+      {
+        "product_id": "3e93377c6841b99d",
+        "url": "https://www.dala.co.za/files/1278_lwXj.jpg"
+      },
+      {
+        "product_id": "a8a7c80088fd86ab",
+        "url": "https://www.dala.co.za/files/1220_gLs7.jpg"
+      },
+      {
+        "product_id": "3d2560a0a405e0ad",
+        "url": "https://www.dala.co.za/files/1200_UIuP.jpg"
+      },
+      {
+        "product_id": "4433e2d601a9dbda",
+        "url": "https://www.dala.co.za/files/1201_vx8C.jpg"
+      },
+      {
+        "product_id": "44657a005a0b8842",
+        "url": "https://www.dala.co.za/files/1219_FwA4.jpg"
+      },
+      {
+        "product_id": "daf0d8e50fc306b8",
+        "url": "https://www.dala.co.za/files/559_hNXs.jpg"
+      },
+      {
+        "product_id": "0a8773b71a6b8ce2",
+        "url": "https://www.dala.co.za/files/565_cDG2.jpg"
+      },
+      {
+        "product_id": "4e459fcba2df62bb",
+        "url": "https://www.dala.co.za/files/561_5Zxg.jpg"
+      },
+      {
+        "product_id": "9f86142960ee604e",
+        "url": "https://www.dala.co.za/files/564_rExf.jpg"
+      },
+      {
+        "product_id": "b0149a9fa1bce53b",
+        "url": "https://www.dala.co.za/files/563_ygC9.jpg"
+      },
+      {
+        "product_id": "08322ae8cc82fd78",
+        "url": "https://www.dala.co.za/files/562_0aSV.jpg"
+      },
+      {
+        "product_id": "ea13bae1a09e5893",
+        "url": "https://www.dala.co.za/files/560_dJVg.jpg"
+      },
+      {
+        "product_id": "da54b30e11649420",
+        "url": "https://www.dala.co.za/files/1074_ELxf.jpg"
+      },
+      {
+        "product_id": "d969f680d1ad9df7",
+        "url": "https://www.dala.co.za/files/1073_ktxo.jpg"
+      },
+      {
+        "product_id": "2398ddb5436fec34",
+        "url": "https://www.dala.co.za/files/120_qSmk.jpg"
+      },
+      {
+        "product_id": "903a846bca40cfab",
+        "url": "https://www.dala.co.za/files/1255_DRQy.jpg"
+      },
+      {
+        "product_id": "7097aab8988e9399",
+        "url": "https://www.dala.co.za/files/1229_5eMR.jpg"
+      },
+      {
+        "product_id": "bad661f76d694e7d",
+        "url": "https://www.dala.co.za/files/1228_8RDM.jpg"
+      },
+      {
+        "product_id": "c25852b9b676ce8a",
+        "url": "https://www.dala.co.za/files/1230_kMBA.jpg"
+      },
+      {
+        "product_id": "1a910e9e7a834832",
+        "url": "https://www.dala.co.za/files/122_PKWS.jpg"
+      },
+      {
+        "product_id": "7edc1fb4ee7ef13b",
+        "url": "https://www.dala.co.za/files/1235_h75w.jpg"
+      },
+      {
+        "product_id": "5099433cb296ed7b",
+        "url": "https://www.dala.co.za/files/1233_k9RZ.jpg"
+      },
+      {
+        "product_id": "d6ec36f503c6d925",
+        "url": "https://www.dala.co.za/files/1234_DbYg.jpg"
+      },
+      {
+        "product_id": "2c52c4467df54916",
+        "url": "https://www.dala.co.za/files/1232_cpV5.jpg"
+      },
+      {
+        "product_id": "e89f56f1f7bfe922",
+        "url": "https://www.dala.co.za/files/1238_qO7K.jpg"
+      },
+      {
+        "product_id": "212201de20dde8d7",
+        "url": "https://www.dala.co.za/files/1241_UEHi.jpg"
+      },
+      {
+        "product_id": "7d831c07f6c2f341",
+        "url": "https://www.dala.co.za/files/548_dbij.jpg"
+      },
+      {
+        "product_id": "ec138a9b95d42b98",
+        "url": "https://www.dala.co.za/files/687_P5w6.jpg"
+      },
+      {
+        "product_id": "6b133e0238f28f91",
+        "url": "https://www.dala.co.za/files/537_O8gA.jpg"
+      },
+      {
+        "product_id": "c1deb79f9709e93c",
+        "url": "https://www.dala.co.za/files/587_fiuj.jpg"
+      },
+      {
+        "product_id": "23630fc1e53ab2ca",
+        "url": "https://www.dala.co.za/files/888_v72J.jpg"
+      },
+      {
+        "product_id": "27885ccd0cd06e37",
+        "url": "https://www.dala.co.za/files/663_oGIP.jpg"
+      },
+      {
+        "product_id": "327652932087a06e",
+        "url": "https://www.dala.co.za/files/868_1ChW.jpg"
+      },
+      {
+        "product_id": "b846959fe41a0674",
+        "url": "https://www.dala.co.za/files/921_1FN4.jpg"
+      },
+      {
+        "product_id": "0f610aac90906056",
+        "url": "https://www.dala.co.za/files/863_1aJM.jpg"
+      },
+      {
+        "product_id": "baf429708943c48f",
+        "url": "https://www.dala.co.za/files/922_EwII.jpg"
+      },
+      {
+        "product_id": "7f5e229782ed0aac",
+        "url": "https://www.dala.co.za/files/12_5TQi.jpg"
+      },
+      {
+        "product_id": "625d398e06fc5acb",
+        "url": "https://www.dala.co.za/files/490_5yXd.jpg"
+      },
+      {
+        "product_id": "dda2ce5e4df53039",
+        "url": "https://www.dala.co.za/files/14_X4qv.jpg"
+      },
+      {
+        "product_id": "d8eb35723bc1d0d7",
+        "url": "https://www.dala.co.za/files/11_fbZl.jpg"
+      },
+      {
+        "product_id": "c3fbceef61d6f50c",
+        "url": "https://www.dala.co.za/files/17_MBn8.jpg"
+      },
+      {
+        "product_id": "184ace7438f3e064",
+        "url": "https://www.dala.co.za/files/16_jbq3.jpg"
+      },
+      {
+        "product_id": "06703a129c91ee3a",
+        "url": "https://www.dala.co.za/files/15_9R9g.jpg"
+      },
+      {
+        "product_id": "2fe32545a2fd1815",
+        "url": "https://www.dala.co.za/files/13_4hFo.jpg"
+      },
+      {
+        "product_id": "0505dc221f559167",
+        "url": "https://www.dala.co.za/files/390_fK7r.jpg"
+      },
+      {
+        "product_id": "0ce88c9aaf790c25",
+        "url": "https://www.dala.co.za/files/1273_e5hZ.jpg"
+      },
+      {
+        "product_id": "9ff7ddfc03632baf",
+        "url": "https://www.dala.co.za/files/812_H2JJ.jpg"
+      },
+      {
+        "product_id": "695b2e2d1c069565",
+        "url": "https://www.dala.co.za/files/9_LKxk.jpg"
+      },
+      {
+        "product_id": "a029f666c91b1fd5",
+        "url": "https://www.dala.co.za/files/1009_hMdP.jpg"
+      },
+      {
+        "product_id": "41160d12906b72aa",
+        "url": "https://www.dala.co.za/files/542_Fc6K.jpg"
+      },
+      {
+        "product_id": "00b49daed646344d",
+        "url": "https://www.dala.co.za/files/814_gcFQ.jpg"
+      },
+      {
+        "product_id": "9a67a003eeca4e17",
+        "url": "https://www.dala.co.za/files/813_AqPN.jpg"
+      },
+      {
+        "product_id": "5b0826bb19d7311b",
+        "url": "https://www.dala.co.za/files/719_hQDN.jpg"
+      },
+      {
+        "product_id": "f66344ba43549f8f",
+        "url": "https://www.dala.co.za/files/118_U5Ao.jpg"
+      },
+      {
+        "product_id": "5ce115302482ebef",
+        "url": "https://www.dala.co.za/files/115_8Asq.jpg"
+      },
+      {
+        "product_id": "4ad73429afbe3054",
+        "url": "https://www.dala.co.za/files/116_c7rP.jpg"
+      },
+      {
+        "product_id": "d6ef3a2f4aff041a",
+        "url": "https://www.dala.co.za/files/119_9ZEy.jpg"
+      },
+      {
+        "product_id": "be5b256900a3fb40",
+        "url": "https://www.dala.co.za/files/1033_YadS.jpg"
+      },
+      {
+        "product_id": "0c81b901b5d66d81",
+        "url": "https://www.dala.co.za/files/1150_QJPD.jpg"
+      },
+      {
+        "product_id": "560970f9662af040",
+        "url": "https://www.dala.co.za/files/1134_M4cS.jpg"
+      },
+      {
+        "product_id": "233e5ec6b55e3c3b",
+        "url": "https://www.dala.co.za/files/1037_Oeej.jpg"
+      },
+      {
+        "product_id": "e66d5d346fc7d357",
+        "url": "https://www.dala.co.za/files/1152_3nt0.jpg"
+      },
+      {
+        "product_id": "9c0be2467334ddfb",
+        "url": "https://www.dala.co.za/files/1160_k0Ja.jpg"
+      },
+      {
+        "product_id": "e8c13d6a936648a6",
+        "url": "https://www.dala.co.za/files/1031_om2E.jpg"
+      },
+      {
+        "product_id": "19bb078df1229008",
+        "url": "https://www.dala.co.za/files/186_U4FR.jpg"
+      },
+      {
+        "product_id": "fa5c919dbd2ce63d",
+        "url": "https://www.dala.co.za/files/193_uSAR.jpg"
+      },
+      {
+        "product_id": "8ed8b3d7e424bb76",
+        "url": "https://www.dala.co.za/files/163_qxkM.jpg"
+      },
+      {
+        "product_id": "bbe727349d7ec8d5",
+        "url": "https://www.dala.co.za/files/149_TsZC.jpg"
+      },
+      {
+        "product_id": "00618db128e0f259",
+        "url": "https://www.dala.co.za/files/159_8fsK.jpg"
+      },
+      {
+        "product_id": "6ee40b182d23e1c2",
+        "url": "https://www.dala.co.za/files/162_rO4d.jpg"
+      },
+      {
+        "product_id": "02ab1ff611debec3",
+        "url": "https://www.dala.co.za/files/164_DCyv.jpg"
+      },
+      {
+        "product_id": "01eb8cee7fc2cb78",
+        "url": "https://www.dala.co.za/files/165_4lw0.jpg"
+      },
+      {
+        "product_id": "6db83dd5758ccd6b",
+        "url": "https://www.dala.co.za/files/152_9v4g.jpg"
+      },
+      {
+        "product_id": "a02026986ce6cf64",
+        "url": "https://www.dala.co.za/files/150_yulg.jpg"
+      },
+      {
+        "product_id": "fdd2b8db6df7cddc",
+        "url": "https://www.dala.co.za/files/571_5VDc.jpg"
+      },
+      {
+        "product_id": "d844865d0ae16684",
+        "url": "https://www.dala.co.za/files/572_LshQ.jpg"
+      },
+      {
+        "product_id": "d095643b7fd9de47",
+        "url": "https://www.dala.co.za/files/1045_itHq.jpg"
+      },
+      {
+        "product_id": "d69ca9b0a576a173",
+        "url": "https://www.dala.co.za/files/630_iiRX.jpg"
+      },
+      {
+        "product_id": "4fbeed0601aa888e",
+        "url": "https://www.dala.co.za/files/1129_hH5W.jpg"
+      },
+      {
+        "product_id": "40c4aa63b716dcc9",
+        "url": "https://www.dala.co.za/files/1053_99ke.jpg"
+      },
+      {
+        "product_id": "ca53bb821102c259",
+        "url": "https://www.dala.co.za/files/1130_6dLd.jpg"
+      },
+      {
+        "product_id": "ff1708401e4dafac",
+        "url": "https://www.dala.co.za/files/1123_FKtG.jpg"
+      },
+      {
+        "product_id": "59728c783cb41dfc",
+        "url": "https://www.dala.co.za/files/161_M5NV.jpg"
+      },
+      {
+        "product_id": "218b4229f79c2c21",
+        "url": "https://www.dala.co.za/files/156_HQxu.jpg"
+      },
+      {
+        "product_id": "e713fd39867eb7d2",
+        "url": "https://www.dala.co.za/files/157_c3FV.jpg"
+      },
+      {
+        "product_id": "44547a93ff9b518a",
+        "url": "https://www.dala.co.za/files/166_OIqn.jpg"
+      },
+      {
+        "product_id": "c2b9d473d756f0da",
+        "url": "https://www.dala.co.za/files/160_hUq5.jpg"
+      },
+      {
+        "product_id": "a1c7d55d32ed84c1",
+        "url": "https://www.dala.co.za/files/1260_DSUU.jpg"
+      },
+      {
+        "product_id": "03b05112de73e839",
+        "url": "https://www.dala.co.za/files/47_U746.jpg"
+      },
+      {
+        "product_id": "3ab57342fc543df8",
+        "url": "https://www.dala.co.za/files/93_ibz9.jpg"
+      },
+      {
+        "product_id": "8d614e8f0c1c29ea",
+        "url": "https://www.dala.co.za/files/4_rFvm.jpg"
+      },
+      {
+        "product_id": "709e1baf1675d886",
+        "url": "https://www.dala.co.za/files/137_eJJq.jpg"
+      },
+      {
+        "product_id": "70ed6bfea986653a",
+        "url": "https://www.dala.co.za/files/543_Vu5m.jpg"
+      },
+      {
+        "product_id": "2c061e89cb302b6d",
+        "url": "https://www.dala.co.za/files/269_wMYy.jpg"
+      },
+      {
+        "product_id": "5d98cfd321b00cd2",
+        "url": "https://www.dala.co.za/files/189_gYed.jpg"
+      },
+      {
+        "product_id": "9036d53398db0509",
+        "url": "https://www.dala.co.za/files/203_tROC.jpg"
+      },
+      {
+        "product_id": "ef086286a7870a28",
+        "url": "https://www.dala.co.za/files/270_x8hA.jpg"
+      },
+      {
+        "product_id": "4f8294bdee4dab1f",
+        "url": "https://www.dala.co.za/files/18_fo6X.jpg"
+      },
+      {
+        "product_id": "9aa90a2b319009aa",
+        "url": "https://www.dala.co.za/files/919_bAvh.jpg"
+      },
+      {
+        "product_id": "0484895e10ebc3e8",
+        "url": "https://www.dala.co.za/files/662_Xi04.jpg"
+      },
+      {
+        "product_id": "f6ad5e7a2475e457",
+        "url": "https://www.dala.co.za/files/920_6DAu.jpg"
+      },
+      {
+        "product_id": "4c2c85dd2b1518ee",
+        "url": "https://www.dala.co.za/files/88_HVVw.jpg"
+      },
+      {
+        "product_id": "2d2e0d1333413e55",
+        "url": "https://www.dala.co.za/files/86_he0i.jpg"
+      },
+      {
+        "product_id": "365f421699d32ea6",
+        "url": "https://www.dala.co.za/files/867_yBKz.jpg"
+      },
+      {
+        "product_id": "5bada095b3c8a619",
+        "url": "https://www.dala.co.za/files/92_DGaf.jpg"
+      },
+      {
+        "product_id": "db137778c6976c1d",
+        "url": "https://www.dala.co.za/files/89_atYD.jpg"
+      },
+      {
+        "product_id": "59bd06cdbf60a5c5",
+        "url": "https://www.dala.co.za/files/678_1Vpx.jpg"
+      },
+      {
+        "product_id": "06381fcf0eae1ada",
+        "url": "https://www.dala.co.za/files/87_SZdd.jpg"
+      },
+      {
+        "product_id": "540c67430041a885",
+        "url": "https://www.dala.co.za/files/90_QcSB.jpg"
+      },
+      {
+        "product_id": "73711d663fe583ca",
+        "url": "https://www.dala.co.za/files/842_S4ZV.jpg"
+      },
+      {
+        "product_id": "8e7048160bf1a9f8",
+        "url": "https://www.dala.co.za/files/677_mhun.jpg"
+      },
+      {
+        "product_id": "bcab2364ccc8fb56",
+        "url": "https://www.dala.co.za/files/251_xLSi.jpg"
+      },
+      {
+        "product_id": "cb0da91003c3f18e",
+        "url": "https://www.dala.co.za/files/470_4bmL.jpg"
+      },
+      {
+        "product_id": "cba5ef0c8794e90b",
+        "url": "https://www.dala.co.za/files/749_YnO1.jpg"
+      },
+      {
+        "product_id": "8d9717a28fa0cba0",
+        "url": "https://www.dala.co.za/files/623_lr2Z.jpg"
+      },
+      {
+        "product_id": "6e23f73731d2d552",
+        "url": "https://www.dala.co.za/files/628_IyXW.jpg"
+      },
+      {
+        "product_id": "3be0ee2475658bae",
+        "url": "https://www.dala.co.za/files/629_rQpm.jpg"
+      },
+      {
+        "product_id": "52aca16adb2db85a",
+        "url": "https://www.dala.co.za/files/473_j3Ay.jpg"
+      },
+      {
+        "product_id": "49baec3338565873",
+        "url": "https://www.dala.co.za/files/256_Y7ML.jpg"
+      },
+      {
+        "product_id": "e3448ea64bd92ec2",
+        "url": "https://www.dala.co.za/files/689_ue3J.jpg"
+      },
+      {
+        "product_id": "8d3639f8c3540cc3",
+        "url": "https://www.dala.co.za/files/282_2CaA.jpg"
+      },
+      {
+        "product_id": "0c896ad903aa32d2",
+        "url": "https://www.dala.co.za/files/280_9aD3.jpg"
+      },
+      {
+        "product_id": "e6618a50733fde9c",
+        "url": "https://www.dala.co.za/files/504_NG5e.jpg"
+      },
+      {
+        "product_id": "603a569ec507d77f",
+        "url": "https://www.dala.co.za/files/281_Zihx.jpg"
+      },
+      {
+        "product_id": "25c5742cf2bd0ef9",
+        "url": "https://www.dala.co.za/files/1050_C1Go.jpg"
+      },
+      {
+        "product_id": "c1ec1181ce50c1ae",
+        "url": "https://www.dala.co.za/files/1016_aw97.jpg"
+      },
+      {
+        "product_id": "259baafcdd9b164c",
+        "url": "https://www.dala.co.za/files/242_2jLo.jpg"
+      },
+      {
+        "product_id": "48366e497a8c4472",
+        "url": "https://www.dala.co.za/files/246_yk5X.jpg"
+      },
+      {
+        "product_id": "61625573ac9143e2",
+        "url": "https://www.dala.co.za/files/239_2m2M.jpg"
+      },
+      {
+        "product_id": "20429757f5e85802",
+        "url": "https://www.dala.co.za/files/237_nmLT.jpg"
+      },
+      {
+        "product_id": "3ca50f9fa1c92a00",
+        "url": "https://www.dala.co.za/files/1017_RxRJ.jpg"
+      },
+      {
+        "product_id": "5e3d24b32c89d5b5",
+        "url": "https://www.dala.co.za/files/245_T72B.jpg"
+      },
+      {
+        "product_id": "e71cc57d1e62fc15",
+        "url": "https://www.dala.co.za/files/1117_sYpb.jpg"
+      },
+      {
+        "product_id": "d7335d1b58824548",
+        "url": "https://www.dala.co.za/files/1062_odfY.jpg"
+      },
+      {
+        "product_id": "3cdbd7d77183bb78",
+        "url": "https://www.dala.co.za/files/987_mQTs.jpg"
+      },
+      {
+        "product_id": "1ebc517f2b45a2d2",
+        "url": "https://www.dala.co.za/files/753_kh4k.jpg"
+      },
+      {
+        "product_id": "707d9e9d82987c0f",
+        "url": "https://www.dala.co.za/files/938_KnMB.jpg"
+      },
+      {
+        "product_id": "d85df1d76bab7dad",
+        "url": "https://www.dala.co.za/files/1018_NKol.jpg"
+      },
+      {
+        "product_id": "9e4f19970538820e",
+        "url": "https://www.dala.co.za/files/1019_kVGL.jpg"
+      },
+      {
+        "product_id": "48c1625ab5f863fe",
+        "url": "https://www.dala.co.za/files/1015_4ARH.jpg"
+      },
+      {
+        "product_id": "7014be62662349b4",
+        "url": "https://www.dala.co.za/files/939_Ssl4.jpg"
+      },
+      {
+        "product_id": "f0b36e230fa81d09",
+        "url": "https://www.dala.co.za/files/1119_Pasv.jpg"
+      },
+      {
+        "product_id": "f11d15177cbb4e64",
+        "url": "https://www.dala.co.za/files/936_5KLY.jpg"
+      },
+      {
+        "product_id": "3a6eb608d5f9088c",
+        "url": "https://www.dala.co.za/files/1146_1Mh4.jpg"
+      },
+      {
+        "product_id": "7a878c36a3fad929",
+        "url": "https://www.dala.co.za/files/1063_l140.jpg"
+      },
+      {
+        "product_id": "5ceb4723442ece0b",
+        "url": "https://www.dala.co.za/files/1147_58WB.jpg"
+      },
+      {
+        "product_id": "0257fdc991477f43",
+        "url": "https://www.dala.co.za/files/1157_kgIe.jpg"
+      },
+      {
+        "product_id": "89bc74a364da0004",
+        "url": "https://www.dala.co.za/files/776_MTwe.jpg"
+      },
+      {
+        "product_id": "1bb805f0c1626717",
+        "url": "https://www.dala.co.za/files/645_SJ2U.jpg"
+      },
+      {
+        "product_id": "cf27211b747f15e5",
+        "url": "https://www.dala.co.za/files/777_GhUI.jpg"
+      },
+      {
+        "product_id": "9ea1c2fce836a73a",
+        "url": "https://www.dala.co.za/files/222_jIdz.jpg"
+      },
+      {
+        "product_id": "5aa7b94132089bc6",
+        "url": "https://www.dala.co.za/files/1171_ByVd.jpg"
+      },
+      {
+        "product_id": "6160045bc9f674c6",
+        "url": "https://www.dala.co.za/files/852_7Cpf.jpg"
+      },
+      {
+        "product_id": "fc2b8a2e00ff15cd",
+        "url": "https://www.dala.co.za/files/774_23Np.jpg"
+      },
+      {
+        "product_id": "fb8e212b6ae0088a",
+        "url": "https://www.dala.co.za/files/775_elgW.jpg"
+      },
+      {
+        "product_id": "e202636da5a1170b",
+        "url": "https://www.dala.co.za/files/1170_UDQ1.jpg"
+      },
+      {
+        "product_id": "3ad2a6d4ffa103dc",
+        "url": "https://www.dala.co.za/files/224_Omnk.jpg"
+      },
+      {
+        "product_id": "560c300f33c243e5",
+        "url": "https://www.dala.co.za/files/124_SJ7w.jpg"
+      },
+      {
+        "product_id": "7e22eab213dc3c93",
+        "url": "https://www.dala.co.za/files/123_qkzn.jpg"
+      },
+      {
+        "product_id": "cba5523229a4195d",
+        "url": "https://www.dala.co.za/files/231_J1AL.jpg"
+      },
+      {
+        "product_id": "5d10afd803e16689",
+        "url": "https://www.dala.co.za/files/760_tyAo.jpg"
+      },
+      {
+        "product_id": "5c6e0f239180d6c4",
+        "url": "https://www.dala.co.za/files/243_PY9h.jpg"
+      },
+      {
+        "product_id": "70d1fa469b22e0b2",
+        "url": "https://www.dala.co.za/files/693_ApdJ.jpg"
+      },
+      {
+        "product_id": "d5ae06d9685b52fe",
+        "url": "https://www.dala.co.za/files/761_vCYS.jpg"
+      },
+      {
+        "product_id": "e494593b13b94329",
+        "url": "https://www.dala.co.za/files/1112_RkjU.jpg"
+      },
+      {
+        "product_id": "798c4d320826df5e",
+        "url": "https://www.dala.co.za/files/1153_8Nf8.jpg"
+      },
+      {
+        "product_id": "be4a3cce369925ac",
+        "url": "https://www.dala.co.za/files/998_UvC1.jpg"
+      },
+      {
+        "product_id": "1f2f9df18d86b179",
+        "url": "https://www.dala.co.za/files/226_wCMc.jpg"
+      },
+      {
+        "product_id": "b391a877f0d03ee3",
+        "url": "https://www.dala.co.za/files/1065_4YAV.jpg"
+      },
+      {
+        "product_id": "164e4d792888ba9f",
+        "url": "https://www.dala.co.za/files/997_SKwt.jpg"
+      },
+      {
+        "product_id": "3043cc4be3efdaf0",
+        "url": "https://www.dala.co.za/files/993_qgRl.jpg"
+      },
+      {
+        "product_id": "9777f5376473e229",
+        "url": "https://www.dala.co.za/files/661_8Asq.jpg"
+      },
+      {
+        "product_id": "ea04b04c8a293551",
+        "url": "https://www.dala.co.za/files/660_Gc2o.jpg"
+      },
+      {
+        "product_id": "9009fe8bfb089ae4",
+        "url": "https://www.dala.co.za/files/950_e3rn.jpg"
+      },
+      {
+        "product_id": "92c17d07442f4663",
+        "url": "https://www.dala.co.za/files/1159_lFeN.jpg"
+      },
+      {
+        "product_id": "0b2fed3336b88109",
+        "url": "https://www.dala.co.za/files/796_LpyC.jpg"
+      },
+      {
+        "product_id": "171df70c72ae28fd",
+        "url": "https://www.dala.co.za/files/797_fPgj.jpg"
+      },
+      {
+        "product_id": "28b539520eaf614a",
+        "url": "https://www.dala.co.za/files/798_WHig.jpg"
+      },
+      {
+        "product_id": "e74330613ff60f51",
+        "url": "https://www.dala.co.za/files/795_xj0q.jpg"
+      },
+      {
+        "product_id": "edf7b1d784751f6c",
+        "url": "https://www.dala.co.za/files/233_rqET.jpg"
+      },
+      {
+        "product_id": "e6f09298f7c09c61",
+        "url": "https://www.dala.co.za/files/887_xUYp.jpg"
+      },
+      {
+        "product_id": "10343cb104098cf0",
+        "url": "https://www.dala.co.za/files/966_2H2n.jpg"
+      },
+      {
+        "product_id": "837ee8ae7225945f",
+        "url": "https://www.dala.co.za/files/965_g0vt.jpg"
+      },
+      {
+        "product_id": "dcb0fba862f16da4",
+        "url": "https://www.dala.co.za/files/996_PyYO.jpg"
+      },
+      {
+        "product_id": "498e57d76fdd84e1",
+        "url": "https://www.dala.co.za/files/981_XFi0.jpg"
+      },
+      {
+        "product_id": "e091ed11284fb6c6",
+        "url": "https://www.dala.co.za/files/994_JafA.jpg"
+      },
+      {
+        "product_id": "12a7eb500b8b6ff4",
+        "url": "https://www.dala.co.za/files/982_61yQ.jpg"
+      },
+      {
+        "product_id": "46ccb823b801c700",
+        "url": "https://www.dala.co.za/files/983_1XgZ.jpg"
+      },
+      {
+        "product_id": "450d44dbcfb06748",
+        "url": "https://www.dala.co.za/files/976_VXLf.jpg"
+      },
+      {
+        "product_id": "7f4e0dde41c1a957",
+        "url": "https://www.dala.co.za/files/995_XZqF.jpg"
+      },
+      {
+        "product_id": "924d428bc6148e8b",
+        "url": "https://www.dala.co.za/files/971_ywdD.jpg"
+      },
+      {
+        "product_id": "5ed31e7733935443",
+        "url": "https://www.dala.co.za/files/875_WjxC.jpg"
+      },
+      {
+        "product_id": "577fb1af9ac20966",
+        "url": "https://www.dala.co.za/files/1056_mioF.jpg"
+      },
+      {
+        "product_id": "72b07b8e8c44174f",
+        "url": "https://www.dala.co.za/files/970_5TPn.jpg"
+      },
+      {
+        "product_id": "ad05345d3dd65d59",
+        "url": "https://www.dala.co.za/files/973_WUQZ.jpg"
+      },
+      {
+        "product_id": "d60632f540e71b4f",
+        "url": "https://www.dala.co.za/files/977_gHHO.jpg"
+      },
+      {
+        "product_id": "10b6df2a0e1e136f",
+        "url": "https://www.dala.co.za/files/986_wpcJ.jpg"
+      },
+      {
+        "product_id": "02130e50d2175685",
+        "url": "https://www.dala.co.za/files/967_WdZM.jpg"
+      },
+      {
+        "product_id": "79267ce40bd04112",
+        "url": "https://www.dala.co.za/files/968_uxHL.jpg"
+      },
+      {
+        "product_id": "289a03c9376fa07d",
+        "url": "https://www.dala.co.za/files/972_C0Jf.jpg"
+      },
+      {
+        "product_id": "0def316b2e2e511a",
+        "url": "https://www.dala.co.za/files/511_IIgj.jpg"
+      },
+      {
+        "product_id": "3879d918d4b1de48",
+        "url": "https://www.dala.co.za/files/538_z8N7.jpg"
+      },
+      {
+        "product_id": "a597c501f01c4d61",
+        "url": "https://www.dala.co.za/files/549_TDYN.jpg"
+      },
+      {
+        "product_id": "2721bd392319d780",
+        "url": "https://www.dala.co.za/files/512_dkpo.jpg"
+      },
+      {
+        "product_id": "f34b61937e864355",
+        "url": "https://www.dala.co.za/files/685_R9Dp.jpg"
+      },
+      {
+        "product_id": "f639cd320b0e41e6",
+        "url": "https://www.dala.co.za/files/710_ITYy.jpg"
+      },
+      {
+        "product_id": "319c54a78576b585",
+        "url": "https://www.dala.co.za/files/236_szHt.jpg"
+      },
+      {
+        "product_id": "d4a5fc08dfff2d48",
+        "url": "https://www.dala.co.za/files/696_BuzM.jpg"
+      },
+      {
+        "product_id": "9544c99d406ee0cb",
+        "url": "https://www.dala.co.za/files/708_DPjT.jpg"
+      },
+      {
+        "product_id": "97b261fbc5ea9cb1",
+        "url": "https://www.dala.co.za/files/671_KABx.jpg"
+      },
+      {
+        "product_id": "65bbbda2c64c8fe7",
+        "url": "https://www.dala.co.za/files/886_75Sy.jpg"
+      },
+      {
+        "product_id": "bae9e51c5d4fc7e5",
+        "url": "https://www.dala.co.za/files/697_0bOg.jpg"
+      },
+      {
+        "product_id": "7fb8970910de7651",
+        "url": "https://www.dala.co.za/files/947_x42h.jpg"
+      },
+      {
+        "product_id": "1a13c76ce95d61f9",
+        "url": "https://www.dala.co.za/files/949_LGMy.jpg"
+      },
+      {
+        "product_id": "a105fb9d521d2aff",
+        "url": "https://www.dala.co.za/files/963_PLLG.jpg"
+      },
+      {
+        "product_id": "2f65bf3744e23134",
+        "url": "https://www.dala.co.za/files/1001_XuoS.jpg"
+      },
+      {
+        "product_id": "5cb5a0d12229f9ed",
+        "url": "https://www.dala.co.za/files/948_19wY.jpg"
+      },
+      {
+        "product_id": "a18da280d6012bd3",
+        "url": "https://www.dala.co.za/files/851_9rZM.jpg"
+      },
+      {
+        "product_id": "a1fabd49aac2d125",
+        "url": "https://www.dala.co.za/files/850_4XEJ.jpg"
+      },
+      {
+        "product_id": "d4ba40b4885283f5",
+        "url": "https://www.dala.co.za/files/1003_mSHj.jpg"
+      },
+      {
+        "product_id": "0015a53757af88d8",
+        "url": "https://www.dala.co.za/files/567_7aUL.jpg"
+      },
+      {
+        "product_id": "88c384e3f8bb5212",
+        "url": "https://www.dala.co.za/files/539_mFaq.jpg"
+      },
+      {
+        "product_id": "863df15276fe7a7e",
+        "url": "https://www.dala.co.za/files/229_5xdB.jpg"
+      },
+      {
+        "product_id": "00727a64cb165d01",
+        "url": "https://www.dala.co.za/files/694_EmE2.jpg"
+      },
+      {
+        "product_id": "baa997a7ffc674dd",
+        "url": "https://www.dala.co.za/files/688_YbTE.jpg"
+      },
+      {
+        "product_id": "75f913c4684e5c72",
+        "url": "https://www.dala.co.za/files/1156_REfS.jpg"
+      },
+      {
+        "product_id": "5f89d255c0b5a297",
+        "url": "https://www.dala.co.za/files/1155_iUnK.jpg"
+      },
+      {
+        "product_id": "7af88f47dc3a3da7",
+        "url": "https://www.dala.co.za/files/508_dUU9.jpg"
+      },
+      {
+        "product_id": "2c698bd62786ad9b",
+        "url": "https://www.dala.co.za/files/500_aI2i.jpg"
+      },
+      {
+        "product_id": "15fd6d9e9bd37c23",
+        "url": "https://www.dala.co.za/files/573_haIZ.jpg"
+      },
+      {
+        "product_id": "b6be4dbaa56a05fc",
+        "url": "https://www.dala.co.za/files/779_Jwir.jpg"
+      },
+      {
+        "product_id": "f60a33ddd32f783e",
+        "url": "https://www.dala.co.za/files/960_tvW2.jpg"
+      },
+      {
+        "product_id": "ff1f152e648b91dd",
+        "url": "https://www.dala.co.za/files/241_LXos.jpg"
+      },
+      {
+        "product_id": "47a491b3be150e49",
+        "url": "https://www.dala.co.za/files/959_48j1.jpg"
+      },
+      {
+        "product_id": "97592e9eb70be83d",
+        "url": "https://www.dala.co.za/files/658_hx3U.jpg"
+      },
+      {
+        "product_id": "8374f3231c2f8f0c",
+        "url": "https://www.dala.co.za/files/1173_4UYl.jpg"
+      },
+      {
+        "product_id": "0a0ed5912e1abf2f",
+        "url": "https://www.dala.co.za/files/1172_xJb7.jpg"
+      },
+      {
+        "product_id": "40e0f2f4f850db69",
+        "url": "https://www.dala.co.za/files/576_xGuo.jpg"
+      },
+      {
+        "product_id": "86c2dffb8b8a3a80",
+        "url": "https://www.dala.co.za/files/553_Wxe5.jpg"
+      },
+      {
+        "product_id": "97c4972c9cbb1b7b",
+        "url": "https://www.dala.co.za/files/574_HwzB.jpg"
+      },
+      {
+        "product_id": "f2cefeab9e421d5c",
+        "url": "https://www.dala.co.za/files/577_KOlU.jpg"
+      },
+      {
+        "product_id": "35fc6beacfa3ba81",
+        "url": "https://www.dala.co.za/files/575_rKRw.jpg"
+      },
+      {
+        "product_id": "740d62aadfcb0acc",
+        "url": "https://www.dala.co.za/files/945_GfiC.jpg"
+      },
+      {
+        "product_id": "d30cb84057684d95",
+        "url": "https://www.dala.co.za/files/249_cKWN.jpg"
+      },
+      {
+        "product_id": "711c86aae51333cb",
+        "url": "https://www.dala.co.za/files/639_QW9x.jpg"
+      },
+      {
+        "product_id": "81cf293b68f8434a",
+        "url": "https://www.dala.co.za/files/552_rEqJ.jpg"
+      },
+      {
+        "product_id": "f48c403f1aec547b",
+        "url": "https://www.dala.co.za/files/769_yqCh.jpg"
+      },
+      {
+        "product_id": "9a9841aec141d930",
+        "url": "https://www.dala.co.za/files/247_Nl6w.jpg"
+      },
+      {
+        "product_id": "980b6cbea3366b73",
+        "url": "https://www.dala.co.za/files/638_Ha8W.jpg"
+      },
+      {
+        "product_id": "dd4c4173cfb61d1a",
+        "url": "https://www.dala.co.za/files/640_M75x.jpg"
+      },
+      {
+        "product_id": "595b82d03b7fd4f8",
+        "url": "https://www.dala.co.za/files/430_OqUv.jpg"
+      },
+      {
+        "product_id": "7e6e6c76dd64544e",
+        "url": "https://www.dala.co.za/files/763_Trgi.jpg"
+      },
+      {
+        "product_id": "bce9f22d3ef7c569",
+        "url": "https://www.dala.co.za/files/1154_5LIh.jpg"
+      },
+      {
+        "product_id": "2160e145c78c6803",
+        "url": "https://www.dala.co.za/files/764_hNYn.jpg"
+      },
+      {
+        "product_id": "056730998b02fc8c",
+        "url": "https://www.dala.co.za/files/944_T9xQ.jpg"
+      },
+      {
+        "product_id": "36ceadc91f84b3d4",
+        "url": "https://www.dala.co.za/files/667_gVuQ.jpg"
+      },
+      {
+        "product_id": "393835235bd728f1",
+        "url": "https://www.dala.co.za/files/946_q5w4.jpg"
+      },
+      {
+        "product_id": "ccf65721a3902227",
+        "url": "https://www.dala.co.za/files/1176_sNxO.jpg"
+      },
+      {
+        "product_id": "e6ddf618f1640218",
+        "url": "https://www.dala.co.za/files/1101_pMX4.jpg"
+      },
+      {
+        "product_id": "b6b1e75033f28f5a",
+        "url": "https://www.dala.co.za/files/1179_5uoV.jpg"
+      },
+      {
+        "product_id": "4ca70a7e44c59fe4",
+        "url": "https://www.dala.co.za/files/672_wxqs.jpg"
+      },
+      {
+        "product_id": "f089e919210b95bc",
+        "url": "https://www.dala.co.za/files/1175_wKa4.jpg"
+      },
+      {
+        "product_id": "239752c861f2c6e9",
+        "url": "https://www.dala.co.za/files/182_yVGQ.jpg"
+      },
+      {
+        "product_id": "9f9b1122dadf05e8",
+        "url": "https://www.dala.co.za/files/185_FvPm.jpg"
+      },
+      {
+        "product_id": "51477b64bb20e896",
+        "url": "https://www.dala.co.za/files/191_c3GU.jpg"
+      },
+      {
+        "product_id": "0875606a4439a3aa",
+        "url": "https://www.dala.co.za/files/181_dD8q.jpg"
+      },
+      {
+        "product_id": "ece6fe327ca0a232",
+        "url": "https://www.dala.co.za/files/180_mnO4.jpg"
+      },
+      {
+        "product_id": "48a7e77ea6fa5079",
+        "url": "https://www.dala.co.za/files/188_5Rbu.jpg"
+      },
+      {
+        "product_id": "34f70d688d5f82f7",
+        "url": "https://www.dala.co.za/files/184_FjSF.jpg"
+      },
+      {
+        "product_id": "66bf9e5dc950532d",
+        "url": "https://www.dala.co.za/files/192_f5eq.jpg"
+      },
+      {
+        "product_id": "bab88a0a9402d724",
+        "url": "https://www.dala.co.za/files/194_tQTp.jpg"
+      },
+      {
+        "product_id": "d1fc9ae7cdf438e7",
+        "url": "https://www.dala.co.za/files/187_Ph7U.jpg"
+      },
+      {
+        "product_id": "32bd956f14f434b6",
+        "url": "https://www.dala.co.za/files/190_VJdw.jpg"
+      },
+      {
+        "product_id": "ac6cecf5a1d3a2ef",
+        "url": "https://www.dala.co.za/files/179_bfhN.jpg"
+      },
+      {
+        "product_id": "94e5865c13e96f51",
+        "url": "https://www.dala.co.za/files/196_WY9d.jpg"
+      },
+      {
+        "product_id": "f90c0867556a4e8d",
+        "url": "https://www.dala.co.za/files/198_cEBP.jpg"
+      },
+      {
+        "product_id": "a2b563e506f9047c",
+        "url": "https://www.dala.co.za/files/727_jzfe.jpg"
+      },
+      {
+        "product_id": "0618790dbeaa6cd3",
+        "url": "https://www.dala.co.za/files/728_RNq4.jpg"
+      },
+      {
+        "product_id": "cc8124ff1a1632d4",
+        "url": "https://www.dala.co.za/files/197_Ij3a.jpg"
+      },
+      {
+        "product_id": "8241052397327609",
+        "url": "https://www.dala.co.za/files/781_tBuP.jpg"
+      },
+      {
+        "product_id": "0cf1e420a884200d",
+        "url": "https://www.dala.co.za/files/782_mYnl.jpg"
+      },
+      {
+        "product_id": "66b4e515117efbfc",
+        "url": "https://www.dala.co.za/files/827_6IT1.jpg"
+      },
+      {
+        "product_id": "0561a8abaeec38cf",
+        "url": "https://www.dala.co.za/files/698_X0Jf.jpg"
+      },
+      {
+        "product_id": "d33b62e4b2ecbd19",
+        "url": "https://www.dala.co.za/files/828_kWER.jpg"
+      },
+      {
+        "product_id": "712f55a6f70c1c15",
+        "url": "https://www.dala.co.za/files/1144_uwHJ.jpg"
+      },
+      {
+        "product_id": "c484451dfcb5ac4b",
+        "url": "https://www.dala.co.za/files/1086_cyiQ.jpg"
+      },
+      {
+        "product_id": "25459070741c5b4a",
+        "url": "https://www.dala.co.za/files/1145_H1Qh.jpg"
+      },
+      {
+        "product_id": "de102c6cfe85d7ec",
+        "url": "https://www.dala.co.za/files/1087_Lsdm.jpg"
+      },
+      {
+        "product_id": "03509bba73a27b50",
+        "url": "https://www.dala.co.za/files/81_Jaya.jpg"
+      },
+      {
+        "product_id": "9b1f8b5545355dd2",
+        "url": "https://www.dala.co.za/files/533_3GyG.jpg"
+      },
+      {
+        "product_id": "c243c257baa7bd8f",
+        "url": "https://www.dala.co.za/files/569_vYKU.jpg"
+      },
+      {
+        "product_id": "efe5cd0f9386f7d1",
+        "url": "https://www.dala.co.za/files/534_Kkdy.jpg"
+      },
+      {
+        "product_id": "d263ae0236045d72",
+        "url": "https://www.dala.co.za/files/633_10pU.jpg"
+      },
+      {
+        "product_id": "306aa9325a2d7f56",
+        "url": "https://www.dala.co.za/files/838_MHEe.jpg"
+      },
+      {
+        "product_id": "7b67cb199c16ecef",
+        "url": "https://www.dala.co.za/files/726_DGYt.jpg"
+      },
+      {
+        "product_id": "d2a3e36c1a2340f9",
+        "url": "https://www.dala.co.za/files/206_roVH.jpg"
+      },
+      {
+        "product_id": "ab1df37491894e8b",
+        "url": "https://www.dala.co.za/files/742_LVz3.jpg"
+      },
+      {
+        "product_id": "2ffce7d9d664a010",
+        "url": "https://www.dala.co.za/files/580_iItV.jpg"
+      },
+      {
+        "product_id": "be50ad04c583d9a3",
+        "url": "https://www.dala.co.za/files/210_4GwV.jpg"
+      },
+      {
+        "product_id": "278ca5a6f3b4b663",
+        "url": "https://www.dala.co.za/files/211_lMyN.jpg"
+      },
+      {
+        "product_id": "ee10d153b5a0a8c4",
+        "url": "https://www.dala.co.za/files/202_NYNI.jpg"
+      },
+      {
+        "product_id": "f7e27b3ceb52cfcc",
+        "url": "https://www.dala.co.za/files/204_Z913.jpg"
+      },
+      {
+        "product_id": "f4be9a66e0b18754",
+        "url": "https://www.dala.co.za/files/200_TDVV.jpg"
+      },
+      {
+        "product_id": "be25cc0cbebac1c4",
+        "url": "https://www.dala.co.za/files/205_hhYt.jpg"
+      },
+      {
+        "product_id": "f975f7c4d4f35b4c",
+        "url": "https://www.dala.co.za/files/199_kxcD.jpg"
+      },
+      {
+        "product_id": "8e2b21399ce2d43a",
+        "url": "https://www.dala.co.za/files/207_QX1U.jpg"
+      },
+      {
+        "product_id": "e4401748ebb4592f",
+        "url": "https://www.dala.co.za/files/541_sB4W.jpg"
+      },
+      {
+        "product_id": "033983d7795319ad",
+        "url": "https://www.dala.co.za/files/586_hFJO.jpg"
+      },
+      {
+        "product_id": "b19ad0b3dd4a46e1",
+        "url": "https://www.dala.co.za/files/201_grm5.jpg"
+      },
+      {
+        "product_id": "955a078e35c7a1a9",
+        "url": "https://www.dala.co.za/files/209_mElt.jpg"
+      },
+      {
+        "product_id": "db5a7e9f54b81971",
+        "url": "https://www.dala.co.za/files/637_kPx9.jpg"
+      },
+      {
+        "product_id": "90053c61b9390dd0",
+        "url": "https://www.dala.co.za/files/212_HpZa.jpg"
+      },
+      {
+        "product_id": "a093f0628fea2476",
+        "url": "https://www.dala.co.za/files/1005_yQkF.jpg"
+      },
+      {
+        "product_id": "11c2d22efbfa7f3b",
+        "url": "https://www.dala.co.za/files/1277_FT4q.jpg"
+      },
+      {
+        "product_id": "5f51f4a6d4bc6ed8",
+        "url": "https://www.dala.co.za/files/487_SxI9.jpg"
+      },
+      {
+        "product_id": "9d25fc46a60efea1",
+        "url": "https://www.dala.co.za/files/486_cO92.jpg"
+      },
+      {
+        "product_id": "3f9d849a22f679a9",
+        "url": "https://www.dala.co.za/files/214_59Pg.jpg"
+      },
+      {
+        "product_id": "a11fd171388b9d61",
+        "url": "https://www.dala.co.za/files/215_agda.jpg"
+      },
+      {
+        "product_id": "de374725daeb0cc7",
+        "url": "https://www.dala.co.za/files/579_DOnH.jpg"
+      },
+      {
+        "product_id": "12323fd17014ed04",
+        "url": "https://www.dala.co.za/files/743_3CIr.jpg"
+      },
+      {
+        "product_id": "c5891e3c1fbb2bed",
+        "url": "https://www.dala.co.za/files/1167_9ZEy.jpg"
+      },
+      {
+        "product_id": "f1689c2c5956a807",
+        "url": "https://www.dala.co.za/files/114_rO0y.jpg"
+      },
+      {
+        "product_id": "19575b497db05348",
+        "url": "https://www.dala.co.za/files/787_31Rc.jpg"
+      },
+      {
+        "product_id": "2b724835894caeb2",
+        "url": "https://www.dala.co.za/files/681_6GbU.jpg"
+      },
+      {
+        "product_id": "3b97cd2f18a3dc74",
+        "url": "https://www.dala.co.za/files/826_FpuZ.jpg"
+      },
+      {
+        "product_id": "812d83eff9ebc759",
+        "url": "https://www.dala.co.za/files/42_Vzdr.jpg"
+      },
+      {
+        "product_id": "f0f93a3ba0b52c04",
+        "url": "https://www.dala.co.za/files/1060_fDrW.jpg"
+      },
+      {
+        "product_id": "0cc2fbb74892e6d2",
+        "url": "https://www.dala.co.za/files/43_EwLy.jpg"
+      },
+      {
+        "product_id": "562f6c1c3153dc63",
+        "url": "https://www.dala.co.za/files/70_COtY.jpg"
+      },
+      {
+        "product_id": "d8ff7108553d719f",
+        "url": "https://www.dala.co.za/files/1090_ZUxL.jpg"
+      },
+      {
+        "product_id": "d3ee0e7dc542b70a",
+        "url": "https://www.dala.co.za/files/899_k31q.jpg"
+      },
+      {
+        "product_id": "83fac4ae806269c4",
+        "url": "https://www.dala.co.za/files/1133_pbwR.jpg"
+      },
+      {
+        "product_id": "637bf8fb64defd45",
+        "url": "https://www.dala.co.za/files/291_bG06.jpg"
+      },
+      {
+        "product_id": "448c9936bfeb3bbd",
+        "url": "https://www.dala.co.za/files/292_H7rG.jpg"
+      },
+      {
+        "product_id": "1e6b4feff3a8a939",
+        "url": "https://www.dala.co.za/files/293_mGah.jpg"
+      },
+      {
+        "product_id": "c8316b6e669e3ad9",
+        "url": "https://www.dala.co.za/files/294_FGHQ.jpg"
+      },
+      {
+        "product_id": "8182b3ee756e4ac5",
+        "url": "https://www.dala.co.za/files/295_SFTT.jpg"
+      },
+      {
+        "product_id": "5a1786aa1c38daa3",
+        "url": "https://www.dala.co.za/files/296_0rqk.jpg"
+      },
+      {
+        "product_id": "edce20d80504b7d0",
+        "url": "https://www.dala.co.za/files/1271_xnlt.jpg"
+      },
+      {
+        "product_id": "a424ec146f874b53",
+        "url": "https://www.dala.co.za/files/284_fA6K.jpg"
+      },
+      {
+        "product_id": "7951fe0c8b51b1e9",
+        "url": "https://www.dala.co.za/files/792_VE7n.jpg"
+      },
+      {
+        "product_id": "0d90bf7646c4f21e",
+        "url": "https://www.dala.co.za/files/751_bVbO.jpg"
+      },
+      {
+        "product_id": "492970158e05d830",
+        "url": "https://www.dala.co.za/files/449_R1wf.jpg"
+      },
+      {
+        "product_id": "c1b2c4ac44638ed9",
+        "url": "https://www.dala.co.za/files/452_4P5K.jpg"
+      },
+      {
+        "product_id": "3ef8385c9fc584ee",
+        "url": "https://www.dala.co.za/files/702_UUmU.jpg"
+      },
+      {
+        "product_id": "2139be92bdb0e172",
+        "url": "https://www.dala.co.za/files/448_b8wj.jpg"
+      },
+      {
+        "product_id": "b83bf62ee8b9c5a1",
+        "url": "https://www.dala.co.za/files/455_gMoT.jpg"
+      },
+      {
+        "product_id": "837bbf32bd8ceb3f",
+        "url": "https://www.dala.co.za/files/450_03oF.jpg"
+      },
+      {
+        "product_id": "e3074614b6c5942a",
+        "url": "https://www.dala.co.za/files/451_ZNh1.jpg"
+      },
+      {
+        "product_id": "43368aec12b8c92f",
+        "url": "https://www.dala.co.za/files/454_5LIi.jpg"
+      },
+      {
+        "product_id": "ca9e22f10fdd6a3e",
+        "url": "https://www.dala.co.za/files/896_hFJQ.jpg"
+      },
+      {
+        "product_id": "9a97b992bd5ad6dd",
+        "url": "https://www.dala.co.za/files/447_xgQu.jpg"
+      },
+      {
+        "product_id": "110ce61285bebf4b",
+        "url": "https://www.dala.co.za/files/568_FxDd.jpg"
+      },
+      {
+        "product_id": "1b077112f77e519a",
+        "url": "https://www.dala.co.za/files/453_ueuC.jpg"
+      },
+      {
+        "product_id": "6ab1e3c8a99cc5d6",
+        "url": "https://www.dala.co.za/files/1076_ZU1z.jpg"
+      },
+      {
+        "product_id": "b9c3f87b6a4221d4",
+        "url": "https://www.dala.co.za/files/259_mhq7.jpg"
+      },
+      {
+        "product_id": "e1a7487df17a1c09",
+        "url": "https://www.dala.co.za/files/257_2aCz.jpg"
+      },
+      {
+        "product_id": "0ab789c40ec9f8c3",
+        "url": "https://www.dala.co.za/files/258_fp5Z.jpg"
+      },
+      {
+        "product_id": "ea58b68a507338dd",
+        "url": "https://www.dala.co.za/files/479_tcIB.jpg"
+      },
+      {
+        "product_id": "f03eae4ca359b592",
+        "url": "https://www.dala.co.za/files/478_txFP.jpg"
+      },
+      {
+        "product_id": "8ffc07e7419eba2a",
+        "url": "https://www.dala.co.za/files/112_nOZY.jpg"
+      },
+      {
+        "product_id": "c68fbbbaa84eba81",
+        "url": "https://www.dala.co.za/files/113_uHBq.jpg"
+      },
+      {
+        "product_id": "a9099f4c8c814a7e",
+        "url": "https://www.dala.co.za/files/177_YKDL.jpg"
+      },
+      {
+        "product_id": "4f59edfeb4d669f6",
+        "url": "https://www.dala.co.za/files/176_Vb13.jpg"
+      },
+      {
+        "product_id": "bad1fe5724b07d13",
+        "url": "https://www.dala.co.za/files/476_J0Hp.jpg"
+      },
+      {
+        "product_id": "26434ee774f84efb",
+        "url": "https://www.dala.co.za/files/477_eC5H.jpg"
+      },
+      {
+        "product_id": "fd97a30043da6422",
+        "url": "https://www.dala.co.za/files/41_Nw6W.jpg"
+      },
+      {
+        "product_id": "c49804a3b54d654c",
+        "url": "https://www.dala.co.za/files/786_TXdw.jpg"
+      },
+      {
+        "product_id": "f38e1969cbd4f81c",
+        "url": "https://www.dala.co.za/files/668_mGXy.jpg"
+      },
+      {
+        "product_id": "a5f53931b31205fa",
+        "url": "https://www.dala.co.za/files/631_79B4.jpg"
+      },
+      {
+        "product_id": "04c9564b5866f21c",
+        "url": "https://www.dala.co.za/files/271_cxn9.jpg"
+      },
+      {
+        "product_id": "4ecad7b64fe75365",
+        "url": "https://www.dala.co.za/files/268_BIYR.jpg"
+      },
+      {
+        "product_id": "0831e3136bb9b04f",
+        "url": "https://www.dala.co.za/files/589_ZJBi.jpg"
+      },
+      {
+        "product_id": "5f2a33656a559374",
+        "url": "https://www.dala.co.za/files/1022_mWuP.jpg"
+      },
+      {
+        "product_id": "0de9ec387ec7c4b1",
+        "url": "https://www.dala.co.za/files/1029_zACw.jpg"
+      },
+      {
+        "product_id": "f132c338b621fbbd",
+        "url": "https://www.dala.co.za/files/1030_5cfy.jpg"
+      },
+      {
+        "product_id": "425cbcf93b403b5b",
+        "url": "https://www.dala.co.za/files/1028_wEAT.jpg"
+      },
+      {
+        "product_id": "cff589d3dd06caef",
+        "url": "https://www.dala.co.za/files/1082_jCH3.jpg"
+      },
+      {
+        "product_id": "3a4a4c96c65f2fa3",
+        "url": "https://www.dala.co.za/files/1081_LQPF.jpg"
+      },
+      {
+        "product_id": "13f985789386fa05",
+        "url": "https://www.dala.co.za/files/1080_mQYM.jpg"
+      },
+      {
+        "product_id": "120186cb8a302088",
+        "url": "https://www.dala.co.za/files/1079_gEco.jpg"
+      },
+      {
+        "product_id": "d1884bd3c15bdafb",
+        "url": "https://www.dala.co.za/files/1279_o3Wt.jpg"
+      },
+      {
+        "product_id": "664bc3260d1034d3",
+        "url": "https://www.dala.co.za/files/612_HSmi.jpg"
+      },
+      {
+        "product_id": "8a20d33e6a4cbc34",
+        "url": "https://www.dala.co.za/files/704_5JxS.jpg"
+      },
+      {
+        "product_id": "6436f9750201253a",
+        "url": "https://www.dala.co.za/files/817_BfMG.jpg"
+      },
+      {
+        "product_id": "4801abd6ecdc2927",
+        "url": "https://www.dala.co.za/files/818_EbOl.jpg"
+      },
+      {
+        "product_id": "8bd381ae90903613",
+        "url": "https://www.dala.co.za/files/718_eizC.jpg"
+      },
+      {
+        "product_id": "0dd21e7ffef315f3",
+        "url": "https://www.dala.co.za/files/636_kcaM.jpg"
+      },
+      {
+        "product_id": "90cdeb946f2d0d63",
+        "url": "https://www.dala.co.za/files/882_AehP.jpg"
+      },
+      {
+        "product_id": "242927ac7c572e1e",
+        "url": "https://www.dala.co.za/files/1008_zPjP.jpg"
+      },
+      {
+        "product_id": "72fe04866b43e241",
+        "url": "https://www.dala.co.za/files/1041_WanP.jpg"
+      },
+      {
+        "product_id": "e3b5522d1abdede2",
+        "url": "https://www.dala.co.za/files/606_zwW0.jpg"
+      },
+      {
+        "product_id": "aeec842f347cf38e",
+        "url": "https://www.dala.co.za/files/581_g4cF.jpg"
+      },
+      {
+        "product_id": "55577eb2a890d0c6",
+        "url": "https://www.dala.co.za/files/51_W2AE.jpg"
+      },
+      {
+        "product_id": "255a0b706c79475d",
+        "url": "https://www.dala.co.za/files/46_tICf.jpg"
+      },
+      {
+        "product_id": "d642734b5bd9051f",
+        "url": "https://www.dala.co.za/files/52_KdQL.jpg"
+      },
+      {
+        "product_id": "7b4db3dd61b0b905",
+        "url": "https://www.dala.co.za/files/71_SxDY.jpg"
+      },
+      {
+        "product_id": "fdfe38797562ae93",
+        "url": "https://www.dala.co.za/files/45_MBm9.jpg"
+      },
+      {
+        "product_id": "8e7b1169124d3727",
+        "url": "https://www.dala.co.za/files/615_p4TF.jpg"
+      },
+      {
+        "product_id": "862d646250ca9231",
+        "url": "https://www.dala.co.za/files/55_BTW6.jpg"
+      },
+      {
+        "product_id": "9496d4022146ddbf",
+        "url": "https://www.dala.co.za/files/551_7cDb.jpg"
+      },
+      {
+        "product_id": "23c8b94ea8b8b16c",
+        "url": "https://www.dala.co.za/files/49_HpYm.jpg"
+      },
+      {
+        "product_id": "aafab1c73d52f088",
+        "url": "https://www.dala.co.za/files/54_9iXs.jpg"
+      },
+      {
+        "product_id": "92c3e65cf8466b15",
+        "url": "https://www.dala.co.za/files/53_uRMQ.jpg"
+      },
+      {
+        "product_id": "9c21199d6ec89325",
+        "url": "https://www.dala.co.za/files/1002_TKoi.jpg"
+      },
+      {
+        "product_id": "7fddcb460992712a",
+        "url": "https://www.dala.co.za/files/913_B8Zr.jpg"
+      },
+      {
+        "product_id": "6b0cdc2153b793e5",
+        "url": "https://www.dala.co.za/files/614_tcNf.jpg"
+      },
+      {
+        "product_id": "7de48aab95b063e7",
+        "url": "https://www.dala.co.za/files/824_ju28.jpg"
+      },
+      {
+        "product_id": "1f4f847db1881f1f",
+        "url": "https://www.dala.co.za/files/820_V6xt.jpg"
+      },
+      {
+        "product_id": "6bd6909f091cb7f0",
+        "url": "https://www.dala.co.za/files/1038_XpFa.jpg"
+      },
+      {
+        "product_id": "8424addb67ab0729",
+        "url": "https://www.dala.co.za/files/1012_sbXt.jpg"
+      },
+      {
+        "product_id": "fe388cdd295fb6b8",
+        "url": "https://www.dala.co.za/files/833_iODe.jpg"
+      },
+      {
+        "product_id": "ee8322c77288dc2c",
+        "url": "https://www.dala.co.za/files/1010_MKuA.jpg"
+      },
+      {
+        "product_id": "a20f1f6bafff3450",
+        "url": "https://www.dala.co.za/files/1011_lUHQ.jpg"
+      },
+      {
+        "product_id": "7999a6a558dfcbf2",
+        "url": "https://www.dala.co.za/files/1251_siyG.jpg"
+      },
+      {
+        "product_id": "50204c7f0d2c6c6e",
+        "url": "https://www.dala.co.za/files/1252_BWJ2.jpg"
+      },
+      {
+        "product_id": "f82a8b2df14a9ff6",
+        "url": "https://www.dala.co.za/files/1250_7DiI.jpg"
+      },
+      {
+        "product_id": "04772e9fed421f91",
+        "url": "https://www.dala.co.za/files/80_K3o5.jpg"
+      },
+      {
+        "product_id": "a8c776af9d1ec017",
+        "url": "https://www.dala.co.za/files/617_t3jf.jpg"
+      },
+      {
+        "product_id": "4c9b56d7b83d71f8",
+        "url": "https://www.dala.co.za/files/467_JYu0.jpg"
+      },
+      {
+        "product_id": "a376a9b9cd579770",
+        "url": "https://www.dala.co.za/files/566_u5R5.jpg"
+      },
+      {
+        "product_id": "7816d3f52c193fa2",
+        "url": "https://www.dala.co.za/files/297_AMVM.jpg"
+      },
+      {
+        "product_id": "31c6bfd1c96fd36c",
+        "url": "https://www.dala.co.za/files/465_jSoZ.jpg"
+      },
+      {
+        "product_id": "bb77034d7a414796",
+        "url": "https://www.dala.co.za/files/266_qXIw.jpg"
+      },
+      {
+        "product_id": "9ef13bada2590283",
+        "url": "https://www.dala.co.za/files/261_GXUk.jpg"
+      },
+      {
+        "product_id": "116cf6adc02e6c1d",
+        "url": "https://www.dala.co.za/files/244_WSfP.jpg"
+      },
+      {
+        "product_id": "82850d2b3c6a3028",
+        "url": "https://www.dala.co.za/files/48_DIKq.jpg"
+      },
+      {
+        "product_id": "535abc31d54d1641",
+        "url": "https://www.dala.co.za/files/691_gZX7.jpg"
+      },
+      {
+        "product_id": "59034423341bc361",
+        "url": "https://www.dala.co.za/files/731_Zo0A.jpg"
+      },
+      {
+        "product_id": "c86f0194d4cb0064",
+        "url": "https://www.dala.co.za/files/730_OWS3.jpg"
+      },
+      {
+        "product_id": "fcd5ce5d0844c2f7",
+        "url": "https://www.dala.co.za/files/806_tdCa.jpg"
+      },
+      {
+        "product_id": "b4fcf4ee60174020",
+        "url": "https://www.dala.co.za/files/935_EPTx.jpg"
+      },
+      {
+        "product_id": "b144f9f9e7e30f3e",
+        "url": "https://www.dala.co.za/files/808_foEt.jpg"
+      },
+      {
+        "product_id": "5f448de3faeb912e",
+        "url": "https://www.dala.co.za/files/872_Pyc6.jpg"
+      },
+      {
+        "product_id": "00eacae135b4447c",
+        "url": "https://www.dala.co.za/files/873_Bwrs.jpg"
+      },
+      {
+        "product_id": "9095672b703bab58",
+        "url": "https://www.dala.co.za/files/732_AJkB.jpg"
+      },
+      {
+        "product_id": "31a917929afbb8ff",
+        "url": "https://www.dala.co.za/files/675_WbkY.jpg"
+      },
+      {
+        "product_id": "d8170afc8cc763cb",
+        "url": "https://www.dala.co.za/files/924_rpSP.jpg"
+      },
+      {
+        "product_id": "0b547b4e185f6c14",
+        "url": "https://www.dala.co.za/files/283_LbOh.jpg"
+      },
+      {
+        "product_id": "035b5ab3efc6bcae",
+        "url": "https://www.dala.co.za/files/991_yX60.jpg"
+      },
+      {
+        "product_id": "4cf78e7d563c5782",
+        "url": "https://www.dala.co.za/files/990_01un.jpg"
+      },
+      {
+        "product_id": "b09a675b1b386c16",
+        "url": "https://www.dala.co.za/files/989_7BvF.jpg"
+      },
+      {
+        "product_id": "d3022ad8e947fb39",
+        "url": "https://www.dala.co.za/files/988_u6MU.jpg"
+      },
+      {
+        "product_id": "aa31fb31ae5b7a50",
+        "url": "https://www.dala.co.za/files/218_5M5l.jpg"
+      },
+      {
+        "product_id": "6a5d078d4b01f952",
+        "url": "https://www.dala.co.za/files/221_DA7L.jpg"
+      },
+      {
+        "product_id": "faf455c58ac37d5d",
+        "url": "https://www.dala.co.za/files/238_yi5d.jpg"
+      },
+      {
+        "product_id": "77e2d3549c4f272c",
+        "url": "https://www.dala.co.za/files/502_dUSP.jpg"
+      },
+      {
+        "product_id": "e46b005f93b70a59",
+        "url": "https://www.dala.co.za/files/217_VZ7l.jpg"
+      },
+      {
+        "product_id": "72a50b59e1251c2e",
+        "url": "https://www.dala.co.za/files/759_Vmv0.jpg"
+      },
+      {
+        "product_id": "ab1f2152e153c034",
+        "url": "https://www.dala.co.za/files/757_Cwe5.jpg"
+      },
+      {
+        "product_id": "4abd4c1844ef1a4e",
+        "url": "https://www.dala.co.za/files/758_doYv.jpg"
+      },
+      {
+        "product_id": "b48de5fd464f07be",
+        "url": "https://www.dala.co.za/files/1224_8pvb.jpg"
+      },
+      {
+        "product_id": "fdf4604b2c63ad87",
+        "url": "https://www.dala.co.za/files/1221_wcuR.jpg"
+      },
+      {
+        "product_id": "8f352b549c431445",
+        "url": "https://www.dala.co.za/files/230_p0Z2.jpg"
+      },
+      {
+        "product_id": "cfac3d0b2114f9ec",
+        "url": "https://www.dala.co.za/files/799_rvpG.jpg"
+      },
+      {
+        "product_id": "a14a23e83e10bc64",
+        "url": "https://www.dala.co.za/files/235_mnD0.jpg"
+      },
+      {
+        "product_id": "98f5bb83b0f967bb",
+        "url": "https://www.dala.co.za/files/958_jfWP.jpg"
+      },
+      {
+        "product_id": "cff8283346056faa",
+        "url": "https://www.dala.co.za/files/234_zX1X.jpg"
+      },
+      {
+        "product_id": "8cb620af147b2ead",
+        "url": "https://www.dala.co.za/files/219_YWy2.jpg"
+      },
+      {
+        "product_id": "326be7d55612d92b",
+        "url": "https://www.dala.co.za/files/962_LXhW.jpg"
+      },
+      {
+        "product_id": "3a9a879764441a17",
+        "url": "https://www.dala.co.za/files/771_uVuU.jpg"
+      },
+      {
+        "product_id": "ae230e491a411be3",
+        "url": "https://www.dala.co.za/files/1161_nICi.jpg"
+      },
+      {
+        "product_id": "2df8ebe6b4c21166",
+        "url": "https://www.dala.co.za/files/954_d27U.jpg"
+      },
+      {
+        "product_id": "ce05259a1fc3e956",
+        "url": "https://www.dala.co.za/files/955_1Bou.jpg"
+      },
+      {
+        "product_id": "d98a5019fd1c5ff0",
+        "url": "https://www.dala.co.za/files/855_A8kn.jpg"
+      },
+      {
+        "product_id": "9697dadcc90a23a5",
+        "url": "https://www.dala.co.za/files/957_pk9t.jpg"
+      },
+      {
+        "product_id": "89cfa6304c25963a",
+        "url": "https://www.dala.co.za/files/220_WyWc.jpg"
+      },
+      {
+        "product_id": "ecb0f604d0b384e9",
+        "url": "https://www.dala.co.za/files/1249_UKjD.jpg"
+      },
+      {
+        "product_id": "0f312a571b01627e",
+        "url": "https://www.dala.co.za/files/250_iIxA.jpg"
+      },
+      {
+        "product_id": "28dfcbd63abcbd9d",
+        "url": "https://www.dala.co.za/files/248_Kacb.jpg"
+      },
+      {
+        "product_id": "a978b51767371de4",
+        "url": "https://www.dala.co.za/files/857_RoHW.jpg"
+      },
+      {
+        "product_id": "dca0a5bd3d66b40c",
+        "url": "https://www.dala.co.za/files/225_dRgQ.jpg"
+      },
+      {
+        "product_id": "19c5b674699ef8e2",
+        "url": "https://www.dala.co.za/files/646_5i05.jpg"
+      },
+      {
+        "product_id": "d16c620e086a1856",
+        "url": "https://www.dala.co.za/files/1036_Xlbw.jpg"
+      },
+      {
+        "product_id": "d285559b95642a62",
+        "url": "https://www.dala.co.za/files/740_c6v2.jpg"
+      },
+      {
+        "product_id": "f4635e031003b63e",
+        "url": "https://www.dala.co.za/files/1109_28yQ.jpg"
+      },
+      {
+        "product_id": "f22b1b434e5848b3",
+        "url": "https://www.dala.co.za/files/1110_dKOA.jpg"
+      },
+      {
+        "product_id": "8375248febfa7615",
+        "url": "https://www.dala.co.za/files/1114_FbDq.jpg"
+      },
+      {
+        "product_id": "fe829f2342ef8474",
+        "url": "https://www.dala.co.za/files/1111_r9RY.jpg"
+      },
+      {
+        "product_id": "352ced48219a1eca",
+        "url": "https://www.dala.co.za/files/208_6Zjv.jpg"
+      },
+      {
+        "product_id": "4c87f3323a60d1df",
+        "url": "https://www.dala.co.za/files/216_FcM1.jpg"
+      },
+      {
+        "product_id": "b5097968f55c0a1d",
+        "url": "https://www.dala.co.za/files/890_fL1G.jpg"
+      },
+      {
+        "product_id": "481f3b52c8138056",
+        "url": "https://www.dala.co.za/files/275_XgBD.jpg"
+      },
+      {
+        "product_id": "a4d69489d8dacec3",
+        "url": "https://www.dala.co.za/files/262_IRj9.jpg"
+      },
+      {
+        "product_id": "3a127c01cfc93427",
+        "url": "https://www.dala.co.za/files/979_jE7i.jpg"
+      },
+      {
+        "product_id": "dc5b210b4c4496a5",
+        "url": "https://www.dala.co.za/files/980_DwTA.jpg"
+      },
+      {
+        "product_id": "0c69152496eaa231",
+        "url": "https://www.dala.co.za/files/941_r5po.jpg"
+      },
+      {
+        "product_id": "af2a535cd581d865",
+        "url": "https://www.dala.co.za/files/670_9DTi.jpg"
+      },
+      {
+        "product_id": "3ae914a7132e9820",
+        "url": "https://www.dala.co.za/files/1182_x3Dl.jpg"
+      },
+      {
+        "product_id": "5a649b99d8d82285",
+        "url": "https://www.dala.co.za/files/1181_sxT0.jpg"
+      },
+      {
+        "product_id": "7ab00e6b3c7f9196",
+        "url": "https://www.dala.co.za/files/276_xXH5.jpg"
+      },
+      {
+        "product_id": "b19e734c1064f73e",
+        "url": "https://www.dala.co.za/files/278_Egs7.jpg"
+      },
+      {
+        "product_id": "b24b701eb8742c79",
+        "url": "https://www.dala.co.za/files/1075_Ze70.jpg"
+      },
+      {
+        "product_id": "08181f1cb1d25031",
+        "url": "https://www.dala.co.za/files/1115_3uAI.jpg"
+      },
+      {
+        "product_id": "be473574f4dc4bbc",
+        "url": "https://www.dala.co.za/files/1049_I6mt.jpg"
+      },
+      {
+        "product_id": "8ad8b0af5adc7296",
+        "url": "https://www.dala.co.za/files/1085_FuQt.jpg"
+      },
+      {
+        "product_id": "3ee6d21fcd27b701",
+        "url": "https://www.dala.co.za/files/1105_8ETb.jpg"
+      },
+      {
+        "product_id": "614634b45dd2a724",
+        "url": "https://www.dala.co.za/files/1107_yxf0.jpg"
+      },
+      {
+        "product_id": "5a15bbdfffa37bdc",
+        "url": "https://www.dala.co.za/files/1108_mmNG.jpg"
+      },
+      {
+        "product_id": "bca2436b833eba25",
+        "url": "https://www.dala.co.za/files/1106_3YE9.jpg"
+      },
+      {
+        "product_id": "7f170a56655ecd91",
+        "url": "https://www.dala.co.za/files/866_0z4C.jpg"
+      },
+      {
+        "product_id": "e9a2986e6fe52679",
+        "url": "https://www.dala.co.za/files/510_j9Xs.jpg"
+      },
+      {
+        "product_id": "3af360d59df4057a",
+        "url": "https://www.dala.co.za/files/143_8rb8_t.jpg"
+      },
+      {
+        "product_id": "0d8ad1f9126e7d40",
+        "url": "https://www.dala.co.za/files/546_CSTX_t.jpg"
+      },
+      {
+        "product_id": "d86fcfb7fb5ce0da",
+        "url": "https://www.dala.co.za/files/544_5Zt2_t.jpg"
+      },
+      {
+        "product_id": "05b249cf7e9f33b4",
+        "url": "https://www.dala.co.za/files/545_8PUy_t.jpg"
+      },
+      {
+        "product_id": "633cca0028179c2e",
+        "url": "https://www.dala.co.za/files/505_V9dO_t.jpg"
+      },
+      {
+        "product_id": "85a9e6e208947263",
+        "url": "https://www.dala.co.za/files/506_bonU_t.jpg"
+      },
+      {
+        "product_id": "62b1a4130705d84c",
+        "url": "https://www.dala.co.za/files/507_Greu_t.jpg"
+      },
+      {
+        "product_id": "f18015bba07ab872",
+        "url": "https://www.dala.co.za/files/1044_7cIE_t.jpg"
+      },
+      {
+        "product_id": "3ddbfae1201118d4",
+        "url": "https://www.dala.co.za/files/1128_TeuE_t.jpg"
+      },
+      {
+        "product_id": "79adab0de072feac",
+        "url": "https://www.dala.co.za/files/1122_0LyZ_t.jpg"
+      },
+      {
+        "product_id": "da12f457417b4a43",
+        "url": "https://www.dala.co.za/files/1127_eM26_t.jpg"
+      },
+      {
+        "product_id": "5662cc339e542140",
+        "url": "https://www.dala.co.za/files/1052_QGcT_t.jpg"
+      },
+      {
+        "product_id": "6d5fe960e67b7915",
+        "url": "https://www.dala.co.za/files/1126_3VcI_t.jpg"
+      },
+      {
+        "product_id": "3c1221458d97ef9b",
+        "url": "https://www.dala.co.za/files/1242_7vV9_t.jpg"
+      }
+    ],
+    "missing_image_product_ids": [],
+    "missing_description_product_ids": [
+      "e9a2986e6fe52679",
+      "3af360d59df4057a",
+      "0d8ad1f9126e7d40",
+      "d86fcfb7fb5ce0da",
+      "05b249cf7e9f33b4",
+      "633cca0028179c2e",
+      "85a9e6e208947263",
+      "62b1a4130705d84c",
+      "f18015bba07ab872",
+      "3ddbfae1201118d4",
+      "79adab0de072feac",
+      "da12f457417b4a43",
+      "5662cc339e542140",
+      "6d5fe960e67b7915",
+      "3c1221458d97ef9b"
+    ],
+    "unmapped_product_ids": [],
+    "empty_categories": [],
+    "empty_subcategories": [
+      "craft/chenille-stems/tinsel-fibres",
+      "craft/jewellery/metal-blanks/rectangular-tin",
+      "craft/wood/wooden-sticks/sucker-sticks/long-sucker-sticks",
+      "craft/wood/wooden-sticks/wooden-construction-sticks",
+      "kids/creative-kits/canvas-painting-kits/licensed-canvas-kits",
+      "kids/creative-kits/canvas-painting-kits/licensed-canvas-kits/licensed-box-kits",
+      "kids/creative-kits/canvas-painting-kits/licensed-canvas-kits/licensed-paint-a-canvas",
+      "kids/creative-kits/suncatcher-kits",
+      "kids/teddy-glitter/bulk-glitter",
+      "kids/teddy-glitter/glitter-flakes",
+      "paint/ceramic-paints-liners/ceramic-blanks",
+      "paint/ceramic-paints-liners/ceramic-paint",
+      "stationery/pencils"
+    ],
+    "invalid_source_memberships": [],
+    "listing_only_product_ids": [
+      "3af360d59df4057a",
+      "0d8ad1f9126e7d40",
+      "d86fcfb7fb5ce0da",
+      "05b249cf7e9f33b4",
+      "633cca0028179c2e",
+      "85a9e6e208947263",
+      "62b1a4130705d84c",
+      "f18015bba07ab872",
+      "3ddbfae1201118d4",
+      "79adab0de072feac",
+      "da12f457417b4a43",
+      "5662cc339e542140",
+      "6d5fe960e67b7915",
+      "3c1221458d97ef9b"
+    ]
+  },
+  "untested": [
+    "Remote image/document response and TLS",
+    "Visual viewport and keyboard behavior without a browser"
+  ]
+}

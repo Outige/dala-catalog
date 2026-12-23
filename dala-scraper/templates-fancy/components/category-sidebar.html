@@ -2,11 +2,12 @@
   {%- for category in items %}
   {%- set current = category.key == current_key %}
   {%- set active = category.key in active_keys %}
+  {%- set label = category.name|standard_label %}
   <li class="category-tree__item" data-category-key="{{ category.key }}">
     <div class="category-tree__row{% if current %} is-active{% elif active %} is-ancestor{% endif %}">
-      <a class="category-tree__link" href="{{ href(category.route) }}"{% if current %} aria-current="page"{% endif %}>{{ category.name }}</a>
+      <a class="category-tree__link" href="{{ href(category.route) }}"{% if current %} aria-current="page"{% endif %}>{{ label }}</a>
       {%- if category.children %}
-      <button class="category-tree__toggle" type="button" aria-label="{{ 'Collapse' if active else 'Expand' }} {{ category.name }}" aria-expanded="{{ 'true' if active else 'false' }}" aria-controls="category-children-{{ category.source_id }}"><span class="category-tree__chevron" aria-hidden="true"></span></button>
+      <button class="category-tree__toggle" type="button" aria-label="{{ 'Collapse' if active else 'Expand' }} {{ label }}" aria-expanded="{{ 'true' if active else 'false' }}" aria-controls="category-children-{{ category.source_id }}"><span class="category-tree__chevron" aria-hidden="true"></span></button>
       {%- endif %}
     </div>
     {%- if category.children %}
@@ -19,13 +20,13 @@
 {%- set active_keys = (category_ancestors + [current_category])|map(attribute='key')|list if current_category else [] %}
 <aside id="catalogue-sidebar" class="catalogue-sidebar" aria-labelledby="catalogue-sidebar-heading">
   <div class="catalogue-sidebar__heading">
-    <h2 id="catalogue-sidebar-heading">Product categories</h2>
+    <h2 id="catalogue-sidebar-heading">Categories</h2>
     <button class="catalogue-drawer-close" type="button" aria-label="Close categories">Close</button>
   </div>
   <nav aria-label="Product categories">
     <ul class="category-tree">
       <li class="category-tree__item" data-category-key="">
-        <div class="category-tree__row{% if not current_category %} is-active{% endif %}"><a class="category-tree__link" href="{{ href(routes['all-products']) }}"{% if not current_category %} aria-current="page"{% endif %}>All products</a></div>
+        <div class="category-tree__row{% if not current_category %} is-active{% endif %}"><a class="category-tree__link" href="{{ href(routes['all-products']) }}"{% if not current_category %} aria-current="page"{% endif %}>All Products</a></div>
       </li>
       {{- category_rows(categories, current_key, active_keys) }}
     </ul>

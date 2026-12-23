@@ -7,7 +7,7 @@
   {%- include "components/category-sidebar.html" %}
   <div class="catalogue-content">
   {%- endif %}
-  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ href(routes.home) }}">Home</a><span aria-hidden="true">/</span>{% if current_category %}<a href="{{ href(routes.categories) }}">Categories</a><span aria-hidden="true">/</span>{% for ancestor in category_ancestors %}<a href="{{ href(ancestor.route) }}">{{ ancestor.name }}</a><span aria-hidden="true">/</span>{% endfor %}{% endif %}<span>{{ title }}</span></nav>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ href(routes.home) }}">Home</a><span aria-hidden="true">/</span>{% if current_category %}<a href="{{ href(routes.categories) }}">Categories</a><span aria-hidden="true">/</span>{% for ancestor in category_ancestors %}<a href="{{ href(ancestor.route) }}">{{ ancestor.name|standard_label }}</a><span aria-hidden="true">/</span>{% endfor %}{% endif %}<span>{{ title|standard_label }}</span></nav>
   <div class="page-intro"><h1>{{ title }}</h1>{% if description %}<p>{{ description }}</p>{% endif %}</div>
   <div class="browse-toolbar">
     {%- if show_sidebar %}

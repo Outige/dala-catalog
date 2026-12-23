@@ -2,7 +2,7 @@
 {% from "components/card.html" import product_card with context %}
 {% block content %}
 <div class="page-shell product-page">
-  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ href(routes.home) }}">Home</a><span aria-hidden="true">/</span><a href="{{ href(routes['all-products']) }}">All Products</a>{% if product_categories %}<span aria-hidden="true">/</span><a href="{{ href(product_categories[0].route) }}">{{ product_categories[0].name }}</a>{% endif %}<span aria-hidden="true">/</span><span>{{ product.name }}</span></nav>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ href(routes.home) }}">Home</a><span aria-hidden="true">/</span><a href="{{ href(routes['all-products']) }}">All Products</a>{% if product_categories %}<span aria-hidden="true">/</span><a href="{{ href(product_categories[0].route) }}">{{ product_categories[0].name|standard_label }}</a>{% endif %}<span aria-hidden="true">/</span><span>{{ product.name|standard_label }}</span></nav>
   <div class="product-layout">
     <div class="product-gallery">
       <div class="product-gallery__main">

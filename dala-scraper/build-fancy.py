@@ -38,6 +38,13 @@ def read_json(path: Path, expected):
     return value
 
 
+def standard_label(name):
+    if name.isupper():
+        name = name.title().replace(" And ", " and ")
+        name = re.sub(r"\b(?:Eva|Diy|Sa|Abc|Eco|Xl)\b", lambda match: match.group().upper(), name)
+    return re.sub(r"(?<=\d)(?:PCS|Pcs)\b", "pcs", name)
+
+
 def require_slug(value, context):
     if not isinstance(value, str) or not SLUG.fullmatch(value):
         raise ValueError(f"{context} must be a lowercase hyphenated slug")
@@ -375,6 +382,7 @@ def main():
         warnings.append(f"{len(taxonomy_report['missing_listing_products'])} source listing links have no scraped product detail.")
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates-fancy"), autoescape=select_autoescape(["html"]))
+    env.filters["standard_label"] = standard_label
     temp = Path(tempfile.mkdtemp(prefix=".dist-fancy-", dir=ROOT))
     generated_routes = set()
 
