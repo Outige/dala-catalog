@@ -117,7 +117,8 @@
     document.addEventListener("keydown", event => {
       if (event.key === "Escape" && (!panel.hidden || nav.classList.contains("is-open"))) {
         closeMenu();
-        category.focus();
+        if (category.getClientRects().length) category.focus();
+        else menu.focus();
       }
     });
     addEventListener("resize", () => { if (innerWidth > 1050) nav.classList.remove("is-open"); });

@@ -10,6 +10,97 @@
     {"label": "Catalogue", "route": "catalogue"},
     {"label": "Contact Us", "route": "contact"}
   ],
+  "category_menu": [
+    {
+      "key": "paint", "label": "Paint & Mediums",
+      "shortcuts": [
+        {"key": "paint/acrylic-paints-mediums", "label": "Acrylic"},
+        {"key": "paint/crafters-paints", "label": "Craft Paints"},
+        {"key": "paint/fabric-paints-mediums", "label": "Fabric Paints & Mediums"},
+        {"key": "paint/oil-paints-mediums", "label": "Oil Paints & Mediums"}
+      ]
+    },
+    {
+      "key": "clay-dough", "label": "Clay & Dough",
+      "shortcuts": [
+        {"key": "clay-dough/dough", "label": "Dough"},
+        {"key": "clay-dough/air-drying-clay", "label": "Air-Drying Clay"},
+        {"key": "clay-dough/play-sand", "label": "Play Sand"},
+        {"key": "clay-dough/fun-foam", "label": "Fun Foam"}
+      ]
+    },
+    {
+      "key": "drawing", "label": "Drawing",
+      "shortcuts": [
+        {"key": "drawing/artist-pencils", "label": "Artist Pencils"},
+        {"key": "drawing/markers-liners", "label": "Markers & Liners"},
+        {"key": "drawing/inks-pens", "label": "Inks & Pens"},
+        {"key": "drawing/pastels", "label": "Pastels"}
+      ]
+    },
+    {
+      "key": "craft", "label": "Craft Materials",
+      "shortcuts": [
+        {"key": "craft/beads-embellishments", "label": "Beads & Embellishments"},
+        {"key": "craft/craft-sheets", "label": "Craft Sheets"},
+        {"key": "craft/eva", "label": "EVA"},
+        {"key": "craft/wood", "label": "Wood"}
+      ]
+    },
+    {
+      "key": "decoupage", "label": "Decoupage & Adhesives",
+      "shortcuts": [
+        {"key": "decoupage/adhesives", "label": "Adhesives"},
+        {"key": "decoupage/decoupage", "label": "Decoupage"},
+        {"key": "decoupage/cutting-tools", "label": "Cutting Tools"}
+      ]
+    },
+    {
+      "key": "brushes", "label": "Brushes",
+      "shortcuts": [
+        {"key": "brushes/brush-sets", "label": "Brush Sets"},
+        {"key": "brushes/other-paint-applicators", "label": "Paint Applicators"}
+      ]
+    },
+    {
+      "key": "canvas-paper", "label": "Canvas & Paper",
+      "shortcuts": [
+        {"key": "canvas-paper/stretch-canvas", "label": "Stretch Canvas"},
+        {"key": "canvas-paper/paper-products", "label": "Paper Products"},
+        {"key": "canvas-paper/wooden-art-panel", "label": "Wooden Art Panel"}
+      ]
+    },
+    {
+      "key": "dyes", "label": "Dyes",
+      "shortcuts": [
+        {"key": "dyes/dye-kits", "label": "Dye Kits"},
+        {"key": "dyes/fibre-reactive", "label": "Fibre Reactive Dyes"}
+      ]
+    },
+    {
+      "key": "kids", "label": "Kids & Kits",
+      "shortcuts": [
+        {"key": "kids/creative-kits", "label": "Creative Kits"},
+        {"key": "kids/slime", "label": "Slime"}
+      ]
+    },
+    {
+      "key": "stationery", "label": "Stationery",
+      "shortcuts": [
+        {"key": "stationery/pencils", "label": "Pencils"},
+        {"key": "stationery/markers", "label": "Markers"},
+        {"key": "stationery/erasers", "label": "Erasers"}
+      ]
+    },
+    {
+      "key": "tools", "label": "Tools & Accessories",
+      "shortcuts": [
+        {"key": "tools/art-accessories", "label": "Art Accessories"},
+        {"key": "tools/aprons", "label": "Aprons"},
+        {"key": "tools/pottery-sculpture", "label": "Pottery & Sculpture"}
+      ]
+    }
+  ],
   "contact": {
     "email": "tieg@dala.co.za",
     "business_hours": ["Mon - Thurs: 8.00am - 4.30pm", "Fri: 8.00am - 4.00pm"],

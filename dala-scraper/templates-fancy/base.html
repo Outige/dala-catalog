@@ -33,10 +33,10 @@
           <div id="category-menu" class="category-menu" hidden>
             <div class="category-menu__head"><a href="{{ href(routes.categories) }}">View all categories</a></div>
             <div class="category-menu__grid">
-            {% for category in categories %}
+            {% for group in category_menu %}
               <div class="category-menu__group">
-                <a href="{{ href(category.route) }}">{{ category.name }}</a>
-                {% for child in category.children %}<a href="{{ href(child.route) }}">{{ child.name }}</a>{% endfor %}
+                <a href="{{ href(group.route) }}">{{ group.label }}</a>
+                {% for shortcut in group.shortcuts %}<a href="{{ href(shortcut.route) }}">{{ shortcut.label }}</a>{% endfor %}
               </div>
             {% endfor %}
             </div>

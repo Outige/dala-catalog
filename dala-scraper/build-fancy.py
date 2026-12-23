@@ -45,6 +45,31 @@ def standard_label(name):
     return re.sub(r"(?<=\d)(?:PCS|Pcs)\b", "pcs", name)
 
 
+def build_category_menu(groups, categories, category_nodes):
+    primary_keys = sorted(category["key"] for category in categories)
+    if sorted(group["key"] for group in groups) != primary_keys:
+        raise ValueError("Category menu must include every primary category exactly once")
+
+    menu = []
+    for group in groups:
+        key = group["key"]
+        shortcuts = group["shortcuts"]
+        shortcut_keys = [shortcut["key"] for shortcut in shortcuts]
+        if not 2 <= len(shortcuts) <= 4 or len(set(shortcut_keys)) != len(shortcuts):
+            raise ValueError(f"Category menu group {key} needs two to four distinct shortcuts")
+        for shortcut_key in shortcut_keys:
+            if shortcut_key not in category_nodes or not shortcut_key.startswith(key + "/"):
+                raise ValueError(f"Invalid category menu shortcut {shortcut_key} in {key}")
+        menu.append({
+            "label": group["label"], "route": category_nodes[key]["route"],
+            "shortcuts": [
+                {"label": shortcut["label"], "route": category_nodes[shortcut["key"]]["route"]}
+                for shortcut in shortcuts
+            ],
+        })
+    return menu
+
+
 def require_slug(value, context):
     if not isinstance(value, str) or not SLUG.fullmatch(value):
         raise ValueError(f"{context} must be a lowercase hyphenated slug")
@@ -348,6 +373,7 @@ def main():
         raise ValueError("products.json contains invalid or duplicate product IDs")
     validate_config(mapping, new, home, site, products, source_categories)
     categories, category_nodes, assignments, taxonomy_report = build_taxonomy(products, source_categories, product_index, mapping)
+    category_menu = build_category_menu(site["category_menu"], categories, category_nodes)
     by_id = {p["id"]: p for p in products}
     category_by_id = {c["id"]: c for c in categories}
     diagnostics = {"stripped_content_links": 0, "omitted_internal_content_links": []}
@@ -406,7 +432,7 @@ def main():
         html = env.get_template(template).render(
             route=route, root_prefix=root_prefix, href=lambda target: href(route, target),
             image_href=lambda value: image_href(route, copied_images.get(value, value)),
-            routes=routes, categories=categories, site=site,
+            routes=routes, categories=categories, category_menu=category_menu, site=site,
             catalogue_url=catalogue_url, **context)
         page.write_text(html, encoding="utf-8")
 
