@@ -1,6 +1,18 @@
 # Local prototype / Shopify drift
 
-Last reviewed 2026-12-21 against the live Dala 3.0 Catalogue Shopify theme. The local prototype is built from `dala-scraper/` into `dala-scraper/dist-fancy/`.
+## Sync completed 2026-12-23
+
+The Dala 3.0 Catalogue theme was published with the current local prototype's branding, favicon, contact form, homepage artwork and sections, new-products carousel, featured ranges, digital catalogue cover, category navigation, and responsive listings.
+
+The catalogue now has 813 products and the 394 source category collections (11 families and 383 subcategories). Fourteen listing-only products and 377 category collections were added. Existing matching collection memberships and Featured order were synchronized. The older collection URLs remain available, while the storefront navigation uses the source taxonomy.
+
+The contact form intentionally retains the prototype behaviour: browser validation followed by email guidance. The Shopify theme sources and theme packaging logic are also updated in `dala-scraper/shopify/`.
+
+Verification: Shopify confirmed the theme as live, all 394 source category collections as published with matching product counts and titles, the 813-product All Products collection in source order, and the 14 new products with ready images. Desktop and mobile catalogue previews, homepage, contact page and search results rendered successfully. Shopify's native search remains available if the enhanced catalogue index cannot load.
+
+## Historical drift reviewed 2026-12-21
+
+The following table records the earlier comparison against the live Dala 3.0 Catalogue Shopify theme. The local prototype is built from `dala-scraper/` into `dala-scraper/dist-fancy/`.
 
 | Area | Local prototype | Live Shopify |
 | --- | --- | --- |

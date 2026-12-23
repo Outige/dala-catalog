@@ -2,7 +2,12 @@
   "sections": {
     "main": {
       "type": "dala-page",
-      "settings": {}
+      "settings": {
+        "email": "tieg@dala.co.za",
+        "business_hours": "Mon - Thurs: 8.00am - 4.30pm\nFri: 8.00am - 4.00pm",
+        "physical_address": "16 Killarney Ave\nKillarney Gardens\nMilnerton, 7441\nWestern Cape, RSA",
+        "postal_address": "PO Box 430\nTableview, 7439\nWestern Cape, RSA"
+      }
     }
   },
   "order": [

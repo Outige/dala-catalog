@@ -180,3 +180,296 @@ document.addEventListener('click', async event => {
     button.removeAttribute('aria-busy');
   }
 });
+
+  function setupContactForm() {
+    const form = document.querySelector(".contact-form");
+    if (!form) return;
+    const status = form.querySelector(".contact-form__status");
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      status.textContent = "Thanks for trying the form. Please use the email address to send your message.";
+    });
+    form.querySelector('button[type="submit"]').disabled = false;
+  }
+
+  function setupNewProductsCarousel() {
+    const section = document.querySelector(".new-products");
+    if (!section) return;
+    const rail = section.querySelector(".new-products__rail");
+    const controls = section.querySelector(".new-products__controls");
+    const previous = controls.querySelector('[data-direction="previous"]');
+    const next = controls.querySelector('[data-direction="next"]');
+    const cards = rail.querySelectorAll(".product-card");
+    const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+    let requestedPosition = null;
+
+    function updateControls() {
+      const maximum = rail.scrollWidth - rail.clientWidth;
+      if (requestedPosition !== null && Math.abs(rail.scrollLeft - requestedPosition) <= 1) requestedPosition = null;
+      controls.hidden = maximum <= 1;
+      previous.disabled = rail.scrollLeft <= 1;
+      next.disabled = rail.scrollLeft >= maximum - 1;
+    }
+
+    function resetPosition() {
+      requestedPosition = null;
+      updateControls();
+    }
+
+    function move(direction) {
+      const maximum = rail.scrollWidth - rail.clientWidth;
+      const position = requestedPosition ?? rail.scrollLeft;
+      const first = cards[0].getBoundingClientRect().left;
+      const stops = Array.from(cards, card => Math.min(maximum, card.getBoundingClientRect().left - first));
+      if (direction < 0) stops.reverse();
+      requestedPosition = stops.find(stop => direction * (stop - position) > 1) ?? (direction > 0 ? maximum : 0);
+      rail.scrollTo({ left: requestedPosition, behavior: reducedMotion.matches ? "auto" : "smooth" });
+      updateControls();
+    }
+
+    previous.addEventListener("click", () => move(-1));
+    next.addEventListener("click", () => move(1));
+    rail.addEventListener("scroll", updateControls, { passive: true });
+    rail.addEventListener("scrollend", resetPosition);
+    rail.addEventListener("pointerdown", resetPosition, { passive: true });
+    rail.addEventListener("wheel", resetPosition, { passive: true });
+    rail.addEventListener("focusin", resetPosition);
+    addEventListener("resize", resetPosition);
+    updateControls();
+  }
+
+
+setupContactForm();
+setupNewProductsCarousel();
+
+function buildCategoryNavigation() {
+  const createLink = (key, label, className) => {
+    const link = document.createElement('a');
+    link.href = dalaCategoryURL(key);
+    link.textContent = label;
+    if (className) link.className = className;
+    return link;
+  };
+  const page = document.querySelector('.catalogue-layout');
+  if (!page) return;
+  const current = dalaCategoryByHandle.get(page.dataset.collectionHandle);
+  const root = page.querySelector('.category-tree');
+  function rows(parent, container) {
+    const children = dalaTaxonomy.filter(item => item.parent === parent);
+    for (const item of children) {
+      const li = document.createElement('li');
+      li.className = 'category-tree__item';
+      li.dataset.categoryKey = item.key;
+      const row = document.createElement('div');
+      row.className = 'category-tree__row';
+      row.append(createLink(item.key, item.title, 'category-tree__link'));
+      li.append(row);
+      if (dalaTaxonomy.some(child => child.parent === item.key)) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'category-tree__toggle';
+        button.setAttribute('aria-label', 'Expand ' + item.title);
+        button.setAttribute('aria-expanded', 'false');
+        const nested = document.createElement('ul');
+        nested.className = 'category-tree category-tree--nested';
+        nested.id = 'category-children-' + item.handle;
+        nested.hidden = true;
+        nested.setAttribute('role', 'list');
+        button.setAttribute('aria-controls', nested.id);
+        const chevron = document.createElement('span');
+        chevron.className = 'category-tree__chevron';
+        chevron.setAttribute('aria-hidden','true');
+        button.append(chevron);
+        row.append(button);
+        rows(item.key, nested);
+        li.append(nested);
+      }
+      container.append(li);
+    }
+  }
+  rows(null, root);
+  if (current) {
+    const breadcrumb = page.querySelector('.breadcrumbs');
+    const ancestors = [];
+    for (let parent = current.parent; parent; parent = dalaCategoryByKey.get(parent).parent) ancestors.unshift(dalaCategoryByKey.get(parent));
+    function separator() {
+      const slash = document.createElement('span');
+      slash.setAttribute('aria-hidden','true');
+      slash.textContent = '/';
+      return slash;
+    }
+    const home = breadcrumb.firstElementChild;
+    const categories = document.createElement('a');
+    categories.href = '/collections';
+    categories.textContent = 'Categories';
+    const label = document.createElement('span');
+    label.textContent = current.title;
+    breadcrumb.replaceChildren(home, separator(), categories, separator());
+    ancestors.forEach(ancestor => breadcrumb.append(createLink(ancestor.key, ancestor.title), separator()));
+    breadcrumb.append(label);
+  }
+}
+  function setupCatalogueNavigation() {
+    const page = document.querySelector(".catalogue-layout");
+    if (!page) return;
+    const sidebar = page.querySelector(".catalogue-sidebar");
+    const trigger = page.querySelector(".catalogue-drawer-toggle");
+    const close = sidebar.querySelector(".catalogue-drawer-close");
+    const backdrop = page.querySelector(".catalogue-drawer-backdrop");
+    const mobile = matchMedia("(max-width: 1024px)");
+    const storageKey = "dala:catalogue:expanded";
+    const nodes = new Map();
+    const manuallyExpanded = new Set();
+    for (const item of sidebar.querySelectorAll(".category-tree__item")) {
+      const row = item.firstElementChild;
+      const link = row.querySelector(".category-tree__link");
+      const button = row.querySelector(".category-tree__toggle");
+      const group = button ? document.getElementById(button.getAttribute("aria-controls")) : null;
+      nodes.set(item.dataset.categoryKey, { row, link, button, group });
+    }
+
+    function setExpanded(node, expanded) {
+      if (!node.button) return;
+      node.group.hidden = !expanded;
+      node.button.setAttribute("aria-expanded", String(expanded));
+      node.button.setAttribute("aria-label", (expanded ? "Collapse " : "Expand ") + node.link.textContent.trim());
+    }
+
+    function saveExpanded() {
+      try { sessionStorage.setItem(storageKey, JSON.stringify([...manuallyExpanded])); } catch (_) { /* file browsing may deny storage */ }
+    }
+
+    try {
+      const stored = JSON.parse(sessionStorage.getItem(storageKey) || "[]");
+      if (Array.isArray(stored)) {
+        for (const key of stored) {
+          if (nodes.get(key)?.button) manuallyExpanded.add(key);
+        }
+      }
+    } catch (_) { /* retain the default tree */ }
+
+    let activeKey = null;
+
+    function revealActive() {
+      const row = nodes.get(activeKey)?.row;
+      if (!row || !sidebar.getClientRects().length) return;
+      const bounds = sidebar.getBoundingClientRect();
+      const selected = row.getBoundingClientRect();
+      if (selected.bottom > bounds.bottom) sidebar.scrollTop += selected.bottom - bounds.bottom + 12;
+      else if (selected.top < bounds.top) sidebar.scrollTop -= bounds.top - selected.top + 12;
+    }
+
+    function updateActive() {
+      const requested = dalaCategoryByHandle.get(page.dataset.collectionHandle)?.key || "";
+      const next = nodes.has(requested) ? requested : "";
+      if (next === activeKey) return;
+      activeKey = next;
+      for (const [key, node] of nodes) {
+        const current = key === activeKey;
+        const ancestor = Boolean(key && activeKey.startsWith(key + "/"));
+        node.row.classList.toggle("is-active", current);
+        node.row.classList.toggle("is-ancestor", ancestor);
+        if (current) node.link.setAttribute("aria-current", "page");
+        else node.link.removeAttribute("aria-current");
+        setExpanded(node, current || ancestor || manuallyExpanded.has(key));
+      }
+      requestAnimationFrame(revealActive);
+    }
+
+    for (const [key, node] of nodes) {
+      if (node.button) {
+        node.button.addEventListener("click", () => {
+          const expanded = node.group.hidden;
+          setExpanded(node, expanded);
+          if (expanded) {
+            // Keep the deliberately opened branch reachable on other listings.
+            for (const [parentKey, parent] of nodes) {
+              if (parent.button && (parentKey === key || key.startsWith(parentKey + "/"))) {
+                manuallyExpanded.add(parentKey);
+              }
+            }
+          } else {
+            manuallyExpanded.delete(key);
+          }
+          saveExpanded();
+        });
+      }
+    }
+    updateActive();
+    addEventListener("dala:querychange", updateActive);
+    addEventListener("popstate", updateActive);
+
+    const background = [
+      document.querySelector(".skip-link"),
+      document.querySelector(".site-header"),
+      page.querySelector(".catalogue-content"),
+      document.querySelector(".site-footer"),
+    ].filter(Boolean);
+    let previousInert = [];
+    let drawerOpen = false;
+
+    function openDrawer() {
+      if (!mobile.matches || drawerOpen) return;
+      drawerOpen = true;
+      sidebar.classList.add("is-open");
+      sidebar.setAttribute("role", "dialog");
+      sidebar.setAttribute("aria-modal", "true");
+      trigger.setAttribute("aria-expanded", "true");
+      backdrop.hidden = false;
+      document.body.classList.add("catalogue-drawer-open");
+      previousInert = background.map(element => element.inert);
+      background.forEach(element => { element.inert = true; });
+      close.focus();
+      revealActive();
+    }
+
+    function closeDrawer(restoreFocus = true) {
+      if (!drawerOpen) return;
+      drawerOpen = false;
+      const wasCloseFocused = document.activeElement === close;
+      sidebar.classList.remove("is-open");
+      sidebar.removeAttribute("role");
+      sidebar.removeAttribute("aria-modal");
+      trigger.setAttribute("aria-expanded", "false");
+      backdrop.hidden = true;
+      document.body.classList.remove("catalogue-drawer-open");
+      background.forEach((element, index) => { element.inert = previousInert[index]; });
+      if (restoreFocus) trigger.focus();
+      else if (wasCloseFocused && !mobile.matches) nodes.get(activeKey)?.link.focus();
+    }
+
+    trigger.addEventListener("click", openDrawer);
+    close.addEventListener("click", () => closeDrawer());
+    backdrop.addEventListener("click", () => closeDrawer());
+    sidebar.addEventListener("click", event => {
+      if (event.target.closest(".category-tree__link")) {
+        closeDrawer();
+      }
+    });
+    mobile.addEventListener("change", event => {
+      if (!event.matches) closeDrawer(false);
+    });
+    document.addEventListener("keydown", event => {
+      if (!drawerOpen) return;
+      if (event.key === "Escape") {
+        event.preventDefault();
+        closeDrawer();
+      } else if (event.key === "Tab") {
+        const focusable = [...sidebar.querySelectorAll("a[href], button:not([disabled])")]
+          .filter(element => element.getClientRects().length);
+        const first = focusable[0], last = focusable[focusable.length - 1];
+        if (event.shiftKey && (document.activeElement === first || !sidebar.contains(document.activeElement))) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && (document.activeElement === last || !sidebar.contains(document.activeElement))) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+    });
+    page.classList.add("is-enhanced");
+  }
+
+
+buildCategoryNavigation();
+setupCatalogueNavigation();

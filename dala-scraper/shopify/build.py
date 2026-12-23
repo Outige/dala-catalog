@@ -29,39 +29,96 @@ def template(name, entries):
     write_theme(f"templates/{name}.json", {"sections": entries, "order": list(entries)})
 
 
+def shop_image(path):
+    return f"shopify://shop_images/dala-sync-{Path(path).name}" if path else None
+
+
+def category_label(name):
+    if name.isupper():
+        name = name.title().replace(" And ", " and ")
+        name = re.sub(r"\b(?:Eva|Diy|Sa|Abc|Eco|Xl)\b", lambda match: match.group().upper(), name)
+    return re.sub(r"(?<=\d)(?:PCS|Pcs)\b", "pcs", name)
+
+
+def with_blocks(entry, blocks):
+    return {**entry, "blocks": blocks, "block_order": list(blocks)}
+
+
 def package_theme():
     data = scan()
-    cats = {f"cat{i}": {"type": "category", "settings": {
-        "collection": cat["handle"],
-    }} for i, cat in enumerate(c for c in data["collections"][:-2] if not c["parent"])}
-    home_tiles = section("categories", all_url=ALL)
-    home_tiles.update(blocks=cats, block_order=list(cats))
-    category_index = section("categories", heading="Categories", copy="Explore Dala products by type.")
-    category_index.update(blocks=cats, block_order=list(cats))
-    template("index", {
-        "hero": section("hero", link=ALL),
-        "categories": home_tiles,
-        "banner": section("promo", link=ALL),
-        "featured": section("featured", collections=["dala-paint", "dala-craft", "dala-drawing"]),
-        "digital": section("catalogue-link", link=CATALOGUE),
-    })
+    config = HERE.parent / "config-fancy"
+    site = json.loads((config / "site-fancy.json").read_text(encoding="utf-8"))
+    home = json.loads((config / "homepage-fancy.json").read_text(encoding="utf-8"))["sections"]
+    category_config = json.loads((config / "category-mapping.json").read_text(encoding="utf-8"))["categories"]
+    category_images = {entry["id"]: entry["image"] for entry in category_config}
+    categories = data["collections"][:-2]
+    roots = [category for category in categories if category["parent"] is None]
+
+    def category_tiles(index=False):
+        return {f"cat{i}": {"type": "category", "settings": {
+            "collection": cat["handle"], "image": shop_image(category_images[cat["key"]]),
+            "label": category_label(cat["title"]) if index else cat["title"],
+        }} for i, cat in enumerate(roots)}
+
+    def destination(key):
+        if key == "all-products":
+            return ALL
+        if key == "categories":
+            return "/collections"
+        if key == "new":
+            return "/collections/dala-new"
+        return "/collections/dala-" + key.replace("/", "-") if key else None
+
+    entries = {}
+    for item in home:
+        if not item.get("enabled", True):
+            continue
+        kind = item["type"]
+        if kind in ("hero", "banner"):
+            settings = dict(desktop=shop_image(item.get("image")), mobile=shop_image(item.get("mobile_image")),
+                            heading=item.get("title"), link=destination(item.get("link")), button=item.get("link_label"))
+            if kind == "hero":
+                settings["eyebrow"] = item.get("eyebrow")
+            entries[kind] = section("hero" if kind == "hero" else "promo", **{k: v for k, v in settings.items() if v is not None})
+        elif kind == "categories":
+            entries[kind] = with_blocks(section("categories", heading=item["title"], all_url=ALL), category_tiles())
+        elif kind == "new_products":
+            blocks = {f"p{i}": {"type": "product", "settings": {"product": pid}}
+                      for i, pid in enumerate(item["product_ids"])}
+            entries[kind] = with_blocks(section("new-products", heading=item["title"]), blocks)
+        elif kind == "featured":
+            blocks = {f"range{i}": {"type": "range", "settings": {
+                "image": shop_image(entry["image"]), "title": entry["title"], "link": destination(entry["destination"]),
+            }} for i, entry in enumerate(item["ranges"])}
+            entries[kind] = with_blocks(section("featured", heading=item["title"]), blocks)
+        elif kind == "catalogue":
+            entries["digital"] = section("catalogue-link", heading=item["title"], copy=item["description"],
+                                         button="View catalogue", cover=shop_image(item["image"]), link=site["catalogue_url"])
+    template("index", entries)
+    category_index = with_blocks(section("categories", heading="Categories", copy="Explore Dala products by type."), category_tiles(True))
     template("list-collections", {"categories": category_index})
     template("product", {"main": section("product", all_url=ALL)})
     template("collection", {"main": section("listing", menu="dala-catalogue")})
     template("collection.new", {"main": section("listing", menu="dala-catalogue",
                                                empty="New products will appear here when selected.")})
     template("search", {"main": section("listing", menu="dala-catalogue", index_collection="all")})
-    for name in ("page", "cart", "password", "404"):
+    contact = site["contact"]
+    template("page", {"main": section("page", email=contact["email"],
+                                     business_hours="\n".join(contact["business_hours"]),
+                                     physical_address="\n".join(contact["physical_address"]),
+                                     postal_address="\n".join(contact["postal_address"]))})
+    for name in ("cart", "password", "404"):
         template(name, {"main": section(name)})
-    header = section("header", menu="dala-catalogue")
+    header = section("header", menu="dala-catalogue", logo=shop_image(site["logo_image"]))
     write_theme("sections/header-group.json", dict(type="header", name="Header",
                                                   sections={"header": header}, order=["header"]))
-    footer = section("footer")
+    footer = section("footer", logo=shop_image(site["footer_logo_image"]), copyright="© 2027 Dala, All rights reserved.",
+                     credit="EvenSoft", credit_url="https://evensoft.co.za/")
     footer["blocks"] = {
         "explore": {"type": "column", "settings": {"heading": "Explore", "menu": "dala-footer-explore"}},
         "information": {"type": "column", "settings": {"heading": "Information", "menu": "dala-footer-info"}},
         "contact": {"type": "column", "settings": {
-            "heading": "Contact", "email": "kevin@dala.co.za", "phone": "+ 27 (0)21 557 8003",
+            "heading": "Contact", "email": site["contact"]["email"],
         }},
     }
     footer["block_order"] = list(footer["blocks"])
@@ -75,8 +132,18 @@ def package_theme():
             {"type": "checkbox", "id": "catalogue_mode", "label": "Enable Catalogue Mode", "default": True,
              "info": "Hides prices and purchasing controls. Keep inventory at zero while showcasing products."},
         ]},
+        {"name": "Branding", "settings": [{"type": "image_picker", "id": "favicon", "label": "Favicon"}]},
     ])
-    write_theme("config/settings_data.json", {"current": {"catalogue_mode": True}, "presets": {}})
+    write_theme("config/settings_data.json", {"current": {"catalogue_mode": True, "favicon": shop_image(site["favicon_image"])}, "presets": {}})
+    taxonomy = [[cat["key"], category_label(cat["title"]), cat["parent"]] for cat in categories]
+    (THEME / "assets/dala-taxonomy.js").write_text(
+        "const dalaTaxonomy = " + json.dumps(taxonomy, ensure_ascii=False, separators=(",", ":"))
+        + ".map(([key,title,parent]) => ({key,title,parent,handle:'dala-'+key.replaceAll('/','-')}));\n"
+        + "const dalaCategoryByKey = new Map(dalaTaxonomy.map(item => [item.key, item]));\n"
+        + "const dalaCategoryByHandle = new Map(dalaTaxonomy.map(item => [item.handle, item]));\n"
+        + "function dalaCategoryURL(key) { return '/collections/' + dalaCategoryByKey.get(key).handle; }\n",
+        encoding="utf-8",
+    )
     write_theme("locales/en.default.json", {})
     for stylesheet in ("theme.css", "site.css"):
         shutil.copyfile(SOURCE / "css" / stylesheet, THEME / "assets" / f"dala-{stylesheet}")

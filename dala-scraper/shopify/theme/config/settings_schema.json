@@ -18,5 +18,15 @@
         "info": "Hides prices and purchasing controls. Keep inventory at zero while showcasing products."
       }
     ]
+  },
+  {
+    "name": "Branding",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "Favicon"
+      }
+    ]
   }
 ]

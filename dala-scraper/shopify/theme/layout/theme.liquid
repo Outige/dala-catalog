@@ -6,8 +6,10 @@
 <link rel="canonical" href="{{ canonical_url }}">
 <title>{{ page_title | escape }}{% unless page_title contains shop.name %} | {{ shop.name | escape }}{% endunless %}</title>
 {% if page_description %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+{% if settings.favicon %}<link rel="icon" href="{{ settings.favicon | image_url: width: 64 }}">{% endif %}
 {{ 'dala-theme.css' | asset_url | stylesheet_tag }}
 {{ 'dala-site.css' | asset_url | stylesheet_tag }}
+<script defer src="{{ 'dala-taxonomy.js' | asset_url }}"></script>
 <script defer src="{{ 'dala.js' | asset_url }}"></script>
 {{ content_for_header }}
 </head>

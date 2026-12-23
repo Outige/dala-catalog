@@ -8,15 +8,15 @@
 {% for block in section.blocks %}
 {% assign item = block.settings.collection %}
 {% if item != blank %}
-<a class="category-tile category-tile--{{ forloop.index }}" href="{{ item.url }}" {{ block.shopify_attributes }}>
+<a class="category-tile category-tile--{{ forloop.index | modulo: 6 }}" href="{{ item.url }}" {{ block.shopify_attributes }}>
 <span class="category-tile__image">{% assign picture = block.settings.image | default: item.image %}
 {% if picture %}{{ picture | image_url: width: 800 | image_tag: loading: 'lazy' }}
 {% elsif block.settings.source_art != blank %}<img src="{{ block.settings.source_art | file_url }}" alt="" loading="lazy" width="400" height="320">{% endif %}</span>
-<span class="category-tile__label">{{ item.title | escape }} <span aria-hidden="true">↗</span></span></a>
+<span class="category-tile__label">{{ block.settings.label | default: item.title | escape }} <span aria-hidden="true">↗</span></span></a>
 {% endif %}
 {% endfor %}
 {% if section.settings.all_url != blank %}<a class="category-tile category-tile--all" href="{{ section.settings.all_url }}"><span class="category-tile__text">The full collection</span><span class="category-tile__label">All Products <span aria-hidden="true">↗</span></span></a>{% endif %}
 </div></section>
 {% schema %}
-{"name":"Category tiles","settings":[{"type":"text","id":"heading","label":"Heading","default":"Explore categories"},{"type":"text","id":"copy","label":"Introduction"},{"type":"url","id":"all_url","label":"All Products URL"}],"blocks":[{"type":"category","name":"Category","settings":[{"type":"collection","id":"collection","label":"Collection"},{"type":"image_picker","id":"image","label":"Tile image"},{"type":"text","id":"source_art","label":"Fallback filename in Shopify Files"}]}],"presets":[{"name":"Category tiles"}]}
+{"name":"Category tiles","settings":[{"type":"text","id":"heading","label":"Heading","default":"Explore categories"},{"type":"text","id":"copy","label":"Introduction"},{"type":"url","id":"all_url","label":"All Products URL"}],"blocks":[{"type":"category","name":"Category","settings":[{"type":"collection","id":"collection","label":"Collection"},{"type":"text","id":"label","label":"Display label"},{"type":"image_picker","id":"image","label":"Tile image"},{"type":"text","id":"source_art","label":"Fallback filename in Shopify Files"}]}],"presets":[{"name":"Category tiles"}]}
 {% endschema %}

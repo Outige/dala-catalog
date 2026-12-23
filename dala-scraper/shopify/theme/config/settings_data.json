@@ -1,6 +1,7 @@
 {
   "current": {
-    "catalogue_mode": true
+    "catalogue_mode": true,
+    "favicon": "shopify://shop_images/dala-sync-dala-favicon.png"
   },
   "presets": {}
 }

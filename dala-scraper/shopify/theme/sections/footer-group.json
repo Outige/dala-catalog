@@ -4,7 +4,12 @@
   "sections": {
     "footer": {
       "type": "dala-footer",
-      "settings": {},
+      "settings": {
+        "logo": "shopify://shop_images/dala-sync-dala-logo-white.png",
+        "copyright": "© 2027 Dala, All rights reserved.",
+        "credit": "EvenSoft",
+        "credit_url": "https://evensoft.co.za/"
+      },
       "blocks": {
         "explore": {
           "type": "column",
@@ -24,8 +29,7 @@
           "type": "column",
           "settings": {
             "heading": "Contact",
-            "email": "kevin@dala.co.za",
-            "phone": "+ 27 (0)21 557 8003"
+            "email": "tieg@dala.co.za"
           }
         }
       },

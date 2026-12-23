@@ -10,7 +10,21 @@ if (searchPage) {
   const more = searchPage.querySelector('[data-search-more]');
   const pageSize = 48;
   const normal = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
-  const taxonomy = JSON.parse(searchPage.querySelector('[data-search-taxonomy]').textContent);
+  const taxonomy = dalaTaxonomy.filter(item => !item.parent).map(item => ({
+    key: item.handle, title: item.title, url: dalaCategoryURL(item.key),
+    children: dalaTaxonomy.filter(child => child.parent === item.key).map(child => ({key: child.handle, title: child.title, url: dalaCategoryURL(child.key)}))
+  }));
+  const filters = searchPage.querySelector('.filter-group');
+  if (filters) {
+    filters.replaceChildren(...[{key:'',title:'All'},...taxonomy].map(item => {
+      const link = document.createElement('a');
+      link.className = 'filter-chip';
+      link.dataset.searchCategory = item.key;
+      link.textContent = item.title;
+      link.href = item.url || searchPage.dataset.dalaSearch;
+      return link;
+    }));
+  }
   const catalogues = new Map();
   let refresh = 0;
   function readPage() {
@@ -38,7 +52,7 @@ if (searchPage) {
     }));
     return [firstPage, ...remainingPages].flatMap(page => page.rows).map(row => ({
       ...row, searchableName: normal(row.title), searchableCodes: (row.skus || []).filter(Boolean).map(normal),
-      searchableTags: normal((row.tags || []).join(' ')), searchableBody: normal(row.body),
+      searchableTags: normal([...(row.tags || []), ...(row.categories || [])].join(' ')), searchableBody: normal(row.body),
     }));
   }
   function score(row, query, tokens) {

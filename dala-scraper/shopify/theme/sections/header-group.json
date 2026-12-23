@@ -5,7 +5,8 @@
     "header": {
       "type": "dala-header",
       "settings": {
-        "menu": "dala-catalogue"
+        "menu": "dala-catalogue",
+        "logo": "shopify://shop_images/dala-sync-dala-logo-white.png"
       }
     }
   },

@@ -27,7 +27,7 @@
       </div>
     </div>
   </div>
-  {% else %}<a href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>{% endif %}
+  {% else %}<a href="{{ link.url }}"{% if link.url contains 'indd.adobe.com' %} target="_blank" rel="noopener"{% endif %}{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>{% endif %}
 {% endfor %}
 {% unless settings.catalogue_mode %}<a href="{{ routes.cart_url }}">Cart{% if cart.item_count > 0 %} ({{ cart.item_count }}){% endif %}</a>{% endunless %}
 </nav>

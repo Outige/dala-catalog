@@ -1,5 +1,6 @@
+{% if page.handle == 'dala-contact' %}{% render 'dala-contact', section: section %}{% else %}
 <div class="page-shell info-page">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ routes.root_url }}">Home</a><span aria-hidden="true">/</span><span>{{ page.title | escape }}</span></nav>
-<h1>{{ page.title | escape }}</h1>{{ page.content }}
-</div>
-{% schema %}{"name":"Page content","settings":[]}{% endschema %}
+<h1>{{ page.title | escape }}</h1><div class="rich-content about-content">{{ page.content }}</div>
+</div>{% endif %}
+{% schema %}{"name":"Page content","settings":[{"type":"text","id":"email","label":"Contact email","default":"tieg@dala.co.za"},{"type":"textarea","id":"business_hours","label":"business hours","default":"Mon - Thurs: 8.00am - 4.30pm\nFri: 8.00am - 4.00pm"},{"type":"textarea","id":"physical_address","label":"physical address","default":"16 Killarney Ave\nKillarney Gardens\nMilnerton, 7441\nWestern Cape, RSA"},{"type":"textarea","id":"postal_address","label":"postal address","default":"PO Box 430\nTableview, 7439\nWestern Cape, RSA"}]}{% endschema %}
