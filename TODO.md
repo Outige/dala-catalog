@@ -1,0 +1,7 @@
+- Shopify form to actually work
+- Catalog image is chopped
+- Catalog hero should be clickable
+- Do something with "the full collection" category on the home page
+- HOme page categoreis casing is UPPER and needs to be Standard Case
+- Search should result in normal left hand side products
+- The link arrows are a bit corny
