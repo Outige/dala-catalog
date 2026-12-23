@@ -2,7 +2,7 @@
   "catalogue_url": "https://indd.adobe.com/view/4cfe9dd9-c1e6-4bd5-8273-4237b3a3384f",
   "logo_url": "https://www.dala.co.za/images/logo.png",
   "logo_image": "images/dala-logo-white.png",
-  "favicon_image": "images/dala-logo.png",
+  "favicon_image": "images/dala-favicon.png",
   "footer_logo_image": "images/dala-logo-white.png",
   "navigation": [
     {"label": "Categories", "route": "categories"},

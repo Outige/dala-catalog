@@ -64,7 +64,10 @@
       <div><h2>Information</h2>{% if catalogue_url %}<a href="{{ catalogue_url }}" target="_blank" rel="noopener">Digital catalogue</a>{% else %}<span>Digital catalogue link pending</span>{% endif %}<a href="{{ href(routes.about) }}">About Dala</a><a href="{{ href(routes.contact) }}">Contact Us</a></div>
       <div><h2>Contact</h2>{% if site.contact.email %}<a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>{% endif %}</div>
     </div>
-    <div class="footer-credit">Powered by <a href="https://evensoft.co.za/">EvenSoft</a></div>
+    <div class="footer-credit">
+      <p>© 2027 Dala, All rights reserved.</p>
+      Powered by <a href="https://evensoft.co.za/" target="_blank" rel="noopener noreferrer">EvenSoft</a>
+    </div>
   </footer>
 </body>
 </html>
