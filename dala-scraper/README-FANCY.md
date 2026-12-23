@@ -42,7 +42,7 @@ becomes:
 {"type": "hero", "image": "images/summer-hero.jpg", "mobile_image": "images/summer-hero-mobile.jpg", "title": "Explore Dala products", "link": "paint"}
 ```
 
-The section array is ordered: `hero`, `categories`, `new_products`, `banner`, `featured`, `catalogue`. Keep each section once in that order. Add `"enabled": false` to hide a section, or change it to `true` to show it again. For example, `{"type": "banner", "enabled": false, "image": "images/banner-shopify.jpg"}` hides the second banner. Optional text, images and links can be cleared to simplify a section. The supported `link` values are `all-products`, `categories`, `new`, or a category slug such as `paint`. For a new campaign image, edit `banner.image` and optionally `banner.mobile_image` the same way. Change each category's `image` in `config-fancy/category-mapping.json` to swap a tile. Rebuild after every config or asset change.
+The section array is ordered: `hero`, `categories`, `banner`, `new_products`, `featured`, `catalogue`. Keep each section once in that order. Add `"enabled": false` to hide a section, or change it to `true` to show it again. For example, `{"type": "banner", "enabled": false, "image": "images/banner-shopify.jpg"}` hides the second banner. Optional text, images and links can be cleared to simplify a section. The supported `link` values are `all-products`, `categories`, `new`, or a category slug such as `paint`. For a new campaign image, edit `banner.image` and optionally `banner.mobile_image` the same way. Change each category's `image` in `config-fancy/category-mapping.json` to swap a tile. Rebuild after every config or asset change.
 
 ## Curate products
 
@@ -60,9 +60,9 @@ After verifying that a product really is new, add its ID in the desired order:
 {"product_ids": ["f4ec7dd2380a9ab7"]}
 ```
 
-That example demonstrates the format only; the current configuration deliberately keeps New empty because recency has not been verified. The homepage shows the first 12 curated IDs. The full New page shows every curated ID.
+The full New page shows every curated ID from `config-fancy/new-products.json`. The homepage carousel has its own ordered `new_products.product_ids` selection in `config-fancy/homepage-fancy.json`. It shows all valid configured IDs, skips invalid or duplicate IDs with a build warning, and hides when the selection is empty. Product titles, photos and links come from the same catalogue data as the listing pages.
 
-For featured products, edit the `featured.product_ids` array in `config-fancy/homepage-fancy.json`. When it is empty, the section displays the configured `category_ids` as range links. To feature a specific product, change `"product_ids": []` to `"product_ids": ["f4ec7dd2380a9ab7"]` after making the editorial selection. Product titles, codes and photos always come from the source JSON.
+For featured ranges, edit `featured.ranges` in `config-fancy/homepage-fancy.json`. Each entry contains a `title`, an `image` path relative to `static-fancy/`, and a `destination` category key such as `paint/crafters-paints/poster-paint`. Rebuild to apply the selection.
 
 ## Source categories
 

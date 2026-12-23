@@ -1,9 +1,9 @@
 {% extends "base.html" %}
 {% from "components/card.html" import product_card with context %}
 {% block content %}
-{% for section in home.sections %}
-  {% if section.get('enabled', true) %}
-  {% if section.type == 'hero' %}
+{%- for section in home.sections %}
+  {%- if section.get('enabled', true) %}
+  {%- if section.type == 'hero' %}
   <section class="campaign-hero" aria-labelledby="hero-title">
     <picture>{% if section.mobile_image %}<source media="(max-width: 700px)" srcset="{{ image_href(section.mobile_image) }}">{% endif %}<img src="{{ image_href(section.image) }}" alt="" width="2172" height="724" fetchpriority="high"></picture>
     <div class="campaign-hero__content">
@@ -12,7 +12,7 @@
       {% if section.link %}<a class="button button--light" href="{{ href(logical_route(section.link)) }}">{{ section.link_label|default('Explore') }}</a>{% endif %}
     </div>
   </section>
-  {% elif section.type == 'categories' %}
+  {%- elif section.type == 'categories' %}
   <section class="section-wrap" aria-labelledby="categories-heading">
     <div class="section-heading"><h2 id="categories-heading">{{ section.title }}</h2><a href="{{ href(routes.categories) }}">View categories <span aria-hidden="true">↗</span></a></div>
     <div class="category-tiles">
@@ -25,28 +25,47 @@
       <a class="category-tile category-tile--all" href="{{ href(routes['all-products']) }}"><span class="category-tile__text">The full collection</span><span class="category-tile__label">All Products <span aria-hidden="true">↗</span></span></a>
     </div>
   </section>
-  {% elif section.type == 'new_products' %}
-  <section class="section-wrap" aria-labelledby="new-heading">
-    <div class="section-heading"><h2 id="new-heading">{{ section.title }}</h2><a href="{{ href(routes.new) }}">View New <span aria-hidden="true">↗</span></a></div>
-    {% if new_cards %}<div class="product-rail">{% for card in new_cards %}{{ product_card(card, route) }}{% endfor %}</div>
-    {% else %}<div class="curation-empty"><p>New products will appear here when the collection is curated.</p><a href="{{ href(routes['all-products']) }}">Browse all products</a></div>{% endif %}
+  {%- elif section.type == 'new_products' and new_cards %}
+  <section class="section-wrap new-products" aria-labelledby="new-heading">
+    <div class="section-heading">
+      <h2 id="new-heading">{{ section.title }}</h2>
+      <div class="new-products__controls" hidden>
+        <button class="new-products__arrow" type="button" aria-label="Previous product" aria-controls="new-products-rail" data-direction="previous" disabled><span aria-hidden="true">←</span></button>
+        <button class="new-products__arrow" type="button" aria-label="Next product" aria-controls="new-products-rail" data-direction="next"><span aria-hidden="true">→</span></button>
+      </div>
+    </div>
+    <div id="new-products-rail" class="product-rail new-products__rail">{% for card in new_cards %}{{ product_card(card, route) }}{% endfor %}</div>
   </section>
-  {% elif section.type == 'banner' %}
+  {%- elif section.type == 'banner' %}
   <section class="section-wrap"><div class="promo-banner">
     <picture>{% if section.mobile_image %}<source media="(max-width: 700px)" srcset="{{ image_href(section.mobile_image) }}">{% endif %}<img src="{{ image_href(section.image) }}" alt="" loading="lazy" width="2172" height="724"></picture>
     <div><h2>{{ section.title }}</h2>{% if section.link %}<a class="button button--light" href="{{ href(logical_route(section.link)) }}">{{ section.link_label|default('Explore') }}</a>{% endif %}</div>
   </div></section>
-  {% elif section.type == 'featured' %}
+  {%- elif section.type == 'featured' and section.ranges %}
   <section class="section-wrap" aria-labelledby="featured-heading"><div class="section-heading"><h2 id="featured-heading">{{ section.title }}</h2></div>
-    {% if featured_cards[section.title] %}<div class="product-rail">{% for card in featured_cards[section.title] %}{{ product_card(card, route) }}{% endfor %}</div>
-    {% elif section.category_ids %}<div class="featured-ranges">{% for id in section.category_ids %}{% set category = category_by_id[id] %}<a href="{{ href(category.route) }}"><span>{{ category.name }}</span><span aria-hidden="true">↗</span></a>{% endfor %}</div>
-    {% else %}<p>Featured ranges will appear here when selected.</p>{% endif %}
+    <div class="featured-ranges">
+      {%- for item in section.ranges %}
+      <a class="featured-range" href="{{ href(logical_route(item.destination)) }}">
+        <span class="featured-range__image"><img src="{{ image_href(item.image) }}" alt="" loading="lazy" decoding="async" width="1448" height="1086"></span>
+        <span class="featured-range__label">{{ item.title }} <span aria-hidden="true">→</span></span>
+      </a>
+      {%- endfor %}
+    </div>
   </section>
-  {% elif section.type == 'catalogue' %}
-  <section class="section-wrap"><div class="catalogue-banner"><div><p class="eyebrow">Dala</p><h2>{{ section.title }}</h2><p>Browse the catalogue document.</p></div>
-    {% if catalogue_url %}<a class="button button--dark" href="{{ catalogue_url }}" target="_blank" rel="noopener">Open catalogue <span aria-hidden="true">↗</span></a>{% else %}<span class="catalogue-pending">Catalogue link pending</span>{% endif %}
-  </div></section>
-  {% endif %}
-  {% endif %}
-{% endfor %}
+  {%- elif section.type == 'catalogue' %}
+  <section class="section-wrap" aria-labelledby="catalogue-heading">
+    <div class="catalogue-banner">
+      <div class="catalogue-banner__content">
+        <h2 id="catalogue-heading">{{ section.title }}</h2>
+        {% if section.description %}<p>{{ section.description }}</p>{% endif %}
+        {% if catalogue_url %}<a class="button button--light" href="{{ catalogue_url }}" target="_blank" rel="noopener">View catalogue <span aria-hidden="true">↗</span></a>{% else %}<span class="catalogue-pending">Catalogue link pending</span>{% endif %}
+      </div>
+      {%- if section.image %}
+      <img class="catalogue-banner__cover" src="{{ image_href(section.image) }}" alt="Dala product catalogue cover featuring Artist's Oil Paint tubes" width="1086" height="1448" loading="lazy" decoding="async">
+      {%- endif %}
+    </div>
+  </section>
+  {%- endif %}
+  {%- endif %}
+{%- endfor %}
 {% endblock %}

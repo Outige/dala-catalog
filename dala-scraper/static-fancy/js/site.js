@@ -578,6 +578,52 @@
     form.querySelector('button[type="submit"]').disabled = false;
   }
 
+  function setupNewProductsCarousel() {
+    const section = document.querySelector(".new-products");
+    if (!section) return;
+    const rail = section.querySelector(".new-products__rail");
+    const controls = section.querySelector(".new-products__controls");
+    const previous = controls.querySelector('[data-direction="previous"]');
+    const next = controls.querySelector('[data-direction="next"]');
+    const cards = rail.querySelectorAll(".product-card");
+    const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+    let requestedPosition = null;
+
+    function updateControls() {
+      const maximum = rail.scrollWidth - rail.clientWidth;
+      if (requestedPosition !== null && Math.abs(rail.scrollLeft - requestedPosition) <= 1) requestedPosition = null;
+      controls.hidden = maximum <= 1;
+      previous.disabled = rail.scrollLeft <= 1;
+      next.disabled = rail.scrollLeft >= maximum - 1;
+    }
+
+    function resetPosition() {
+      requestedPosition = null;
+      updateControls();
+    }
+
+    function move(direction) {
+      const maximum = rail.scrollWidth - rail.clientWidth;
+      const position = requestedPosition ?? rail.scrollLeft;
+      const first = cards[0].getBoundingClientRect().left;
+      const stops = Array.from(cards, card => Math.min(maximum, card.getBoundingClientRect().left - first));
+      if (direction < 0) stops.reverse();
+      requestedPosition = stops.find(stop => direction * (stop - position) > 1) ?? (direction > 0 ? maximum : 0);
+      rail.scrollTo({ left: requestedPosition, behavior: reducedMotion.matches ? "auto" : "smooth" });
+      updateControls();
+    }
+
+    previous.addEventListener("click", () => move(-1));
+    next.addEventListener("click", () => move(1));
+    rail.addEventListener("scroll", updateControls, { passive: true });
+    rail.addEventListener("scrollend", resetPosition);
+    rail.addEventListener("pointerdown", resetPosition, { passive: true });
+    rail.addEventListener("wheel", resetPosition, { passive: true });
+    rail.addEventListener("focusin", resetPosition);
+    addEventListener("resize", resetPosition);
+    updateControls();
+  }
+
   setupNavigation();
   setupImageFallbacks();
   setupSearch();
@@ -585,4 +631,5 @@
   setupCatalogueNavigation();
   setupGallery();
   setupContactForm();
+  setupNewProductsCarousel();
 })();

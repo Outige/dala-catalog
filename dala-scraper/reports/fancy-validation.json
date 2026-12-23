@@ -8,8 +8,7 @@
   "broken_local_references": [],
   "live_source_page_links": [],
   "warnings": [
-    "New products collection is empty until IDs are curated.",
-    "Featured products are not curated; featured category links are used.",
+    "New Products listing page is empty until IDs are curated.",
     "14 products use source listing cards because detail records are unavailable."
   ],
   "historical_data_issues": {

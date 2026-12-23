@@ -6,6 +6,7 @@ import json
 import os
 import re
 import shutil
+import sys
 import tempfile
 from collections import defaultdict
 from html import escape
@@ -207,6 +208,25 @@ def search_description(product):
     return " ".join(parts)
 
 
+def resolve_home_product_ids(selection, by_id, warnings):
+    messages = []
+    if not isinstance(selection, list):
+        messages.append("Homepage new_products.product_ids must be an array; skipping carousel selection.")
+        selection = []
+    selected = []
+    for product_id in selection:
+        if not isinstance(product_id, str) or product_id not in by_id:
+            messages.append(f"Homepage new products: skipping unknown or invalid product ID {product_id!r}.")
+        elif product_id in selected:
+            messages.append(f"Homepage new products: skipping duplicate product ID {product_id!r}.")
+        else:
+            selected.append(product_id)
+    warnings.extend(messages)
+    for message in messages:
+        print(f"Warning: {message}", file=sys.stderr)
+    return selected
+
+
 def validate_config(mapping, new, home, site, products, source_categories):
     product_ids = {p["id"] for p in products}
     source_ids = {c["id"] for c in source_categories if c.get("type") == "category"}
@@ -231,7 +251,8 @@ def validate_config(mapping, new, home, site, products, source_categories):
     if not isinstance(new_ids, list) or len(set(new_ids)) != len(new_ids) or set(new_ids) - product_ids:
         raise ValueError("new-products.json must contain unique, known product_ids")
     sections = home.get("sections")
-    if not isinstance(sections, list) or [s.get("type") for s in sections] != list(allowed_order := ("hero", "categories", "new_products", "banner", "featured", "catalogue")):
+    allowed_order = ["hero", "categories", "banner", "new_products", "featured", "catalogue"]
+    if not isinstance(sections, list) or [s.get("type") for s in sections] != allowed_order:
         raise ValueError(f"homepage-fancy.json sections must appear once in this order: {', '.join(allowed_order)}")
     for section in sections:
         if "enabled" in section and not isinstance(section["enabled"], bool):
@@ -243,10 +264,13 @@ def validate_config(mapping, new, home, site, products, source_categories):
         if section.get("link") and section["link"] not in {"all-products", "categories", "new", *routes}:
             raise ValueError(f"Unknown homepage link {section['link']}")
         if section["type"] == "featured":
-            if not isinstance(section.get("product_ids"), list) or set(section["product_ids"]) - product_ids:
-                raise ValueError("featured product_ids must be known IDs")
-            if not isinstance(section.get("category_ids"), list) or set(section["category_ids"]) - routes:
-                raise ValueError("featured category_ids must be known slugs")
+            ranges = section.get("ranges")
+            if not isinstance(ranges, list):
+                raise ValueError("featured.ranges must be an array")
+            for item in ranges:
+                if not isinstance(item, dict) or any(not isinstance(item.get(key), str) or not item[key].strip() for key in ("title", "image", "destination")):
+                    raise ValueError("Each featured range needs a title, image and category destination")
+                asset(item["image"], f"Featured range {item['title']} image")
     external_url(site.get("catalogue_url"), "catalogue_url")
     external_url(site.get("logo_url"), "logo_url")
     asset(site.get("logo_image"), "logo_image")
@@ -375,7 +399,10 @@ def main():
     categories, category_nodes, assignments, taxonomy_report = build_taxonomy(products, source_categories, product_index, mapping)
     category_menu = build_category_menu(site["category_menu"], categories, category_nodes)
     by_id = {p["id"]: p for p in products}
-    category_by_id = {c["id"]: c for c in categories}
+    featured = next(section for section in home["sections"] if section["type"] == "featured")
+    for item in featured["ranges"]:
+        if item["destination"] not in category_nodes:
+            raise ValueError(f"Unknown category destination for featured range {item['title']}: {item['destination']}")
     diagnostics = {"stripped_content_links": 0, "omitted_internal_content_links": []}
     routes = {
         "home": "index.html", "categories": "categories/index.html",
@@ -388,6 +415,8 @@ def main():
     contact_source = next((x for x in source_pages if x.get("url") == "/Contact-Us/"), None)
     about_source = next((x for x in source_pages if x.get("url") == "/About-Dala/"), None)
     warnings = []
+    new_section = next(section for section in home["sections"] if section["type"] == "new_products")
+    home_new_ids = resolve_home_product_ids(new_section.get("product_ids", new["product_ids"]), by_id, warnings)
     if not catalogue_url:
         warnings.append("Catalogue URL not found in source JSON or configured; catalogue links are non-clickable.")
     if not contact_source:
@@ -395,9 +424,7 @@ def main():
     if not about_source:
         warnings.append("No verified About source page exists.")
     if not new["product_ids"]:
-        warnings.append("New products collection is empty until IDs are curated.")
-    if not any(s.get("product_ids") for s in home["sections"] if s["type"] == "featured"):
-        warnings.append("Featured products are not curated; featured category links are used.")
+        warnings.append("New Products listing page is empty until IDs are curated.")
     if taxonomy_report["unmapped_product_ids"]:
         warnings.append(f"{len(taxonomy_report['unmapped_product_ids'])} products have no source category membership and remain in All Products.")
 
@@ -418,8 +445,8 @@ def main():
     def logical_route(key):
         if key in routes:
             return routes[key]
-        if key in category_by_id:
-            return category_by_id[key]["route"]
+        if key in category_nodes:
+            return category_nodes[key]["route"]
         raise ValueError(f"Unknown route key {key}")
 
     def render(route, template, **context):
@@ -487,9 +514,7 @@ def main():
 
         render(routes["home"], "home.html", title="Dala | Product catalogue",
                page_description="Explore Dala products and categories.",
-               home=home, new_cards=[card(x) for x in new["product_ids"][:12]],
-               featured_cards={s["title"]: [card(x) for x in s.get("product_ids", [])] for s in home["sections"] if s["type"] == "featured"},
-               category_by_id=category_by_id, logical_route=logical_route)
+               home=home, new_cards=[card(x) for x in home_new_ids], logical_route=logical_route)
         render(routes["categories"], "categories.html", title="Categories | Dala",
                page_description="Explore Dala product categories.")
         listing(routes["all-products"], "All Products", [p["id"] for p in products], kind="all")
@@ -546,6 +571,7 @@ def main():
         "modern_categories": len(categories), "modern_subcategories": len(category_nodes) - len(categories),
         "pages_generated": len(generated_routes), "routes": sorted(generated_routes),
         "all_products_count": len(products), "new_products_count": len(new["product_ids"]),
+        "homepage_new_products_count": len(home_new_ids),
         "listing_only_product_ids": [p["id"] for p in listing_only_products],
         "image_mode": args.image_mode, "local_images_copied": len(copied_images), "missing_local_images": missing_local_images,
         "local_product_images_copied": sum(main_url(p) in copied_images for p in products),

@@ -2,9 +2,33 @@
   "sections": [
     {"type": "hero", "image": "images/hero-shopify.jpg", "mobile_image": null, "eyebrow": "Dala catalogue", "title": "Explore Dala products", "link": "all-products", "link_label": "Explore products"},
     {"type": "categories", "title": "Explore categories"},
-    {"type": "new_products", "title": "New products", "enabled": false},
     {"type": "banner", "image": "images/banner-shopify.jpg", "mobile_image": null, "title": "Explore the full collection", "link": "all-products", "link_label": "View all products"},
-    {"type": "featured", "title": "Featured ranges", "product_ids": [], "category_ids": ["paint", "craft", "drawing"]},
-    {"type": "catalogue", "title": "Digital catalogue"}
+    {
+      "type": "new_products", "title": "New Products",
+      "product_ids": [
+        "96f539c3d8ffd459",
+        "6750331604ccfcab",
+        "f2617b66dbc23e03",
+        "6dab7424c95bfd25",
+        "2dcd31cd8f6cf520",
+        "d0602d703784f416",
+        "78974fcacf5eb9f6",
+        "5f79681184d49b77"
+      ]
+    },
+    {
+      "type": "featured", "title": "Featured Ranges",
+      "ranges": [
+        {"title": "Educational Paints", "image": "images/range-educational-paints.jpg", "destination": "paint/crafters-paints/poster-paint"},
+        {"title": "Arts & Crafts", "image": "images/range-arts-crafts.jpg", "destination": "dyes/dye-kits"},
+        {"title": "Creative Toys", "image": "images/range-creative-toys.jpg", "destination": "clay-dough/dough/dough-kits"}
+      ]
+    },
+    {
+      "type": "catalogue",
+      "title": "Explore our digital catalogue",
+      "description": "Discover our range of art, craft and creative products in one place.",
+      "image": "images/digital-catalogue-cover.png"
+    }
   ]
 }

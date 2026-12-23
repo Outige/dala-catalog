@@ -1223,6 +1223,7 @@
   ],
   "all_products_count": 813,
   "new_products_count": 0,
+  "homepage_new_products_count": 8,
   "listing_only_product_ids": [
     "3af360d59df4057a",
     "0d8ad1f9126e7d40",
@@ -4983,8 +4984,7 @@
     "stationery/pencils"
   ],
   "warnings": [
-    "New products collection is empty until IDs are curated.",
-    "Featured products are not curated; featured category links are used.",
+    "New Products listing page is empty until IDs are curated.",
     "14 products use source listing cards because detail records are unavailable."
   ],
   "untested": [
