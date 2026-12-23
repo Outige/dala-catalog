@@ -1,0 +1,42 @@
+{% assign item = product.selected_or_first_available_variant %}
+{% assign codes = product.metafields.dala.codes.value %}
+{% assign sizes = product.metafields.dala.sizes.value %}
+{% assign details = product.metafields.dala.details.value %}
+{% assign related = product.metafields.dala.related.value %}
+<div class="page-shell product-page">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ routes.root_url }}">Home</a><span aria-hidden="true">/</span><a href="{{ section.settings.all_url | default: routes.all_products_collection_url }}">All Products</a>{% for category in product.collections %}{% if category.metafields.dala.level.value == 1 %}<span aria-hidden="true">/</span><a href="{{ category.url }}">{{ category.title | escape }}</a>{% break %}{% endif %}{% endfor %}<span aria-hidden="true">/</span><span>{{ product.title | escape }}</span></nav>
+<div class="product-layout">
+<div class="product-gallery">
+<div class="product-gallery__main">
+{% if product.featured_image %}{% assign gallery_alt = product.featured_image.alt | default: product.title %}{{ product.featured_image | image_url: width: 1400 | image_tag: id: 'gallery-main', widths: '420, 700, 1050, 1400', sizes: '(min-width: 768px) 53vw, 100vw', fetchpriority: 'high', alt: gallery_alt }}
+{% else %}<span class="image-missing" role="img" aria-label="Image unavailable">Image unavailable</span>{% endif %}
+</div>
+{% if product.images.size > 1 %}<div class="gallery-thumbs" role="group" aria-label="Product images">
+{% for picture in product.images %}<button type="button" class="gallery-thumb{% if forloop.first %} is-active{% endif %}" data-gallery-src="{{ picture | image_url: width: 1400 }}" data-gallery-alt="{{ picture.alt | default: product.title | escape }}" aria-label="Show image {{ forloop.index }} of {{ forloop.length }}" aria-pressed="{{ forloop.first }}">{{ picture | image_url: width: 180 | image_tag: loading: 'lazy', alt: '' }}</button>{% endfor %}
+</div>{% endif %}
+</div>
+<div class="product-info"><p class="eyebrow">{{ section.settings.eyebrow | escape }}</p><h1>{{ product.title | escape }}</h1>
+{% if codes != blank %}<div class="product-info__block"><h2>Product codes</h2><p class="code-list">{% for code in codes %}<span>{{ code | escape }}</span>{% endfor %}</p></div>{% endif %}
+{% if product.metafields.dala.summary.value != blank %}<p class="product-summary">{{ product.metafields.dala.summary.value | escape | newline_to_br }}</p>{% endif %}
+{% if product.description != blank %}<div class="product-info__block"><h2>Description</h2><div class="rich-content">{{ product.description }}</div></div>{% endif %}
+{% if sizes != blank %}<div class="product-info__block"><h2>Available sizes and variants</h2><ul>{% for size in sizes %}<li>{{ size | escape }}</li>{% endfor %}</ul></div>{% endif %}
+{% capture category_links %}{% for category in product.collections %}{% if category.metafields.dala.level.value == 1 %}<a href="{{ category.url }}">{{ category.title | escape }}</a>{% endif %}{% endfor %}{% endcapture %}
+{% if category_links != blank %}<div class="product-info__block"><h2>Explore categories</h2><div class="inline-links">{{ category_links }}</div></div>{% endif %}
+{% unless settings.catalogue_mode %}
+<div class="product-info__block" data-purchase><p data-variant-price>{{ item.price | money }}</p>
+{% form 'product', product %}
+<label for="dala-variant">Variant</label>
+<select id="dala-variant" name="id" data-variant>
+{% for variant in product.variants %}<option value="{{ variant.id }}" data-available="{{ variant.available }}" data-price="{{ variant.price | money | escape }}"{% if variant == item %} selected{% endif %}>{{ variant.title | escape }}{% unless variant.available %} · Sold out{% endunless %}</option>{% endfor %}
+</select>
+<button type="submit" class="button button--dark" data-buy{% unless item.available %} disabled{% endunless %}>{% if item.available %}Add to cart{% else %}Sold out{% endif %}</button>
+{% endform %}
+</div>
+{% endunless %}
+</div></div>
+{% if details != blank %}<section class="product-details" aria-labelledby="details-heading"><h2 id="details-heading">Product information</h2>
+{% for detail in details %}<details{% if forloop.first %} open{% endif %}><summary>{{ detail.title | escape }}</summary><div class="rich-content">{{ detail.body }}</div></details>{% endfor %}
+</section>{% endif %}
+{% if related != blank %}<section class="related-products"><div class="section-heading"><h2>Related products</h2></div><div class="product-rail">{% for related_item in related %}{% render 'dala-card', item: related_item %}{% endfor %}</div></section>{% endif %}
+</div>
+{% schema %}{"name":"Dala product","settings":[{"type":"text","id":"eyebrow","label":"Eyebrow","default":"Dala product"},{"type":"url","id":"all_url","label":"All Products URL"}]}{% endschema %}

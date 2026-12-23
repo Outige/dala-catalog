@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="{{ canonical_url }}">
+<title>{{ page_title | escape }}{% unless page_title contains shop.name %} | {{ shop.name | escape }}{% endunless %}</title>
+{% if page_description %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+{% if settings.favicon %}<link rel="icon" href="{{ settings.favicon | image_url: width: 64 }}">{% endif %}
+{{ 'dala-theme.css' | asset_url | stylesheet_tag }}
+{{ 'dala-site.css' | asset_url | stylesheet_tag }}
+<script defer src="{{ 'dala-taxonomy.js' | asset_url }}"></script>
+<script defer src="{{ 'dala.js' | asset_url }}"></script>
+{{ content_for_header }}
+</head>
+<body data-predictive-url="{{ routes.predictive_search_url }}">
+<a class="skip-link" href="#main">Skip to content</a>
+{% sections 'header-group' %}
+<main id="main">{{ content_for_layout }}</main>
+{% sections 'footer-group' %}
+</body>
+</html>
+

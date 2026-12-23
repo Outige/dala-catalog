@@ -1,3 +1,8 @@
+- Address the general project structure and workflow: https://chatgpt.com/c/6b2c27e5-25ac-83e8-98e4-c2b271bd9fab
+    - Scraper
+    - Local built site based on config and templates
+    - Local shopify theme
+    - Local version of shopify config pulled down (sloppy)
 - Shopify form to actually work
 - Catalog image is chopped
 - Catalog hero should be clickable

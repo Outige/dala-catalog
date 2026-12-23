@@ -1,0 +1,41 @@
+[
+  {
+    "id": "gid://shopify/Page/166087884993",
+    "title": "Contact",
+    "handle": "contact",
+    "body": "",
+    "bodySummary": "",
+    "isPublished": true,
+    "publishedAt": "2026-12-06T07:17:42Z",
+    "templateSuffix": "contact",
+    "createdAt": "2026-12-06T07:17:42Z",
+    "updatedAt": "2026-12-06T07:17:42Z",
+    "metafields": []
+  },
+  {
+    "id": "gid://shopify/Page/166088966337",
+    "title": "About Dala",
+    "handle": "about",
+    "body": "<div class=\"rich-content about-content\">\n<h3>About Dala</h3>\n\n\n\nIntroduction\n<p>The Xhosa word 'dala', when translated into English means 'to bring into existence' or to create. It has also become a South African slang word for  \"making a plan\", \"getting it done\" or \"doing it your way\" which is very apt for what we do here at Dala, and what we encourage artists and crafters to do too. Do it your way!</p>\n<p>At Dala, we create products that allow artists and crafters of all ages and at all levels of proficiency the freedom to create successfully. Our products are not only formulated in the lab, but in classrooms and studios around the world.</p>\n<p>We use only the highest quality, non-toxic raw materials in our production processes to provide you with a product you can trust.</p>\n<p>Dala employs professional artists and crafters to constantly evaluate our product range, and we reserve the right to improve on the formulation of our products in order to reflect advances in science and technology.</p>\n<p> </p>\n\n\nOrigins &amp; Aims\n<p>In 1992 a small manufacturer, trading as KV Art Materials, first braved the South African market.</p>\n<p>In 1994, along with a brand new South Africa, the now familiar Dala brand was born. The mission of this young company was twofold. Firstly, to create competitively priced, high quality art materials. Secondly, to become a relevant and sustaining part of the visual arts community through education and consistent support offered to artists and crafters - from students at school level to seasoned professionals.</p>\n<p>Commitment to the production of high quality, reliable products as well as the dedication and hard work of all our staff members has proven a recipe for success. Since our launch we have grown to be a significant name in the art materials market. We currently offer the most comprehensive range of art and craft materials in South Africa and supply many distributors abroad.</p>\n<p>With ongoing advances in technology and international trends, exciting new additions are regularly being added to our range, keeping Dala on par with international standards - both in the quality and variety of our products.</p>\n<p>The only thing that remains unchanged, is our commitment and dedication to the arts and craft community.</p>\n<p> </p>\n\n\nCommunity Involvement\n<p>We regularly participate in events at primary and secondary educational level, involving especially disadvantaged communities in competitions, award ceremonies and recreational creative projects. We also take an active interest in the burgeoning community of talented young South African artists, and provide continued encouragement and material support to these artists. </p>\n\nFiles:\n\n<img src=\"../assets/images/site/0d962bbd1a57d090879947adf323f382fa91f6d8eb33b2c15dc17d80437e4caf.png\" alt=\"\" loading=\"lazy\"><br>Manual Of KV Art Pty Ltd - PAIA\n\n</div>",
+    "bodySummary": "About Dala Introduction The Xhosa word 'dala', when translated into English means 'to bring into existence' or to create. It has also become a Sout...",
+    "isPublished": true,
+    "publishedAt": "2026-12-06T08:07:37Z",
+    "templateSuffix": null,
+    "createdAt": "2026-12-06T08:07:37Z",
+    "updatedAt": "2026-12-06T08:07:37Z",
+    "metafields": []
+  },
+  {
+    "id": "gid://shopify/Page/166088999105",
+    "title": "Contact Us",
+    "handle": "dala-contact",
+    "body": "<div class=\"info-grid\">\n    <section><h2>Get in touch</h2>\n<p><strong>Email</strong><br><a href=\"mailto:kevin@dala.co.za\">kevin@dala.co.za</a></p>\n      <p><strong>Telephone</strong><br>+ 27 (0)21 557 8003<br>+ 27 (0)21 557 8002<br>+ 27 (0)21 557 8211<br>+27 (0)21 577 8061</p>\n      <p><strong>Business hours</strong><br>Mon - Thurs: 8.00am - 4.30pm<br>Fri: 8.00am - 4.00pm</p>\n    </section>\n    <section><h2>Physical address</h2>\n<p>16 Killarney Ave<br>Killarney Gardens<br>Milnerton, 7441<br>Western Cape, RSA</p>\n      <h2>Postal address</h2>\n<p>PO Box 430<br>Tableview, 7439<br>Western Cape, RSA</p>\n    </section>\n  </div>",
+    "bodySummary": "Get in touch Emailkevin@dala.co.za Telephone+ 27 (0)21 557 8003+ 27 (0)21 557 8002+ 27 (0)21 557 8211+27 (0)21 577 8061 Business hoursMon - Thurs: ...",
+    "isPublished": true,
+    "publishedAt": "2026-12-06T08:07:38Z",
+    "templateSuffix": null,
+    "createdAt": "2026-12-06T08:07:38Z",
+    "updatedAt": "2026-12-06T08:07:38Z",
+    "metafields": []
+  }
+]

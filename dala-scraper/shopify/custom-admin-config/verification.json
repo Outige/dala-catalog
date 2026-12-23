@@ -1,0 +1,604 @@
+{
+  "counts": {
+    "themeTextFiles": 41,
+    "products": 813,
+    "variants": 3103,
+    "collections": 421,
+    "fileMetadataRecords": 3228,
+    "menus": 6,
+    "pages": 3,
+    "redirects": 1,
+    "metafieldDefinitions": 7
+  },
+  "themeChecksumVerification": [
+    {
+      "file": "assets/dala-listing.js",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "assets/dala-search.js",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "assets/dala-site.css",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "assets/dala-taxonomy.js",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "assets/dala-theme.css",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "assets/dala.js",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "config/settings_data.json",
+      "verified": false,
+      "expectedBytes": "112",
+      "actualBytes": 134,
+      "expectedMd5": "b7b600fbc3d5c888df74e385b4eab3b7",
+      "actualMd5": "6c7e2e699c9ccc8c4fe49c72cd7aa5ee",
+      "semanticContentVerified": true,
+      "normalization": "Shopify returns generated comment and formatting; exported parsed JSON values"
+    },
+    {
+      "file": "config/settings_schema.json",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "layout/theme.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "locales/en.default.json",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/dala-404.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/dala-cart.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/dala-catalogue-link.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/dala-categories.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/dala-featured.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/dala-footer.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/dala-header.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/dala-hero.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/dala-listing.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/dala-new-products.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/dala-page.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/dala-password.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/dala-product.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/dala-promo.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/footer-group.json",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "sections/header-group.json",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "snippets/dala-card.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "snippets/dala-contact.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "snippets/dala-next.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "snippets/dala-picture.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "templates/404.json",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "templates/cart.json",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "templates/collection.dala-index.liquid",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "templates/collection.json",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "templates/collection.new.json",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "templates/index.json",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "templates/list-collections.json",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "templates/page.json",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "templates/password.json",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "templates/product.json",
+      "verified": true,
+      "normalization": "API body"
+    },
+    {
+      "file": "templates/search.json",
+      "verified": true,
+      "normalization": "Shopify comment header removed"
+    }
+  ],
+  "allProductHandlesUnique": true,
+  "variantReferencesAndCountsMatch": true,
+  "collectionMembershipCountsAndReferencesMatch": true,
+  "allCollectionsManual": true,
+  "themeImageReferences": [
+    "dala-sync-banner-shopify.jpg",
+    "dala-sync-category-brushes.jpg",
+    "dala-sync-category-canvas-paper.jpg",
+    "dala-sync-category-clay-dough.jpg",
+    "dala-sync-category-craft.jpg",
+    "dala-sync-category-decoupage.jpg",
+    "dala-sync-category-drawing.jpg",
+    "dala-sync-category-dyes.jpg",
+    "dala-sync-category-kids.jpg",
+    "dala-sync-category-paint.jpg",
+    "dala-sync-category-stationery.jpg",
+    "dala-sync-category-tools.jpg",
+    "dala-sync-dala-favicon.png",
+    "dala-sync-dala-logo-white.png",
+    "dala-sync-digital-catalogue-cover.png",
+    "dala-sync-hero-shopify.jpg",
+    "dala-sync-range-arts-crafts.jpg",
+    "dala-sync-range-creative-toys.jpg",
+    "dala-sync-range-educational-paints.jpg"
+  ],
+  "unresolvedThemeImageReferences": [],
+  "unresolvedMenuResources": [],
+  "variantDeliveryProfileAndPublicationCount": 3103,
+  "variantDeliveryProfiles": {
+    "General profile": 3103
+  },
+  "variantInventoryPolicyCounts": {
+    "DENY": 3103
+  },
+  "variantTrackedCounts": {
+    "true": 3103
+  },
+  "variantPriceCounts": {
+    "0.00": 3103
+  },
+  "variantAvailableInventoryCounts": {
+    "0": 3103
+  },
+  "exportFiles": [
+    {
+      "file": "README.md",
+      "bytes": 5793,
+      "sha256": "5ced956d4019bd73b695d01725697d5ff5b25654cd71dbb365c03db85cb4bfbd"
+    },
+    {
+      "file": "assets/dala-listing.js",
+      "bytes": 1417,
+      "sha256": "fb51ba78fe511e6792fb85be405142851c1cb51f2c6e6c9bbc7d425d0c847bb4"
+    },
+    {
+      "file": "assets/dala-search.js",
+      "bytes": 8061,
+      "sha256": "f51d123f8e62bd2977a4731c6c310859f3cbda28eac18ad7a961f786fa021739"
+    },
+    {
+      "file": "assets/dala-site.css",
+      "bytes": 27537,
+      "sha256": "548b6a5cbf94441e73ec76c451ab39f6058c5502b64a754764db1471d65ff192"
+    },
+    {
+      "file": "assets/dala-taxonomy.js",
+      "bytes": 30849,
+      "sha256": "1c017027ac35ebce55f8a747e7437cb776e4d605dfa069c006dcb10ef076ffa6"
+    },
+    {
+      "file": "assets/dala-theme.css",
+      "bytes": 470,
+      "sha256": "549f1d9281594112952c388963e290e57baf82d78f6b5bb92b690f8140c6fb56"
+    },
+    {
+      "file": "assets/dala.js",
+      "bytes": 20024,
+      "sha256": "e2b61e45f99279f04aaa8851f8e420c3d23b46b5cd64b899b888f07d506645f4"
+    },
+    {
+      "file": "config/settings_data.json",
+      "bytes": 134,
+      "sha256": "1af54894242b51a8dd3de1d4da80bfc32a46bf463aedd2232d596222b3025f0c"
+    },
+    {
+      "file": "config/settings_schema.json",
+      "bytes": 760,
+      "sha256": "d314f7a4392219b3aa3329bea9b7ba68c75c8bd4d7f418a934a5f86543a4e1dd"
+    },
+    {
+      "file": "layout/theme.liquid",
+      "bytes": 1049,
+      "sha256": "8fee73e7462cfb5e373da73b808dbbeae6cae2fd9ac64a1abc5d1f71c30d2c83"
+    },
+    {
+      "file": "locales/en.default.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "file": "sections/dala-404.liquid",
+      "bytes": 192,
+      "sha256": "327226a84e586974aaac8c9841c50bf0f1a6c7dc6ba1b85b5e9dcb626fbd549e"
+    },
+    {
+      "file": "sections/dala-cart.liquid",
+      "bytes": 825,
+      "sha256": "45643431e260e168f3a3bf989f491200cd015efc0b39bd5fe7b9e8e73033495b"
+    },
+    {
+      "file": "sections/dala-catalogue-link.liquid",
+      "bytes": 1330,
+      "sha256": "c63930e8cd7264c857bf98f0cbac8b62747c3707921e53ea9ece9a81e008d396"
+    },
+    {
+      "file": "sections/dala-categories.liquid",
+      "bytes": 2481,
+      "sha256": "edd13479dbfcab5a31be969f044b975f26eae432cbcd6870ad6229e66035fdf3"
+    },
+    {
+      "file": "sections/dala-featured.liquid",
+      "bytes": 1035,
+      "sha256": "1288a3f672182d7119b9e903cb98a01fbc586aee11f428ec3bb7f3b9b58224f5"
+    },
+    {
+      "file": "sections/dala-footer.liquid",
+      "bytes": 1940,
+      "sha256": "bd3f19b95333c51c6832b37d94318639a901e4d2609b9d2fdb4420d8835c0b5a"
+    },
+    {
+      "file": "sections/dala-header.liquid",
+      "bytes": 2987,
+      "sha256": "55b1420a0395ed85da4f3ac4946b149052382f07e2860a2bddc2f31ca902f1b4"
+    },
+    {
+      "file": "sections/dala-hero.liquid",
+      "bytes": 1029,
+      "sha256": "4b8a2daa8b0c1b5a96d0887ed1797828f5f220e4798f5e7ec36e4057679a6268"
+    },
+    {
+      "file": "sections/dala-listing.liquid",
+      "bytes": 10490,
+      "sha256": "65bae01a541c7c263cc51fee2b5c4c07ee3458244607bfcfab803b492f29f1be"
+    },
+    {
+      "file": "sections/dala-new-products.liquid",
+      "bytes": 1207,
+      "sha256": "b6526b94e728feb4ec407260f866f23d7f592f5cf8848c34a0bd76aae0c823d5"
+    },
+    {
+      "file": "sections/dala-page.liquid",
+      "bytes": 970,
+      "sha256": "145bd03c4b0361ff2bbbaeb23b4967fb6fc035c88ea6dd49420dc5cc1fda1f02"
+    },
+    {
+      "file": "sections/dala-password.liquid",
+      "bytes": 399,
+      "sha256": "659e8f2c01189ec4acb5cab2a12f421c09abef269e156d5c911005b8e561cbe5"
+    },
+    {
+      "file": "sections/dala-product.liquid",
+      "bytes": 4812,
+      "sha256": "99a08b5458df504a79f37edd2f151591c030307f6b05be1fe2ed228689922413"
+    },
+    {
+      "file": "sections/dala-promo.liquid",
+      "bytes": 834,
+      "sha256": "ef47e0f3abd62e8b027d4e27c22c5d5f25667961c9244d4f33de201cccf82932"
+    },
+    {
+      "file": "sections/footer-group.json",
+      "bytes": 1019,
+      "sha256": "cf297a640dd1d4ba8ce654122a3c6090c9915646aba2c55ba9a257b7446c57cd"
+    },
+    {
+      "file": "sections/header-group.json",
+      "bytes": 279,
+      "sha256": "38e2390eadc1b67459ff7e76e919960e896f04aad1a60e25d5cf0be32754bf10"
+    },
+    {
+      "file": "snippets/dala-card.liquid",
+      "bytes": 769,
+      "sha256": "f1c623afd42fb8715528fcc06e750b9a303b9e02d2ef63192c856a85a2960434"
+    },
+    {
+      "file": "snippets/dala-contact.liquid",
+      "bytes": 2660,
+      "sha256": "35eda940eb794ef0f5f47737fd1e38b10e65ef77aef663654574de91b8dbb48a"
+    },
+    {
+      "file": "snippets/dala-next.liquid",
+      "bytes": 277,
+      "sha256": "8474368d01a460b605f73864a07aeed970a96820ab8c3ff0ab60aad651c5445c"
+    },
+    {
+      "file": "snippets/dala-picture.liquid",
+      "bytes": 793,
+      "sha256": "d7e37c64c8c243f896099fd219e1a7007f398e9bc2f6b11edf1dc454d9230723"
+    },
+    {
+      "file": "store-config/apps.json",
+      "bytes": 4612,
+      "sha256": "eda3b24522a8648c7c26da853d3d230c26e57f286c6c7fcc7db28ac120f7ba5b"
+    },
+    {
+      "file": "store-config/blogs.json",
+      "bytes": 147,
+      "sha256": "512d826de81f42efc8acc33575d153bcea4f8362f0a939d5dab6f41b4fe4af91"
+    },
+    {
+      "file": "store-config/catalogue/products.jsonl",
+      "bytes": 3017125,
+      "sha256": "8bda506b70a1fb47eecf9a013cd832262c698e02bea51c9d8c61befb5e902200"
+    },
+    {
+      "file": "store-config/catalogue/variants.jsonl",
+      "bytes": 3104649,
+      "sha256": "af4f1738473a6e2c1b22307aba17077bdb03997e679d12c67d8a560b05919425"
+    },
+    {
+      "file": "store-config/checkout-settings.json",
+      "bytes": 984,
+      "sha256": "3fd4b71c530e62de76e82cee1ed125e876e04d315c0e5054570d6371604fdf1b"
+    },
+    {
+      "file": "store-config/collections.json",
+      "bytes": 872047,
+      "sha256": "c78bb86610608f9decd475113372bf3264a48883fea1eb122334940e60a8553c"
+    },
+    {
+      "file": "store-config/commerce-settings.json",
+      "bytes": 102,
+      "sha256": "854402c3e88266823e4f6588028bce64e452a5bf5240015ff79cc2b1a9d78836"
+    },
+    {
+      "file": "store-config/files.jsonl",
+      "bytes": 1188607,
+      "sha256": "26c6ee0a39ad27f8d4101e112d5b81490f9f5841ed8f2ecd24f33698fd11ed60"
+    },
+    {
+      "file": "store-config/locations.json",
+      "bytes": 472,
+      "sha256": "80fa81b790113e00984d60ae704541a1ff3abf03bd015e83d5c039b2eeebbae1"
+    },
+    {
+      "file": "store-config/manual-settings.md",
+      "bytes": 4771,
+      "sha256": "19cc04c962a71d2a92627ada238e3e1e943e82ed3b5dd8837dcfc027019a26f0"
+    },
+    {
+      "file": "store-config/markets.json",
+      "bytes": 646,
+      "sha256": "def10f6cb2834c096765b2ae2ae3cf184645c41758bbae08120445ad33607863"
+    },
+    {
+      "file": "store-config/metafield-definitions.json",
+      "bytes": 9042,
+      "sha256": "42d3861179ca5bab41881f5e45bf04c5272e9eb00aac1c6adbc00b9c546b92a2"
+    },
+    {
+      "file": "store-config/metaobjects.json",
+      "bytes": 11710,
+      "sha256": "85fd77849c85f49141f9c1648504e3fd439caa5590562d5e2cd506f45b7815dc"
+    },
+    {
+      "file": "store-config/navigation.json",
+      "bytes": 19760,
+      "sha256": "1b8752e9345bb3d3fa2329c842002d3a1bd92b5953548df87ade3ca9b5fd4b7b"
+    },
+    {
+      "file": "store-config/pages.json",
+      "bytes": 4914,
+      "sha256": "f0174c7bc94bb4d92e094d763ae9e311be77439a40cd7d411b53d2e246658f38"
+    },
+    {
+      "file": "store-config/policies.json",
+      "bytes": 16066,
+      "sha256": "c6326efc15d735c6ccf2d135906b4c2f5d40440911fb0f53b8421148812ff7b3"
+    },
+    {
+      "file": "store-config/privacy-settings.json",
+      "bytes": 59386,
+      "sha256": "14bfefb72f3ebfa2eb11c70a87baee840c2424e023d3d3c4e4d63aeacf2e11cc"
+    },
+    {
+      "file": "store-config/publications.json",
+      "bytes": 841,
+      "sha256": "d6b21e6a2d41d2b12ac232a524a6aae2577f19c3a2dfbd288be5f84078296ac9"
+    },
+    {
+      "file": "store-config/redirects.json",
+      "bytes": 134,
+      "sha256": "ed75fb24f298d00551cbafd32e22c4cb19c84daded574781e7a99fe44e51d5e1"
+    },
+    {
+      "file": "store-config/shipping.json",
+      "bytes": 5043,
+      "sha256": "1a14c8736c2add1d07a4d684c5567ec3ddfacda9ab53ed2781dfce7fb3703853"
+    },
+    {
+      "file": "store-config/shop-metafields.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "store-config/store-settings.json",
+      "bytes": 3045,
+      "sha256": "6c6b47646311265a75b8243ee5a5fa52e8c746bd76ebab2d902a1f9071ef3e5d"
+    },
+    {
+      "file": "templates/404.json",
+      "bytes": 120,
+      "sha256": "0749e4d2af0f951244efc0cd9cabbd04142337702916e87745aff34cb9ebc2e7"
+    },
+    {
+      "file": "templates/cart.json",
+      "bytes": 121,
+      "sha256": "e6cec8ef17059e9cf2b61cea639c32e5e7525e54f39b5b890876eeab487caec0"
+    },
+    {
+      "file": "templates/collection.dala-index.liquid",
+      "bytes": 837,
+      "sha256": "220ef467579b1534dcd475a6dab34860b4911630ef919096c2712946c4ba305a"
+    },
+    {
+      "file": "templates/collection.json",
+      "bytes": 164,
+      "sha256": "2f4f6ec1ef076b3b2acf267bc4d1642626125bc56ad6d11c2777285db34cb366"
+    },
+    {
+      "file": "templates/collection.new.json",
+      "bytes": 229,
+      "sha256": "397c898867c5676a99d677b98d927fd25e6f7c28e5da636187964bd31d3c37d2"
+    },
+    {
+      "file": "templates/index.json",
+      "bytes": 6740,
+      "sha256": "d1a78de646eec3e325268359c888c8a75d96213261dae9d41fe4be6ed81b39e0"
+    },
+    {
+      "file": "templates/list-collections.json",
+      "bytes": 3221,
+      "sha256": "5e91bd5550504fbcd241e792fcf2a2faa3e295df1f29366e54872532f1121a9a"
+    },
+    {
+      "file": "templates/page.json",
+      "bytes": 121,
+      "sha256": "3af5e2fe55241d30ca09ac239e26ea6f946925d4247552f1b18ce05d4e0ec9c1"
+    },
+    {
+      "file": "templates/password.json",
+      "bytes": 125,
+      "sha256": "96aea2a90e41bbeb60692ba077a87ab1bdcb68cb55f72f07d9d0e249e34a4eae"
+    },
+    {
+      "file": "templates/product.json",
+      "bytes": 532,
+      "sha256": "c654c630d39f22b53fad6f0b6e63ebed109b702c00dbea2a33b41418285c4c19"
+    },
+    {
+      "file": "templates/search.json",
+      "bytes": 199,
+      "sha256": "88beaa72c3ba7b0f14e76b74f782cc09a11289cef70e66322b5c9a98b1ae6334"
+    },
+    {
+      "file": "theme-manifest.json",
+      "bytes": 9085,
+      "sha256": "4c2119b1a3b90d2c3d23d144a53f5e1e39498a9a05c95c51294c72e6f5ca7fb3"
+    }
+  ],
+  "textOnly": true,
+  "sourceRecheckedAtEnd": {
+    "themeRole": "MAIN",
+    "themeFileChecksumsUnchanged": true,
+    "productCount": 813,
+    "variantCount": 3103,
+    "collectionCount": 421
+  },
+  "settingsDataConfirmedByThemeShell": true
+}

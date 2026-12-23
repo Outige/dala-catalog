@@ -1,0 +1,120 @@
+{
+  "id": "gid://shopify/Shop/88558174401",
+  "name": "dala3.0",
+  "myshopifyDomain": "dala3-0-azfrqzqn.myshopify.com",
+  "url": "https://dala3-0-azfrqzqn.myshopify.com",
+  "description": null,
+  "email": "tieg@dala.co.za",
+  "contactEmail": "tieg@dala.co.za",
+  "currencyCode": "ZAR",
+  "enabledPresentmentCurrencies": [
+    "ZAR"
+  ],
+  "ianaTimezone": "America/New_York",
+  "timezoneOffset": "-0500",
+  "timezoneAbbreviation": "EST",
+  "unitSystem": "METRIC_SYSTEM",
+  "weightUnit": "KILOGRAMS",
+  "taxesIncluded": true,
+  "taxShipping": false,
+  "customerAccounts": "OPTIONAL",
+  "customerAccountsV2": {
+    "customerAccountsVersion": "NEW_CUSTOMER_ACCOUNTS",
+    "loginLinksVisibleOnStorefrontAndCheckout": true,
+    "loginRequiredAtCheckout": false,
+    "url": "https://shopify.com/88558174401/account"
+  },
+  "orderNumberFormatPrefix": "#",
+  "orderNumberFormatSuffix": "",
+  "marketingSmsConsentEnabledAtCheckout": false,
+  "transactionalSmsDisabled": true,
+  "checkoutApiSupported": false,
+  "setupRequired": false,
+  "shipsToCountries": [
+    "ZA"
+  ],
+  "currencyFormats": {
+    "moneyFormat": "R {{amount}}",
+    "moneyWithCurrencyFormat": "R {{amount}} ZAR",
+    "moneyInEmailsFormat": "R {{amount}}",
+    "moneyWithCurrencyInEmailsFormat": "R {{amount}} ZAR"
+  },
+  "primaryDomain": {
+    "id": "gid://shopify/Domain/160358170817",
+    "host": "dala3-0-azfrqzqn.myshopify.com",
+    "url": "https://dala3-0-azfrqzqn.myshopify.com",
+    "sslEnabled": true,
+    "localization": {
+      "country": null,
+      "defaultLocale": "en",
+      "alternateLocales": []
+    }
+  },
+  "plan": {
+    "publicDisplayName": "Development",
+    "partnerDevelopment": true,
+    "shopifyPlus": false
+  },
+  "shopAddress": {
+    "company": null,
+    "address1": null,
+    "address2": null,
+    "city": null,
+    "province": null,
+    "provinceCode": null,
+    "country": "South Africa",
+    "countryCodeV2": "ZA",
+    "zip": null,
+    "phone": null
+  },
+  "paymentSettings": {
+    "supportedDigitalWallets": []
+  },
+  "features": {
+    "storefront": true,
+    "captcha": true,
+    "giftCards": true,
+    "marketDrivenShipping": true
+  },
+  "shopLocales": [
+    {
+      "locale": "en",
+      "name": "English",
+      "primary": true,
+      "published": true
+    }
+  ],
+  "currencySettings": [],
+  "searchFilters": {
+    "productAvailability": [
+      {
+        "label": "Unavailable on all channels",
+        "value": "unavailable"
+      },
+      {
+        "label": "Available on ChatGPT",
+        "value": "chatgpt-commerce:visible"
+      },
+      {
+        "label": "Unavailable on ChatGPT",
+        "value": "chatgpt-commerce:hidden"
+      },
+      {
+        "label": "Available on Online Store",
+        "value": "online_store:visible"
+      },
+      {
+        "label": "Unavailable on Online Store",
+        "value": "online_store:hidden"
+      },
+      {
+        "label": "Available on Point of Sale",
+        "value": "pos:visible"
+      },
+      {
+        "label": "Unavailable on Point of Sale",
+        "value": "pos:hidden"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Dala 3.0 Catalogue",
+    "theme_author": "Dala",
+    "theme_version": "1.0.0",
+    "theme_support_email": "kevin@dala.co.za",
+    "theme_documentation_url": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes"
+  },
+  {
+    "name": "Catalogue Mode",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "catalogue_mode",
+        "label": "Enable Catalogue Mode",
+        "default": true,
+        "info": "Hides prices and purchasing controls. Keep inventory at zero while showcasing products."
+      }
+    ]
+  },
+  {
+    "name": "Branding",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "Favicon"
+      }
+    ]
+  }
+]
+

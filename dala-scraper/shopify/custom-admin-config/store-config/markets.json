@@ -1,0 +1,29 @@
+[
+  {
+    "id": "gid://shopify/Market/85899182273",
+    "name": "South Africa",
+    "handle": "za",
+    "status": "ACTIVE",
+    "type": "REGION",
+    "currencySettings": null,
+    "conditions": {
+      "conditionTypes": [
+        "REGION"
+      ],
+      "regionsCondition": {
+        "applicationLevel": "SPECIFIED",
+        "regions": [
+          {
+            "__typename": "MarketRegionCountry",
+            "id": "gid://shopify/MarketRegionCountry/4122208829633",
+            "name": "South Africa",
+            "code": "ZA"
+          }
+        ]
+      }
+    },
+    "priceInclusions": null,
+    "webPresences": [],
+    "metafields": []
+  }
+]

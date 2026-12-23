@@ -1,0 +1,445 @@
+{
+  "definitions": [
+    {
+      "id": "gid://shopify/MetaobjectDefinition/34517418177",
+      "name": "Knowledge Base Facts",
+      "type": "shopify--knowledge-base-fact",
+      "description": "Knowledge base facts inferred and suggested for a shop.",
+      "displayNameKey": "title",
+      "fieldDefinitions": [
+        {
+          "key": "external_id",
+          "name": "External ID",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "id",
+            "category": "ID"
+          },
+          "validations": []
+        },
+        {
+          "key": "published",
+          "name": "Published",
+          "description": null,
+          "required": true,
+          "type": {
+            "name": "boolean",
+            "category": "TRUE_FALSE"
+          },
+          "validations": []
+        },
+        {
+          "key": "category",
+          "name": "Category",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "single_line_text_field",
+            "category": "TEXT"
+          },
+          "validations": [
+            {
+              "name": "choices",
+              "type": "list.single_line_text_field",
+              "value": "[\"basic_info\",\"brand_info\",\"second_hand_info\",\"business_info\",\"shipping_info\",\"payment_info\",\"customer_service_info\",\"gift_services_info\",\"return_warranty_info\",\"company_policies_info\",\"business_dna\"]"
+            }
+          ]
+        },
+        {
+          "key": "source",
+          "name": "Source",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "single_line_text_field",
+            "category": "TEXT"
+          },
+          "validations": [
+            {
+              "name": "choices",
+              "type": "list.single_line_text_field",
+              "value": "[\"storefront\",\"manual\",\"admin\"]"
+            }
+          ]
+        },
+        {
+          "key": "title",
+          "name": "Title",
+          "description": null,
+          "required": true,
+          "type": {
+            "name": "single_line_text_field",
+            "category": "TEXT"
+          },
+          "validations": []
+        },
+        {
+          "key": "value_string",
+          "name": "Value String",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "multi_line_text_field",
+            "category": "TEXT"
+          },
+          "validations": []
+        },
+        {
+          "key": "value_string_list",
+          "name": "Value String List",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "list.single_line_text_field",
+            "category": "TEXT"
+          },
+          "validations": []
+        },
+        {
+          "key": "value_boolean",
+          "name": "Value Boolean",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "boolean",
+            "category": "TRUE_FALSE"
+          },
+          "validations": []
+        },
+        {
+          "key": "value_number",
+          "name": "Value Number",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "number_decimal",
+            "category": "NUMBER"
+          },
+          "validations": []
+        },
+        {
+          "key": "value_reference",
+          "name": "Value Reference",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "single_line_text_field",
+            "category": "TEXT"
+          },
+          "validations": []
+        },
+        {
+          "key": "references",
+          "name": "References",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "list.single_line_text_field",
+            "category": "TEXT"
+          },
+          "validations": []
+        },
+        {
+          "key": "suggested_value_string",
+          "name": "Suggested Value String",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "multi_line_text_field",
+            "category": "TEXT"
+          },
+          "validations": []
+        },
+        {
+          "key": "suggested_value_string_list",
+          "name": "Suggested Value String List",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "list.single_line_text_field",
+            "category": "TEXT"
+          },
+          "validations": []
+        },
+        {
+          "key": "suggested_value_boolean",
+          "name": "Suggested Value Boolean",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "boolean",
+            "category": "TRUE_FALSE"
+          },
+          "validations": []
+        },
+        {
+          "key": "suggested_value_number",
+          "name": "Suggested Value Number",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "number_decimal",
+            "category": "NUMBER"
+          },
+          "validations": []
+        },
+        {
+          "key": "suggested_value_reference",
+          "name": "Suggested Value Reference",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "single_line_text_field",
+            "category": "TEXT"
+          },
+          "validations": []
+        },
+        {
+          "key": "suggested_references",
+          "name": "Suggested References",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "list.single_line_text_field",
+            "category": "TEXT"
+          },
+          "validations": []
+        },
+        {
+          "key": "suggestion_state",
+          "name": "Suggestion State",
+          "description": null,
+          "required": false,
+          "type": {
+            "name": "single_line_text_field",
+            "category": "TEXT"
+          },
+          "validations": []
+        }
+      ],
+      "metaobjectsCount": 2,
+      "access": {
+        "admin": "PUBLIC_READ_WRITE",
+        "storefront": "NONE",
+        "customerAccount": "NONE"
+      },
+      "capabilities": {
+        "onlineStore": {
+          "enabled": false
+        },
+        "publishable": {
+          "enabled": false
+        },
+        "renderable": {
+          "enabled": false
+        },
+        "translatable": {
+          "enabled": false
+        }
+      }
+    }
+  ],
+  "entries": [
+    {
+      "id": "gid://shopify/Metaobject/528744087745",
+      "handle": "privacy_policy",
+      "type": "shopify--knowledge-base-fact",
+      "displayName": "Privacy policy",
+      "fields": [
+        {
+          "key": "external_id",
+          "type": "id",
+          "value": "privacy_policy"
+        },
+        {
+          "key": "published",
+          "type": "boolean",
+          "value": "true"
+        },
+        {
+          "key": "category",
+          "type": "single_line_text_field",
+          "value": "company_policies_info"
+        },
+        {
+          "key": "source",
+          "type": "single_line_text_field",
+          "value": "admin"
+        },
+        {
+          "key": "title",
+          "type": "single_line_text_field",
+          "value": "Privacy policy"
+        },
+        {
+          "key": "value_string",
+          "type": "multi_line_text_field",
+          "value": null
+        },
+        {
+          "key": "value_string_list",
+          "type": "list.single_line_text_field",
+          "value": null
+        },
+        {
+          "key": "value_boolean",
+          "type": "boolean",
+          "value": null
+        },
+        {
+          "key": "value_number",
+          "type": "number_decimal",
+          "value": null
+        },
+        {
+          "key": "value_reference",
+          "type": "single_line_text_field",
+          "value": "shopify://policies/privacy-policy"
+        },
+        {
+          "key": "references",
+          "type": "list.single_line_text_field",
+          "value": null
+        },
+        {
+          "key": "suggested_value_string",
+          "type": "multi_line_text_field",
+          "value": null
+        },
+        {
+          "key": "suggested_value_string_list",
+          "type": "list.single_line_text_field",
+          "value": null
+        },
+        {
+          "key": "suggested_value_boolean",
+          "type": "boolean",
+          "value": null
+        },
+        {
+          "key": "suggested_value_number",
+          "type": "number_decimal",
+          "value": null
+        },
+        {
+          "key": "suggested_value_reference",
+          "type": "single_line_text_field",
+          "value": null
+        },
+        {
+          "key": "suggested_references",
+          "type": "list.single_line_text_field",
+          "value": null
+        },
+        {
+          "key": "suggestion_state",
+          "type": "single_line_text_field",
+          "value": null
+        }
+      ],
+      "createdAt": "2026-12-06T07:17:43Z",
+      "updatedAt": "2026-12-06T07:17:43Z"
+    },
+    {
+      "id": "gid://shopify/Metaobject/528744120513",
+      "handle": "delivery_countries",
+      "type": "shopify--knowledge-base-fact",
+      "displayName": "Delivery countries",
+      "fields": [
+        {
+          "key": "external_id",
+          "type": "id",
+          "value": "delivery_countries"
+        },
+        {
+          "key": "published",
+          "type": "boolean",
+          "value": "true"
+        },
+        {
+          "key": "category",
+          "type": "single_line_text_field",
+          "value": "shipping_info"
+        },
+        {
+          "key": "source",
+          "type": "single_line_text_field",
+          "value": "admin"
+        },
+        {
+          "key": "title",
+          "type": "single_line_text_field",
+          "value": "Delivery countries"
+        },
+        {
+          "key": "value_string",
+          "type": "multi_line_text_field",
+          "value": null
+        },
+        {
+          "key": "value_string_list",
+          "type": "list.single_line_text_field",
+          "value": null
+        },
+        {
+          "key": "value_boolean",
+          "type": "boolean",
+          "value": null
+        },
+        {
+          "key": "value_number",
+          "type": "number_decimal",
+          "value": null
+        },
+        {
+          "key": "value_reference",
+          "type": "single_line_text_field",
+          "value": "shopify://shop/shipping-countries"
+        },
+        {
+          "key": "references",
+          "type": "list.single_line_text_field",
+          "value": null
+        },
+        {
+          "key": "suggested_value_string",
+          "type": "multi_line_text_field",
+          "value": null
+        },
+        {
+          "key": "suggested_value_string_list",
+          "type": "list.single_line_text_field",
+          "value": null
+        },
+        {
+          "key": "suggested_value_boolean",
+          "type": "boolean",
+          "value": null
+        },
+        {
+          "key": "suggested_value_number",
+          "type": "number_decimal",
+          "value": null
+        },
+        {
+          "key": "suggested_value_reference",
+          "type": "single_line_text_field",
+          "value": null
+        },
+        {
+          "key": "suggested_references",
+          "type": "list.single_line_text_field",
+          "value": null
+        },
+        {
+          "key": "suggestion_state",
+          "type": "single_line_text_field",
+          "value": null
+        }
+      ],
+      "createdAt": "2026-12-06T07:17:48Z",
+      "updatedAt": "2026-12-06T07:17:48Z"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "gid://shopify/Location/99077783745",
+    "name": "Shop location",
+    "isActive": true,
+    "fulfillsOnlineOrders": true,
+    "shipsInventory": true,
+    "isFulfillmentService": false,
+    "address": {
+      "address1": null,
+      "address2": null,
+      "city": null,
+      "province": null,
+      "provinceCode": null,
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "zip": null,
+      "phone": null
+    },
+    "metafields": []
+  }
+]

@@ -1,0 +1,5 @@
+{% doc %}
+ Progressive catalogue pagination.
+ @param {object} pagination - Shopify paginate object
+{% enddoc %}
+{% if pagination.next %}<div class="load-more-wrap"><a class="button button--outline" data-load-more href="{{ pagination.next.url }}">Load more</a></div>{% endif %}

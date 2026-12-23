@@ -1,0 +1,2238 @@
+{
+  "consentPolicies": [
+    {
+      "id": "gid://shopify/ConsentPolicy/991307301057",
+      "countryCode": "ZA",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AN",
+      "countryCode": "AN",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AC",
+      "countryCode": "AC",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AD",
+      "countryCode": "AD",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AE",
+      "countryCode": "AE",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AF",
+      "countryCode": "AF",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AG",
+      "countryCode": "AG",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AI",
+      "countryCode": "AI",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AL",
+      "countryCode": "AL",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AM",
+      "countryCode": "AM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AO",
+      "countryCode": "AO",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AQ",
+      "countryCode": "AQ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AR",
+      "countryCode": "AR",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AS",
+      "countryCode": "AS",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AT",
+      "countryCode": "AT",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AU",
+      "countryCode": "AU",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AW",
+      "countryCode": "AW",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AX",
+      "countryCode": "AX",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-AZ",
+      "countryCode": "AZ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BA",
+      "countryCode": "BA",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BB",
+      "countryCode": "BB",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BD",
+      "countryCode": "BD",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BE",
+      "countryCode": "BE",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BF",
+      "countryCode": "BF",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BG",
+      "countryCode": "BG",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BH",
+      "countryCode": "BH",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BI",
+      "countryCode": "BI",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BJ",
+      "countryCode": "BJ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BL",
+      "countryCode": "BL",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BM",
+      "countryCode": "BM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BN",
+      "countryCode": "BN",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BO",
+      "countryCode": "BO",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BQ",
+      "countryCode": "BQ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BR",
+      "countryCode": "BR",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BS",
+      "countryCode": "BS",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BT",
+      "countryCode": "BT",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BV",
+      "countryCode": "BV",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BW",
+      "countryCode": "BW",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BY",
+      "countryCode": "BY",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-BZ",
+      "countryCode": "BZ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CA",
+      "countryCode": "CA",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CAAB",
+      "countryCode": "CA",
+      "regionCode": "CAAB",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CABC",
+      "countryCode": "CA",
+      "regionCode": "CABC",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CAMB",
+      "countryCode": "CA",
+      "regionCode": "CAMB",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CANB",
+      "countryCode": "CA",
+      "regionCode": "CANB",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CANL",
+      "countryCode": "CA",
+      "regionCode": "CANL",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CANS",
+      "countryCode": "CA",
+      "regionCode": "CANS",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CANT",
+      "countryCode": "CA",
+      "regionCode": "CANT",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CANU",
+      "countryCode": "CA",
+      "regionCode": "CANU",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CAON",
+      "countryCode": "CA",
+      "regionCode": "CAON",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CAPE",
+      "countryCode": "CA",
+      "regionCode": "CAPE",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CAQC",
+      "countryCode": "CA",
+      "regionCode": "CAQC",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CASK",
+      "countryCode": "CA",
+      "regionCode": "CASK",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CAYT",
+      "countryCode": "CA",
+      "regionCode": "CAYT",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CC",
+      "countryCode": "CC",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CD",
+      "countryCode": "CD",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CF",
+      "countryCode": "CF",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CG",
+      "countryCode": "CG",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CH",
+      "countryCode": "CH",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CI",
+      "countryCode": "CI",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CK",
+      "countryCode": "CK",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CL",
+      "countryCode": "CL",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CM",
+      "countryCode": "CM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CN",
+      "countryCode": "CN",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CO",
+      "countryCode": "CO",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CR",
+      "countryCode": "CR",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CU",
+      "countryCode": "CU",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CV",
+      "countryCode": "CV",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CW",
+      "countryCode": "CW",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CX",
+      "countryCode": "CX",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CY",
+      "countryCode": "CY",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-CZ",
+      "countryCode": "CZ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-DE",
+      "countryCode": "DE",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-DJ",
+      "countryCode": "DJ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-DK",
+      "countryCode": "DK",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-DM",
+      "countryCode": "DM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-DO",
+      "countryCode": "DO",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-DZ",
+      "countryCode": "DZ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-EC",
+      "countryCode": "EC",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-EE",
+      "countryCode": "EE",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-EG",
+      "countryCode": "EG",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-EH",
+      "countryCode": "EH",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-ER",
+      "countryCode": "ER",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-ES",
+      "countryCode": "ES",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-ET",
+      "countryCode": "ET",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-FI",
+      "countryCode": "FI",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-FJ",
+      "countryCode": "FJ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-FK",
+      "countryCode": "FK",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-FM",
+      "countryCode": "FM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-FO",
+      "countryCode": "FO",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-FR",
+      "countryCode": "FR",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GA",
+      "countryCode": "GA",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GB",
+      "countryCode": "GB",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GD",
+      "countryCode": "GD",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GE",
+      "countryCode": "GE",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GF",
+      "countryCode": "GF",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GG",
+      "countryCode": "GG",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GH",
+      "countryCode": "GH",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GI",
+      "countryCode": "GI",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GL",
+      "countryCode": "GL",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GM",
+      "countryCode": "GM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GN",
+      "countryCode": "GN",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GP",
+      "countryCode": "GP",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GQ",
+      "countryCode": "GQ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GR",
+      "countryCode": "GR",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GS",
+      "countryCode": "GS",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GT",
+      "countryCode": "GT",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GU",
+      "countryCode": "GU",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GW",
+      "countryCode": "GW",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-GY",
+      "countryCode": "GY",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-HK",
+      "countryCode": "HK",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-HM",
+      "countryCode": "HM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-HN",
+      "countryCode": "HN",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-HR",
+      "countryCode": "HR",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-HT",
+      "countryCode": "HT",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-HU",
+      "countryCode": "HU",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-ID",
+      "countryCode": "ID",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-IE",
+      "countryCode": "IE",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-IL",
+      "countryCode": "IL",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-IM",
+      "countryCode": "IM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-IN",
+      "countryCode": "IN",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-IO",
+      "countryCode": "IO",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-IQ",
+      "countryCode": "IQ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-IR",
+      "countryCode": "IR",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-IS",
+      "countryCode": "IS",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-IT",
+      "countryCode": "IT",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-JE",
+      "countryCode": "JE",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-JM",
+      "countryCode": "JM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-JO",
+      "countryCode": "JO",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-JP",
+      "countryCode": "JP",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-KE",
+      "countryCode": "KE",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-KG",
+      "countryCode": "KG",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-KH",
+      "countryCode": "KH",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-KI",
+      "countryCode": "KI",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-KM",
+      "countryCode": "KM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-KN",
+      "countryCode": "KN",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-KP",
+      "countryCode": "KP",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-KR",
+      "countryCode": "KR",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-KW",
+      "countryCode": "KW",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-KY",
+      "countryCode": "KY",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-KZ",
+      "countryCode": "KZ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-LA",
+      "countryCode": "LA",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-LB",
+      "countryCode": "LB",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-LC",
+      "countryCode": "LC",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-LI",
+      "countryCode": "LI",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-LK",
+      "countryCode": "LK",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-LR",
+      "countryCode": "LR",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-LS",
+      "countryCode": "LS",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-LT",
+      "countryCode": "LT",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-LU",
+      "countryCode": "LU",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-LV",
+      "countryCode": "LV",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-LY",
+      "countryCode": "LY",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MA",
+      "countryCode": "MA",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MC",
+      "countryCode": "MC",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MD",
+      "countryCode": "MD",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-ME",
+      "countryCode": "ME",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MF",
+      "countryCode": "MF",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MG",
+      "countryCode": "MG",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MH",
+      "countryCode": "MH",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MK",
+      "countryCode": "MK",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-ML",
+      "countryCode": "ML",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MM",
+      "countryCode": "MM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MN",
+      "countryCode": "MN",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MO",
+      "countryCode": "MO",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MP",
+      "countryCode": "MP",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MQ",
+      "countryCode": "MQ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MR",
+      "countryCode": "MR",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MS",
+      "countryCode": "MS",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MT",
+      "countryCode": "MT",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MU",
+      "countryCode": "MU",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MV",
+      "countryCode": "MV",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MW",
+      "countryCode": "MW",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MX",
+      "countryCode": "MX",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MY",
+      "countryCode": "MY",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-MZ",
+      "countryCode": "MZ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-NA",
+      "countryCode": "NA",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-NC",
+      "countryCode": "NC",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-NE",
+      "countryCode": "NE",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-NF",
+      "countryCode": "NF",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-NG",
+      "countryCode": "NG",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-NI",
+      "countryCode": "NI",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-NL",
+      "countryCode": "NL",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-NO",
+      "countryCode": "NO",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-NP",
+      "countryCode": "NP",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-NR",
+      "countryCode": "NR",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-NS",
+      "countryCode": "NS",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-NU",
+      "countryCode": "NU",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-NZ",
+      "countryCode": "NZ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-OM",
+      "countryCode": "OM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-PA",
+      "countryCode": "PA",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-PE",
+      "countryCode": "PE",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-PF",
+      "countryCode": "PF",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-PG",
+      "countryCode": "PG",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-PH",
+      "countryCode": "PH",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-PK",
+      "countryCode": "PK",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-PL",
+      "countryCode": "PL",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-PM",
+      "countryCode": "PM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-PN",
+      "countryCode": "PN",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-PR",
+      "countryCode": "PR",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-PS",
+      "countryCode": "PS",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-PT",
+      "countryCode": "PT",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-PW",
+      "countryCode": "PW",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-PY",
+      "countryCode": "PY",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-QA",
+      "countryCode": "QA",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-RE",
+      "countryCode": "RE",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-RO",
+      "countryCode": "RO",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-RS",
+      "countryCode": "RS",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-RU",
+      "countryCode": "RU",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-RW",
+      "countryCode": "RW",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SA",
+      "countryCode": "SA",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SB",
+      "countryCode": "SB",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SC",
+      "countryCode": "SC",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SD",
+      "countryCode": "SD",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SE",
+      "countryCode": "SE",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SG",
+      "countryCode": "SG",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SH",
+      "countryCode": "SH",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SI",
+      "countryCode": "SI",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SJ",
+      "countryCode": "SJ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SK",
+      "countryCode": "SK",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SL",
+      "countryCode": "SL",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SM",
+      "countryCode": "SM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SN",
+      "countryCode": "SN",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SO",
+      "countryCode": "SO",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SR",
+      "countryCode": "SR",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SS",
+      "countryCode": "SS",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-ST",
+      "countryCode": "ST",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SV",
+      "countryCode": "SV",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SX",
+      "countryCode": "SX",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SY",
+      "countryCode": "SY",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-SZ",
+      "countryCode": "SZ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TA",
+      "countryCode": "TA",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TC",
+      "countryCode": "TC",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TD",
+      "countryCode": "TD",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TF",
+      "countryCode": "TF",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TG",
+      "countryCode": "TG",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TH",
+      "countryCode": "TH",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TJ",
+      "countryCode": "TJ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TK",
+      "countryCode": "TK",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TL",
+      "countryCode": "TL",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TM",
+      "countryCode": "TM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TN",
+      "countryCode": "TN",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TO",
+      "countryCode": "TO",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TR",
+      "countryCode": "TR",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TT",
+      "countryCode": "TT",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TV",
+      "countryCode": "TV",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TW",
+      "countryCode": "TW",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-TZ",
+      "countryCode": "TZ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-UA",
+      "countryCode": "UA",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-UG",
+      "countryCode": "UG",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-UM",
+      "countryCode": "UM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-US",
+      "countryCode": "US",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USAK",
+      "countryCode": "US",
+      "regionCode": "USAK",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USAL",
+      "countryCode": "US",
+      "regionCode": "USAL",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USAR",
+      "countryCode": "US",
+      "regionCode": "USAR",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USAZ",
+      "countryCode": "US",
+      "regionCode": "USAZ",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USCA",
+      "countryCode": "US",
+      "regionCode": "USCA",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USCO",
+      "countryCode": "US",
+      "regionCode": "USCO",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USCT",
+      "countryCode": "US",
+      "regionCode": "USCT",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USDC",
+      "countryCode": "US",
+      "regionCode": "USDC",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USDE",
+      "countryCode": "US",
+      "regionCode": "USDE",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USFL",
+      "countryCode": "US",
+      "regionCode": "USFL",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USGA",
+      "countryCode": "US",
+      "regionCode": "USGA",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USHI",
+      "countryCode": "US",
+      "regionCode": "USHI",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USIA",
+      "countryCode": "US",
+      "regionCode": "USIA",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USID",
+      "countryCode": "US",
+      "regionCode": "USID",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USIL",
+      "countryCode": "US",
+      "regionCode": "USIL",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USIN",
+      "countryCode": "US",
+      "regionCode": "USIN",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USKS",
+      "countryCode": "US",
+      "regionCode": "USKS",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USKY",
+      "countryCode": "US",
+      "regionCode": "USKY",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USLA",
+      "countryCode": "US",
+      "regionCode": "USLA",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USMA",
+      "countryCode": "US",
+      "regionCode": "USMA",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USMD",
+      "countryCode": "US",
+      "regionCode": "USMD",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USME",
+      "countryCode": "US",
+      "regionCode": "USME",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USMI",
+      "countryCode": "US",
+      "regionCode": "USMI",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USMN",
+      "countryCode": "US",
+      "regionCode": "USMN",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USMO",
+      "countryCode": "US",
+      "regionCode": "USMO",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USMS",
+      "countryCode": "US",
+      "regionCode": "USMS",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USMT",
+      "countryCode": "US",
+      "regionCode": "USMT",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USNC",
+      "countryCode": "US",
+      "regionCode": "USNC",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USND",
+      "countryCode": "US",
+      "regionCode": "USND",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USNE",
+      "countryCode": "US",
+      "regionCode": "USNE",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USNH",
+      "countryCode": "US",
+      "regionCode": "USNH",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USNJ",
+      "countryCode": "US",
+      "regionCode": "USNJ",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USNM",
+      "countryCode": "US",
+      "regionCode": "USNM",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USNV",
+      "countryCode": "US",
+      "regionCode": "USNV",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USNY",
+      "countryCode": "US",
+      "regionCode": "USNY",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USOH",
+      "countryCode": "US",
+      "regionCode": "USOH",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USOK",
+      "countryCode": "US",
+      "regionCode": "USOK",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USOR",
+      "countryCode": "US",
+      "regionCode": "USOR",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USPA",
+      "countryCode": "US",
+      "regionCode": "USPA",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USRI",
+      "countryCode": "US",
+      "regionCode": "USRI",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USSC",
+      "countryCode": "US",
+      "regionCode": "USSC",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USSD",
+      "countryCode": "US",
+      "regionCode": "USSD",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USTN",
+      "countryCode": "US",
+      "regionCode": "USTN",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USTX",
+      "countryCode": "US",
+      "regionCode": "USTX",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USUT",
+      "countryCode": "US",
+      "regionCode": "USUT",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USVA",
+      "countryCode": "US",
+      "regionCode": "USVA",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USVT",
+      "countryCode": "US",
+      "regionCode": "USVT",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USWA",
+      "countryCode": "US",
+      "regionCode": "USWA",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USWI",
+      "countryCode": "US",
+      "regionCode": "USWI",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USWV",
+      "countryCode": "US",
+      "regionCode": "USWV",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-USWY",
+      "countryCode": "US",
+      "regionCode": "USWY",
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-UY",
+      "countryCode": "UY",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-UZ",
+      "countryCode": "UZ",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-VA",
+      "countryCode": "VA",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-VC",
+      "countryCode": "VC",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-VE",
+      "countryCode": "VE",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-VG",
+      "countryCode": "VG",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-VI",
+      "countryCode": "VI",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-VN",
+      "countryCode": "VN",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-VU",
+      "countryCode": "VU",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-WF",
+      "countryCode": "WF",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-WS",
+      "countryCode": "WS",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-XK",
+      "countryCode": "XK",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-YE",
+      "countryCode": "YE",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-YT",
+      "countryCode": "YT",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-ZM",
+      "countryCode": "ZM",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-ZW",
+      "countryCode": "ZW",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    },
+    {
+      "id": "gid://shopify/ConsentPolicy/SD-XX",
+      "countryCode": "XX",
+      "regionCode": null,
+      "consentRequired": false,
+      "dataSaleOptOutRequired": false
+    }
+  ],
+  "privacySettings": "Not accessible: read_privacy_settings scope required."
+}

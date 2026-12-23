@@ -1,0 +1,34 @@
+[
+  {
+    "id": "gid://shopify/Publication/280452169921",
+    "autoPublish": false,
+    "supportsFuturePublishing": true,
+    "channels": [
+      {
+        "id": "gid://shopify/Channel/280452169921",
+        "handle": "online_store",
+        "name": "Online Store"
+      }
+    ],
+    "catalog": {
+      "id": "gid://shopify/AppCatalog/140123570369",
+      "title": "Channel Catalog 280452169921 for Online Store"
+    }
+  },
+  {
+    "id": "gid://shopify/Publication/280452202689",
+    "autoPublish": false,
+    "supportsFuturePublishing": false,
+    "channels": [
+      {
+        "id": "gid://shopify/Channel/280452202689",
+        "handle": "pos",
+        "name": "Point of Sale"
+      }
+    ],
+    "catalog": {
+      "id": "gid://shopify/AppCatalog/140123603137",
+      "title": "Channel Catalog 280452202689 for Point of Sale"
+    }
+  }
+]

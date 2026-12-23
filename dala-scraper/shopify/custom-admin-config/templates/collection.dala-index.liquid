@@ -1,0 +1,14 @@
+{% layout none %}
+{% paginate collection.products by 200 %}
+{"pages":{{ paginate.pages | json }},"param":{{ paginate.page_param | json }},"rows":[
+{%- for item in collection.products -%}
+{%- unless forloop.first -%},{%- endunless -%}
+{%- capture searchable -%}
+{{ item.description | strip_html }} {{ item.metafields.dala.summary.value }}
+{% for panel in item.metafields.dala.details.value %} {{ panel.body | strip_html }} {% endfor %}
+{%- endcapture -%}
+{"title":{{ item.title | json }},"url":{{ item.url | json }},"tags":{{ item.tags | json }},"categories":{{ item.collections | map: 'title' | json }},"skus":{{ item.variants | map: 'sku' | json }},"body":{{ searchable | json }},"image":{% if item.featured_image %}{{ item.featured_image | image_url: width: 540 | json }}{% else %}null{% endif %}}
+{%- endfor -%}
+]}
+{% endpaginate %}
+

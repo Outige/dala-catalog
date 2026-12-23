@@ -1,0 +1,47 @@
+{
+  "type": "footer",
+  "name": "Footer",
+  "sections": {
+    "footer": {
+      "type": "dala-footer",
+      "settings": {
+        "logo": "shopify://shop_images/dala-sync-dala-logo-white.png",
+        "copyright": "© 2027 Dala, All rights reserved.",
+        "credit": "EvenSoft",
+        "credit_url": "https://evensoft.co.za/"
+      },
+      "blocks": {
+        "explore": {
+          "type": "column",
+          "settings": {
+            "heading": "Explore",
+            "menu": "dala-footer-explore"
+          }
+        },
+        "information": {
+          "type": "column",
+          "settings": {
+            "heading": "Information",
+            "menu": "dala-footer-info"
+          }
+        },
+        "contact": {
+          "type": "column",
+          "settings": {
+            "heading": "Contact",
+            "email": "tieg@dala.co.za"
+          }
+        }
+      },
+      "block_order": [
+        "explore",
+        "information",
+        "contact"
+      ]
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}
+

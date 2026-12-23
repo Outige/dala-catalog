@@ -1,0 +1,147 @@
+{
+  "deliveryProfiles": [
+    {
+      "id": "gid://shopify/DeliveryProfile/124837560513",
+      "name": "General profile",
+      "default": true,
+      "coversAllItems": false,
+      "activeMethodDefinitionsCount": 3,
+      "originLocationCount": 1,
+      "productVariantsCount": {
+        "count": 500,
+        "precision": "AT_LEAST"
+      },
+      "profileLocationGroups": [
+        {
+          "locationGroup": {
+            "id": "gid://shopify/DeliveryLocationGroup/126785880257",
+            "locations": [
+              {
+                "id": "gid://shopify/Location/99077783745",
+                "name": "Shop location"
+              }
+            ]
+          },
+          "locationGroupZones": [
+            {
+              "zone": {
+                "id": "gid://shopify/DeliveryZone/550680625345",
+                "name": "Domestic",
+                "countries": [
+                  {
+                    "id": "gid://shopify/DeliveryCountry/1250405417153",
+                    "name": "South Africa",
+                    "code": {
+                      "countryCode": "ZA",
+                      "restOfWorld": false
+                    },
+                    "provinces": [
+                      {
+                        "code": "EC",
+                        "name": "Eastern Cape"
+                      },
+                      {
+                        "code": "FS",
+                        "name": "Free State"
+                      },
+                      {
+                        "code": "GP",
+                        "name": "Gauteng"
+                      },
+                      {
+                        "code": "NL",
+                        "name": "KwaZulu-Natal"
+                      },
+                      {
+                        "code": "LP",
+                        "name": "Limpopo"
+                      },
+                      {
+                        "code": "MP",
+                        "name": "Mpumalanga"
+                      },
+                      {
+                        "code": "NW",
+                        "name": "North West"
+                      },
+                      {
+                        "code": "NC",
+                        "name": "Northern Cape"
+                      },
+                      {
+                        "code": "WC",
+                        "name": "Western Cape"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "methodDefinitions": [
+                {
+                  "id": "gid://shopify/DeliveryMethodDefinition/1010662342849",
+                  "name": "Standard",
+                  "active": true,
+                  "description": null,
+                  "rateProvider": {
+                    "__typename": "DeliveryRateDefinition",
+                    "id": "gid://shopify/DeliveryRateDefinition/937667985601",
+                    "price": {
+                      "amount": "100.0",
+                      "currencyCode": "ZAR"
+                    }
+                  },
+                  "methodConditions": []
+                },
+                {
+                  "id": "gid://shopify/DeliveryMethodDefinition/1010662342849?source=RateRangeCondition&source_id=224582009025",
+                  "name": "Standard",
+                  "active": true,
+                  "description": null,
+                  "rateProvider": {
+                    "__typename": "DeliveryRateDefinition",
+                    "id": "gid://shopify/DeliveryRateDefinition/0?source=RateRangeCondition&source_id=224582009025",
+                    "price": {
+                      "amount": "0.0",
+                      "currencyCode": "ZAR"
+                    }
+                  },
+                  "methodConditions": [
+                    {
+                      "id": "gid://shopify/DeliveryCondition/224582009025?operator=greater_than_or_equal_to",
+                      "field": "TOTAL_PRICE",
+                      "operator": "GREATER_THAN_OR_EQUAL_TO",
+                      "conditionCriteria": {
+                        "__typename": "MoneyV2",
+                        "amount": "770.0",
+                        "currencyCode": "ZAR"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "gid://shopify/DeliveryMethodDefinition/1010662375617",
+                  "name": "Express",
+                  "active": true,
+                  "description": null,
+                  "rateProvider": {
+                    "__typename": "DeliveryRateDefinition",
+                    "id": "gid://shopify/DeliveryRateDefinition/937668018369",
+                    "price": {
+                      "amount": "150.0",
+                      "currencyCode": "ZAR"
+                    }
+                  },
+                  "methodConditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "deliveryPromiseSettings": {
+    "deliveryDatesEnabled": false,
+    "processingTime": null
+  }
+}

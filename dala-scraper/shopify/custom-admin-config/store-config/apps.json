@@ -1,0 +1,244 @@
+[
+  {
+    "id": "gid://shopify/AppInstallation/866744041665",
+    "app": {
+      "id": "gid://shopify/App/1602671",
+      "title": "Flow",
+      "handle": "flow",
+      "developerName": "Shopify",
+      "shopifyDeveloped": true,
+      "embedded": true
+    },
+    "accessScopes": [
+      {
+        "handle": "read_all_orders"
+      },
+      {
+        "handle": "read_all_subscription_contracts"
+      },
+      {
+        "handle": "read_apps"
+      },
+      {
+        "handle": "read_orders"
+      },
+      {
+        "handle": "read_own_subscription_contracts"
+      },
+      {
+        "handle": "read_users"
+      },
+      {
+        "handle": "write_orders"
+      }
+    ]
+  },
+  {
+    "id": "gid://shopify/AppInstallation/866744500417",
+    "app": {
+      "id": "gid://shopify/App/340764327937",
+      "title": "Shopify ChatGPT MCP App",
+      "handle": "shopify-chatgpt-mcp-app",
+      "developerName": "Shopify",
+      "shopifyDeveloped": true,
+      "embedded": false
+    },
+    "accessScopes": [
+      {
+        "handle": "read_rollouts"
+      },
+      {
+        "handle": "write_shipping"
+      },
+      {
+        "handle": "write_checkouts"
+      },
+      {
+        "handle": "write_metaobject_definitions"
+      },
+      {
+        "handle": "write_translations"
+      },
+      {
+        "handle": "write_inventory"
+      },
+      {
+        "handle": "write_price_rules"
+      },
+      {
+        "handle": "write_discounts"
+      },
+      {
+        "handle": "write_customers"
+      },
+      {
+        "handle": "write_locations"
+      },
+      {
+        "handle": "read_companies"
+      },
+      {
+        "handle": "write_markets"
+      },
+      {
+        "handle": "write_merchant_managed_fulfillment_orders"
+      },
+      {
+        "handle": "write_online_store_navigation"
+      },
+      {
+        "handle": "write_products"
+      },
+      {
+        "handle": "write_files"
+      },
+      {
+        "handle": "read_analytics"
+      },
+      {
+        "handle": "write_draft_orders"
+      },
+      {
+        "handle": "write_order_edits"
+      },
+      {
+        "handle": "write_marketing_events"
+      },
+      {
+        "handle": "write_fulfillments"
+      },
+      {
+        "handle": "write_publications"
+      },
+      {
+        "handle": "read_reports"
+      },
+      {
+        "handle": "write_locales"
+      },
+      {
+        "handle": "write_theme_agent.access"
+      },
+      {
+        "handle": "read_apps"
+      },
+      {
+        "handle": "write_collective.access"
+      },
+      {
+        "handle": "write_validations"
+      },
+      {
+        "handle": "write_digital_products_product"
+      },
+      {
+        "handle": "write_orders"
+      },
+      {
+        "handle": "write_checkout_branding_settings"
+      },
+      {
+        "handle": "read_all_orders"
+      },
+      {
+        "handle": "write_metaobjects"
+      },
+      {
+        "handle": "write_returns"
+      },
+      {
+        "handle": "write_themes"
+      },
+      {
+        "handle": "read_legal_policies"
+      },
+      {
+        "handle": "write_content"
+      },
+      {
+        "handle": "read_shipping"
+      },
+      {
+        "handle": "read_checkouts"
+      },
+      {
+        "handle": "read_metaobject_definitions"
+      },
+      {
+        "handle": "read_translations"
+      },
+      {
+        "handle": "read_inventory"
+      },
+      {
+        "handle": "read_price_rules"
+      },
+      {
+        "handle": "read_discounts"
+      },
+      {
+        "handle": "read_customers"
+      },
+      {
+        "handle": "read_locations"
+      },
+      {
+        "handle": "read_markets"
+      },
+      {
+        "handle": "read_merchant_managed_fulfillment_orders"
+      },
+      {
+        "handle": "read_online_store_navigation"
+      },
+      {
+        "handle": "read_products"
+      },
+      {
+        "handle": "read_files"
+      },
+      {
+        "handle": "read_draft_orders"
+      },
+      {
+        "handle": "read_order_edits"
+      },
+      {
+        "handle": "read_marketing_events"
+      },
+      {
+        "handle": "read_fulfillments"
+      },
+      {
+        "handle": "read_publications"
+      },
+      {
+        "handle": "read_locales"
+      },
+      {
+        "handle": "read_collective.access"
+      },
+      {
+        "handle": "read_validations"
+      },
+      {
+        "handle": "read_orders"
+      },
+      {
+        "handle": "read_checkout_branding_settings"
+      },
+      {
+        "handle": "read_metaobjects"
+      },
+      {
+        "handle": "read_returns"
+      },
+      {
+        "handle": "read_themes"
+      },
+      {
+        "handle": "read_content"
+      }
+    ]
+  }
+]

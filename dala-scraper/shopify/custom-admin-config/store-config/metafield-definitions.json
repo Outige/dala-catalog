@@ -1,0 +1,367 @@
+{
+  "ownerTypesChecked": [
+    "API_PERMISSION",
+    "ARTICLE",
+    "BLOG",
+    "CARTTRANSFORM",
+    "COLLECTION",
+    "COMPANY",
+    "COMPANY_LOCATION",
+    "CUSTOMER",
+    "DELIVERY_CUSTOMIZATION",
+    "DISCOUNT",
+    "DRAFTORDER",
+    "FULFILLMENT_CONSTRAINT_RULE",
+    "GIFT_CARD_TRANSACTION",
+    "LOCATION",
+    "MARKET",
+    "ORDER",
+    "ORDER_ROUTING_LOCATION_RULE",
+    "PAGE",
+    "PAYMENT_CUSTOMIZATION",
+    "PRODUCT",
+    "PRODUCTVARIANT",
+    "SELLING_PLAN",
+    "SHOP",
+    "TRANSFER",
+    "VALIDATION"
+  ],
+  "definitions": [
+    {
+      "id": "gid://shopify/MetafieldDefinition/460160008385",
+      "namespace": "dala",
+      "key": "level",
+      "name": "Catalogue category level",
+      "description": null,
+      "ownerType": "COLLECTION",
+      "type": {
+        "name": "number_integer",
+        "category": "NUMBER"
+      },
+      "access": {
+        "admin": "PUBLIC_READ_WRITE",
+        "storefront": "NONE",
+        "customerAccount": "NONE"
+      },
+      "validations": [],
+      "pinnedPosition": null,
+      "useAsCollectionCondition": false,
+      "validationStatus": "ALL_VALID",
+      "capabilities": {
+        "adminFilterable": {
+          "eligible": false,
+          "enabled": false,
+          "status": "NOT_FILTERABLE"
+        },
+        "analyticsQueryable": {
+          "eligible": false,
+          "enabled": false
+        },
+        "cartToOrderCopyable": {
+          "eligible": false,
+          "enabled": false
+        },
+        "smartCollectionCondition": {
+          "eligible": false,
+          "enabled": false
+        },
+        "uniqueValues": {
+          "eligible": true,
+          "enabled": false
+        }
+      },
+      "constraints": {
+        "key": null,
+        "values": []
+      }
+    },
+    {
+      "id": "gid://shopify/MetafieldDefinition/460157780161",
+      "namespace": "dala",
+      "key": "summary",
+      "name": "Product summary",
+      "description": null,
+      "ownerType": "PRODUCT",
+      "type": {
+        "name": "multi_line_text_field",
+        "category": "TEXT"
+      },
+      "access": {
+        "admin": "PUBLIC_READ_WRITE",
+        "storefront": "NONE",
+        "customerAccount": "NONE"
+      },
+      "validations": [],
+      "pinnedPosition": null,
+      "useAsCollectionCondition": false,
+      "validationStatus": "ALL_VALID",
+      "capabilities": {
+        "adminFilterable": {
+          "eligible": true,
+          "enabled": false,
+          "status": "NOT_FILTERABLE"
+        },
+        "analyticsQueryable": {
+          "eligible": true,
+          "enabled": false
+        },
+        "cartToOrderCopyable": {
+          "eligible": false,
+          "enabled": false
+        },
+        "smartCollectionCondition": {
+          "eligible": false,
+          "enabled": false
+        },
+        "uniqueValues": {
+          "eligible": false,
+          "enabled": false
+        }
+      },
+      "constraints": {
+        "key": null,
+        "values": []
+      }
+    },
+    {
+      "id": "gid://shopify/MetafieldDefinition/460157812929",
+      "namespace": "dala",
+      "key": "codes",
+      "name": "Displayed product codes",
+      "description": null,
+      "ownerType": "PRODUCT",
+      "type": {
+        "name": "list.single_line_text_field",
+        "category": "TEXT"
+      },
+      "access": {
+        "admin": "PUBLIC_READ_WRITE",
+        "storefront": "NONE",
+        "customerAccount": "NONE"
+      },
+      "validations": [],
+      "pinnedPosition": null,
+      "useAsCollectionCondition": false,
+      "validationStatus": "ALL_VALID",
+      "capabilities": {
+        "adminFilterable": {
+          "eligible": true,
+          "enabled": false,
+          "status": "NOT_FILTERABLE"
+        },
+        "analyticsQueryable": {
+          "eligible": true,
+          "enabled": false
+        },
+        "cartToOrderCopyable": {
+          "eligible": false,
+          "enabled": false
+        },
+        "smartCollectionCondition": {
+          "eligible": true,
+          "enabled": false
+        },
+        "uniqueValues": {
+          "eligible": false,
+          "enabled": false
+        }
+      },
+      "constraints": {
+        "key": null,
+        "values": []
+      }
+    },
+    {
+      "id": "gid://shopify/MetafieldDefinition/460157845697",
+      "namespace": "dala",
+      "key": "sizes",
+      "name": "Available sizes and variants",
+      "description": null,
+      "ownerType": "PRODUCT",
+      "type": {
+        "name": "list.single_line_text_field",
+        "category": "TEXT"
+      },
+      "access": {
+        "admin": "PUBLIC_READ_WRITE",
+        "storefront": "NONE",
+        "customerAccount": "NONE"
+      },
+      "validations": [],
+      "pinnedPosition": null,
+      "useAsCollectionCondition": false,
+      "validationStatus": "ALL_VALID",
+      "capabilities": {
+        "adminFilterable": {
+          "eligible": true,
+          "enabled": false,
+          "status": "NOT_FILTERABLE"
+        },
+        "analyticsQueryable": {
+          "eligible": true,
+          "enabled": false
+        },
+        "cartToOrderCopyable": {
+          "eligible": false,
+          "enabled": false
+        },
+        "smartCollectionCondition": {
+          "eligible": true,
+          "enabled": false
+        },
+        "uniqueValues": {
+          "eligible": false,
+          "enabled": false
+        }
+      },
+      "constraints": {
+        "key": null,
+        "values": []
+      }
+    },
+    {
+      "id": "gid://shopify/MetafieldDefinition/460157878465",
+      "namespace": "dala",
+      "key": "details",
+      "name": "Product information panels",
+      "description": null,
+      "ownerType": "PRODUCT",
+      "type": {
+        "name": "json",
+        "category": "JSON"
+      },
+      "access": {
+        "admin": "PUBLIC_READ_WRITE",
+        "storefront": "NONE",
+        "customerAccount": "NONE"
+      },
+      "validations": [],
+      "pinnedPosition": null,
+      "useAsCollectionCondition": false,
+      "validationStatus": "ALL_VALID",
+      "capabilities": {
+        "adminFilterable": {
+          "eligible": false,
+          "enabled": false,
+          "status": "NOT_FILTERABLE"
+        },
+        "analyticsQueryable": {
+          "eligible": false,
+          "enabled": false
+        },
+        "cartToOrderCopyable": {
+          "eligible": false,
+          "enabled": false
+        },
+        "smartCollectionCondition": {
+          "eligible": false,
+          "enabled": false
+        },
+        "uniqueValues": {
+          "eligible": false,
+          "enabled": false
+        }
+      },
+      "constraints": {
+        "key": null,
+        "values": []
+      }
+    },
+    {
+      "id": "gid://shopify/MetafieldDefinition/460157911233",
+      "namespace": "dala",
+      "key": "related",
+      "name": "Related products",
+      "description": null,
+      "ownerType": "PRODUCT",
+      "type": {
+        "name": "list.product_reference",
+        "category": "REFERENCE"
+      },
+      "access": {
+        "admin": "PUBLIC_READ_WRITE",
+        "storefront": "NONE",
+        "customerAccount": "NONE"
+      },
+      "validations": [],
+      "pinnedPosition": null,
+      "useAsCollectionCondition": false,
+      "validationStatus": "ALL_VALID",
+      "capabilities": {
+        "adminFilterable": {
+          "eligible": true,
+          "enabled": false,
+          "status": "NOT_FILTERABLE"
+        },
+        "analyticsQueryable": {
+          "eligible": false,
+          "enabled": false
+        },
+        "cartToOrderCopyable": {
+          "eligible": false,
+          "enabled": false
+        },
+        "smartCollectionCondition": {
+          "eligible": false,
+          "enabled": false
+        },
+        "uniqueValues": {
+          "eligible": false,
+          "enabled": false
+        }
+      },
+      "constraints": {
+        "key": null,
+        "values": []
+      }
+    },
+    {
+      "id": "gid://shopify/MetafieldDefinition/460157944001",
+      "namespace": "dala",
+      "key": "source_id",
+      "name": "Dala source product ID",
+      "description": null,
+      "ownerType": "PRODUCT",
+      "type": {
+        "name": "single_line_text_field",
+        "category": "TEXT"
+      },
+      "access": {
+        "admin": "PUBLIC_READ_WRITE",
+        "storefront": "NONE",
+        "customerAccount": "NONE"
+      },
+      "validations": [],
+      "pinnedPosition": null,
+      "useAsCollectionCondition": false,
+      "validationStatus": "ALL_VALID",
+      "capabilities": {
+        "adminFilterable": {
+          "eligible": true,
+          "enabled": false,
+          "status": "NOT_FILTERABLE"
+        },
+        "analyticsQueryable": {
+          "eligible": true,
+          "enabled": false
+        },
+        "cartToOrderCopyable": {
+          "eligible": false,
+          "enabled": false
+        },
+        "smartCollectionCondition": {
+          "eligible": true,
+          "enabled": false
+        },
+        "uniqueValues": {
+          "eligible": true,
+          "enabled": false
+        }
+      },
+      "constraints": {
+        "key": null,
+        "values": []
+      }
+    }
+  ]
+}

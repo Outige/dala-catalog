@@ -1,0 +1,30 @@
+{
+  "customerAccounts": "OPTIONAL",
+  "customerAccountsV2": {
+    "customerAccountsVersion": "NEW_CUSTOMER_ACCOUNTS",
+    "loginLinksVisibleOnStorefrontAndCheckout": true,
+    "loginRequiredAtCheckout": false,
+    "url": "https://shopify.com/88558174401/account"
+  },
+  "paymentSettings": {
+    "supportedDigitalWallets": []
+  },
+  "checkoutAndAccountsConfigurations": null,
+  "returnPolicyProfiles": [
+    {
+      "id": "gid://shopify/ReturnPolicyProfile/16103112897",
+      "name": null,
+      "default": true,
+      "updatedAt": "2026-12-06T07:17:42Z",
+      "markets": [],
+      "returnRules": null,
+      "editRules": null
+    }
+  ],
+  "unavailable": [
+    "Payment gateway/provider configuration and payout settings are not exposed by the fields available to this connection.",
+    "Delivery customizations require read_delivery_customizations.",
+    "Payment customizations require read_payment_customizations.",
+    "Checkout and accounts configurations returned null."
+  ]
+}

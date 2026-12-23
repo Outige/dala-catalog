@@ -1,0 +1,341 @@
+{
+  "shop": {
+    "name": "dala3.0",
+    "myshopifyDomain": "dala3-0-azfrqzqn.myshopify.com"
+  },
+  "theme": {
+    "id": "gid://shopify/OnlineStoreTheme/181927706817",
+    "name": "Dala 3.0 Catalogue",
+    "role": "MAIN"
+  },
+  "files": [
+    {
+      "filename": "assets/dala-listing.js",
+      "size": "1417",
+      "checksumMd5": "7d51dcb91470922517e7faa1d7f55d43",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "assets/dala-search.js",
+      "size": "8061",
+      "checksumMd5": "589a91147466152c94f29c3c15ee7869",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "assets/dala-site.css",
+      "size": "27537",
+      "checksumMd5": "8c650c97bd5a6273d4e50cfa38795011",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "assets/dala-taxonomy.js",
+      "size": "30849",
+      "checksumMd5": "1c507d3d5d6b444a98578262eed239ac",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "assets/dala-theme.css",
+      "size": "470",
+      "checksumMd5": "2a43b4c6bd7988794b8257059b2f3093",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "assets/dala.js",
+      "size": "20024",
+      "checksumMd5": "99482360e680f58b58dc19e52fb1c4d9",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "config/settings_data.json",
+      "size": "112",
+      "checksumMd5": "b7b600fbc3d5c888df74e385b4eab3b7",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "config/settings_schema.json",
+      "size": "760",
+      "checksumMd5": "3753bfbaff6dd4f5fbdbbd4207ec296a",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "layout/theme.liquid",
+      "size": "1049",
+      "checksumMd5": "1553980a79bc204f2124fcbf96595406",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "locales/en.default.json",
+      "size": "3",
+      "checksumMd5": "8a80554c91d9fca8acb82f023de02f11",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/dala-404.liquid",
+      "size": "192",
+      "checksumMd5": "63d65a96d68636a8180f86521e574e88",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/dala-cart.liquid",
+      "size": "825",
+      "checksumMd5": "b07908234f4ad3ddcd158f060a91303e",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/dala-catalogue-link.liquid",
+      "size": "1330",
+      "checksumMd5": "36fc1f55727bb8db085ef19c1e6862e0",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/dala-categories.liquid",
+      "size": "2481",
+      "checksumMd5": "f61e567b509b816786dcf29a29cf3aaa",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/dala-featured.liquid",
+      "size": "1035",
+      "checksumMd5": "3a4f1ccad21038da9c4470881d2cebd9",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/dala-footer.liquid",
+      "size": "1940",
+      "checksumMd5": "15cb28b63a5cc0b803222bb43212a74e",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/dala-header.liquid",
+      "size": "2987",
+      "checksumMd5": "208866e1d577d2f13bed8d565568fe5a",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/dala-hero.liquid",
+      "size": "1029",
+      "checksumMd5": "b8ac2132f7b4a7478ce68d3e5baa8b76",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/dala-listing.liquid",
+      "size": "10490",
+      "checksumMd5": "35f01fd203177ea6820e1b3c0f4d4df9",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/dala-new-products.liquid",
+      "size": "1207",
+      "checksumMd5": "67f126884d19885b7d4072332724a316",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/dala-page.liquid",
+      "size": "970",
+      "checksumMd5": "7b0d94c2bfbfe338d30093a13f159b0f",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/dala-password.liquid",
+      "size": "399",
+      "checksumMd5": "eb9722c5db7f9351fc0214c3a89d28a1",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/dala-product.liquid",
+      "size": "4812",
+      "checksumMd5": "1afc40cb6c2267ac183df2ecc2034e7e",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/dala-promo.liquid",
+      "size": "834",
+      "checksumMd5": "77de525fa4d56b197b41e1626424bd72",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/footer-group.json",
+      "size": "1019",
+      "checksumMd5": "171bc734ccaf0f72a36d5c89cb774867",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "sections/header-group.json",
+      "size": "279",
+      "checksumMd5": "689e333abb7e26808acfa58d9727b4a1",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "snippets/dala-card.liquid",
+      "size": "769",
+      "checksumMd5": "19f9a90725632c7a359dabdf9b9dc6f1",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "snippets/dala-contact.liquid",
+      "size": "2660",
+      "checksumMd5": "6f0111239ea6fd6ce0bfcb71e9dbcbfd",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "snippets/dala-next.liquid",
+      "size": "277",
+      "checksumMd5": "f2f9c585288273191f3c91404c8f7e31",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "snippets/dala-picture.liquid",
+      "size": "793",
+      "checksumMd5": "d06948e976038593cb8eacadeed590af",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "templates/404.json",
+      "size": "120",
+      "checksumMd5": "7cd24fd13f6b8c0332b4804fc23848a0",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "templates/cart.json",
+      "size": "121",
+      "checksumMd5": "6da6e66afee0cf9b409e28ef7b4cd0fa",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "templates/collection.dala-index.liquid",
+      "size": "837",
+      "checksumMd5": "518caf51174e152822c65e5d4f8f835b",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "templates/collection.json",
+      "size": "164",
+      "checksumMd5": "e4989f48b01692c63a73e5f7327a944b",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "templates/collection.new.json",
+      "size": "229",
+      "checksumMd5": "5f38fd76390788f14139a0f7f528e261",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "templates/index.json",
+      "size": "6740",
+      "checksumMd5": "2f770255982ff2b3ed3490886dadcc4f",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "templates/list-collections.json",
+      "size": "3221",
+      "checksumMd5": "2790f57fe3f1ba0d98ff032db3b53108",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "templates/page.json",
+      "size": "121",
+      "checksumMd5": "df6c22a3a244384f40ba834d2b0de39b",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "templates/password.json",
+      "size": "125",
+      "checksumMd5": "c41db73f2b5a5f7332c434da2df9e78e",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "templates/product.json",
+      "size": "532",
+      "checksumMd5": "d71ea67ec1983f306d4ff7ba66d60445",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    },
+    {
+      "filename": "templates/search.json",
+      "size": "199",
+      "checksumMd5": "8d384246931acc99818e2a76a36bda6d",
+      "body": {
+        "__typename": "OnlineStoreThemeFileBodyText"
+      }
+    }
+  ]
+}

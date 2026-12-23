@@ -1,0 +1,118 @@
+{
+  "sections": {
+    "categories": {
+      "type": "dala-categories",
+      "settings": {
+        "heading": "Categories",
+        "copy": "Explore Dala products by type."
+      },
+      "blocks": {
+        "cat0": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-brushes",
+            "image": "shopify://shop_images/dala-sync-category-brushes.jpg",
+            "label": "Brushes"
+          }
+        },
+        "cat1": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-canvas-paper",
+            "image": "shopify://shop_images/dala-sync-category-canvas-paper.jpg",
+            "label": "Canvas & Paper"
+          }
+        },
+        "cat2": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-clay-dough",
+            "image": "shopify://shop_images/dala-sync-category-clay-dough.jpg",
+            "label": "Clay & Dough"
+          }
+        },
+        "cat3": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-craft",
+            "image": "shopify://shop_images/dala-sync-category-craft.jpg",
+            "label": "Crafting"
+          }
+        },
+        "cat4": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-decoupage",
+            "image": "shopify://shop_images/dala-sync-category-decoupage.jpg",
+            "label": "Decoupage Cut & Paste"
+          }
+        },
+        "cat5": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-drawing",
+            "image": "shopify://shop_images/dala-sync-category-drawing.jpg",
+            "label": "Drawing"
+          }
+        },
+        "cat6": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-dyes",
+            "image": "shopify://shop_images/dala-sync-category-dyes.jpg",
+            "label": "Dyestuff"
+          }
+        },
+        "cat7": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-kids",
+            "image": "shopify://shop_images/dala-sync-category-kids.jpg",
+            "label": "Kids Products"
+          }
+        },
+        "cat8": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-paint",
+            "image": "shopify://shop_images/dala-sync-category-paint.jpg",
+            "label": "Paints and Mediums"
+          }
+        },
+        "cat9": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-stationery",
+            "image": "shopify://shop_images/dala-sync-category-stationery.jpg",
+            "label": "Stationery"
+          }
+        },
+        "cat10": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-tools",
+            "image": "shopify://shop_images/dala-sync-category-tools.jpg",
+            "label": "Tools & Accessories"
+          }
+        }
+      },
+      "block_order": [
+        "cat0",
+        "cat1",
+        "cat2",
+        "cat3",
+        "cat4",
+        "cat5",
+        "cat6",
+        "cat7",
+        "cat8",
+        "cat9",
+        "cat10"
+      ]
+    }
+  },
+  "order": [
+    "categories"
+  ]
+}
+

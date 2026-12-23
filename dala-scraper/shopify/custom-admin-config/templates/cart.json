@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "main": {
+      "type": "dala-cart",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

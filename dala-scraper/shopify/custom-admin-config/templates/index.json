@@ -1,0 +1,255 @@
+{
+  "sections": {
+    "hero": {
+      "type": "dala-hero",
+      "settings": {
+        "desktop": "shopify://shop_images/dala-sync-hero-shopify.jpg",
+        "link": "/collections/all",
+        "heading": "Explore Dala products",
+        "eyebrow": "Dala catalogue",
+        "button": "Explore products"
+      }
+    },
+    "categories": {
+      "type": "dala-categories",
+      "settings": {
+        "heading": "Explore categories",
+        "all_url": "/collections/all"
+      },
+      "blocks": {
+        "cat0": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-brushes",
+            "image": "shopify://shop_images/dala-sync-category-brushes.jpg",
+            "label": "BRUSHES"
+          }
+        },
+        "cat1": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-canvas-paper",
+            "image": "shopify://shop_images/dala-sync-category-canvas-paper.jpg",
+            "label": "CANVAS & PAPER"
+          }
+        },
+        "cat2": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-clay-dough",
+            "image": "shopify://shop_images/dala-sync-category-clay-dough.jpg",
+            "label": "CLAY & DOUGH"
+          }
+        },
+        "cat3": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-craft",
+            "image": "shopify://shop_images/dala-sync-category-craft.jpg",
+            "label": "CRAFTING"
+          }
+        },
+        "cat4": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-decoupage",
+            "image": "shopify://shop_images/dala-sync-category-decoupage.jpg",
+            "label": "DECOUPAGE CUT & PASTE"
+          }
+        },
+        "cat5": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-drawing",
+            "image": "shopify://shop_images/dala-sync-category-drawing.jpg",
+            "label": "DRAWING"
+          }
+        },
+        "cat6": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-dyes",
+            "image": "shopify://shop_images/dala-sync-category-dyes.jpg",
+            "label": "DYESTUFF"
+          }
+        },
+        "cat7": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-kids",
+            "image": "shopify://shop_images/dala-sync-category-kids.jpg",
+            "label": "KIDS PRODUCTS"
+          }
+        },
+        "cat8": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-paint",
+            "image": "shopify://shop_images/dala-sync-category-paint.jpg",
+            "label": "PAINTS AND MEDIUMS"
+          }
+        },
+        "cat9": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-stationery",
+            "image": "shopify://shop_images/dala-sync-category-stationery.jpg",
+            "label": "STATIONERY"
+          }
+        },
+        "cat10": {
+          "type": "category",
+          "settings": {
+            "collection": "dala-tools",
+            "image": "shopify://shop_images/dala-sync-category-tools.jpg",
+            "label": "TOOLS & ACCESSORIES"
+          }
+        }
+      },
+      "block_order": [
+        "cat0",
+        "cat1",
+        "cat2",
+        "cat3",
+        "cat4",
+        "cat5",
+        "cat6",
+        "cat7",
+        "cat8",
+        "cat9",
+        "cat10"
+      ]
+    },
+    "banner": {
+      "type": "dala-promo",
+      "settings": {
+        "desktop": "shopify://shop_images/dala-sync-banner-shopify.jpg",
+        "link": "/collections/all",
+        "heading": "Explore the full collection",
+        "button": "View all products"
+      }
+    },
+    "new_products": {
+      "type": "dala-new-products",
+      "settings": {
+        "heading": "New Products"
+      },
+      "blocks": {
+        "p0": {
+          "type": "product",
+          "settings": {
+            "product": "96f539c3d8ffd459"
+          }
+        },
+        "p1": {
+          "type": "product",
+          "settings": {
+            "product": "6750331604ccfcab"
+          }
+        },
+        "p2": {
+          "type": "product",
+          "settings": {
+            "product": "f2617b66dbc23e03"
+          }
+        },
+        "p3": {
+          "type": "product",
+          "settings": {
+            "product": "6dab7424c95bfd25"
+          }
+        },
+        "p4": {
+          "type": "product",
+          "settings": {
+            "product": "2dcd31cd8f6cf520"
+          }
+        },
+        "p5": {
+          "type": "product",
+          "settings": {
+            "product": "d0602d703784f416"
+          }
+        },
+        "p6": {
+          "type": "product",
+          "settings": {
+            "product": "78974fcacf5eb9f6"
+          }
+        },
+        "p7": {
+          "type": "product",
+          "settings": {
+            "product": "5f79681184d49b77"
+          }
+        }
+      },
+      "block_order": [
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7"
+      ]
+    },
+    "featured": {
+      "type": "dala-featured",
+      "settings": {
+        "heading": "Featured Ranges"
+      },
+      "blocks": {
+        "range0": {
+          "type": "range",
+          "settings": {
+            "image": "shopify://shop_images/dala-sync-range-educational-paints.jpg",
+            "title": "Educational Paints",
+            "link": "/collections/dala-paint-crafters-paints-poster-paint"
+          }
+        },
+        "range1": {
+          "type": "range",
+          "settings": {
+            "image": "shopify://shop_images/dala-sync-range-arts-crafts.jpg",
+            "title": "Arts & Crafts",
+            "link": "/collections/dala-dyes-dye-kits"
+          }
+        },
+        "range2": {
+          "type": "range",
+          "settings": {
+            "image": "shopify://shop_images/dala-sync-range-creative-toys.jpg",
+            "title": "Creative Toys",
+            "link": "/collections/dala-clay-dough-dough-dough-kits"
+          }
+        }
+      },
+      "block_order": [
+        "range0",
+        "range1",
+        "range2"
+      ]
+    },
+    "digital": {
+      "type": "dala-catalogue-link",
+      "settings": {
+        "heading": "Explore our digital catalogue",
+        "copy": "Discover our range of art, craft and creative products in one place.",
+        "button": "View catalogue",
+        "cover": "shopify://shop_images/dala-sync-digital-catalogue-cover.png",
+        "link": "https://indd.adobe.com/view/4cfe9dd9-c1e6-4bd5-8273-4237b3a3384f"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "categories",
+    "banner",
+    "new_products",
+    "featured",
+    "digital"
+  ]
+}
+

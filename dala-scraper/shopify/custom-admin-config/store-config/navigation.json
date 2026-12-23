@@ -1,0 +1,562 @@
+[
+  {
+    "id": "gid://shopify/Menu/282993033409",
+    "title": "Main menu",
+    "handle": "main-menu",
+    "items": [
+      {
+        "id": "gid://shopify/MenuItem/697044992193",
+        "title": "Home",
+        "type": "FRONTPAGE",
+        "url": "/",
+        "resourceId": null,
+        "tags": [],
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/697045024961",
+        "title": "Catalog",
+        "type": "CATALOG",
+        "url": "/collections/all",
+        "resourceId": null,
+        "tags": [],
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/697045057729",
+        "title": "Contact",
+        "type": "PAGE",
+        "url": "/pages/contact",
+        "resourceId": "gid://shopify/Page/166087884993",
+        "tags": [],
+        "items": []
+      }
+    ]
+  },
+  {
+    "id": "gid://shopify/Menu/282993066177",
+    "title": "Footer menu",
+    "handle": "footer",
+    "items": [
+      {
+        "id": "gid://shopify/MenuItem/697045090497",
+        "title": "Search",
+        "type": "SEARCH",
+        "url": "/search",
+        "resourceId": null,
+        "tags": [],
+        "items": []
+      }
+    ]
+  },
+  {
+    "id": "gid://shopify/Menu/282993098945",
+    "title": "Customer account main menu",
+    "handle": "customer-account-main-menu",
+    "items": [
+      {
+        "id": "gid://shopify/MenuItem/697045123265",
+        "title": "Orders",
+        "type": "CUSTOMER_ACCOUNT_PAGE",
+        "url": "https://shopify.com/88558174401/account/orders",
+        "resourceId": "gid://shopify/CustomerAccountPage/104400158913",
+        "tags": [],
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/697045156033",
+        "title": "Profile",
+        "type": "CUSTOMER_ACCOUNT_PAGE",
+        "url": "https://shopify.com/88558174401/account/profile",
+        "resourceId": "gid://shopify/CustomerAccountPage/104400191681",
+        "tags": [],
+        "items": []
+      }
+    ]
+  },
+  {
+    "id": "gid://shopify/Menu/282994213057",
+    "title": "Dala catalogue",
+    "handle": "dala-catalogue",
+    "items": [
+      {
+        "id": "gid://shopify/MenuItem/697047777473",
+        "title": "Categories",
+        "type": "COLLECTIONS",
+        "url": "/collections",
+        "resourceId": null,
+        "tags": [],
+        "items": [
+          {
+            "id": "gid://shopify/MenuItem/697047810241",
+            "title": "Paint & Mediums",
+            "type": "COLLECTION",
+            "url": "/collections/dala-paint",
+            "resourceId": "gid://shopify/Collection/495406940353",
+            "tags": [],
+            "items": [
+              {
+                "id": "gid://shopify/MenuItem/699935981761",
+                "title": "Acrylic",
+                "type": "COLLECTION",
+                "url": "/collections/dala-paint-acrylic-paints-mediums",
+                "resourceId": "gid://shopify/Collection/496172302529",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936014529",
+                "title": "Craft Paints",
+                "type": "COLLECTION",
+                "url": "/collections/dala-paint-crafters-paints",
+                "resourceId": "gid://shopify/Collection/496172695745",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936047297",
+                "title": "Fabric Paints & Mediums",
+                "type": "COLLECTION",
+                "url": "/collections/dala-paint-fabric-paints-mediums",
+                "resourceId": "gid://shopify/Collection/496172892353",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936080065",
+                "title": "Oil Paints & Mediums",
+                "type": "COLLECTION",
+                "url": "/collections/dala-paint-oil-paints-mediums",
+                "resourceId": "gid://shopify/Collection/496173809857",
+                "tags": []
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/MenuItem/697047974081",
+            "title": "Clay & Dough",
+            "type": "COLLECTION",
+            "url": "/collections/dala-clay-dough",
+            "resourceId": "gid://shopify/Collection/495407104193",
+            "tags": [],
+            "items": [
+              {
+                "id": "gid://shopify/MenuItem/697048006849",
+                "title": "Dough",
+                "type": "COLLECTION",
+                "url": "/collections/dala-clay-dough-dough",
+                "resourceId": "gid://shopify/Collection/495407136961",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936112833",
+                "title": "Air-Drying Clay",
+                "type": "COLLECTION",
+                "url": "/collections/dala-clay-dough-air-drying-clay",
+                "resourceId": "gid://shopify/Collection/496164176065",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936145601",
+                "title": "Play Sand",
+                "type": "COLLECTION",
+                "url": "/collections/dala-clay-dough-play-sand",
+                "resourceId": "gid://shopify/Collection/496164667585",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936178369",
+                "title": "Fun Foam",
+                "type": "COLLECTION",
+                "url": "/collections/dala-clay-dough-fun-foam",
+                "resourceId": "gid://shopify/Collection/496164503745",
+                "tags": []
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/MenuItem/697048105153",
+            "title": "Drawing",
+            "type": "COLLECTION",
+            "url": "/collections/dala-drawing",
+            "resourceId": "gid://shopify/Collection/495407235265",
+            "tags": [],
+            "items": [
+              {
+                "id": "gid://shopify/MenuItem/699936211137",
+                "title": "Artist Pencils",
+                "type": "COLLECTION",
+                "url": "/collections/dala-drawing-artist-pencils",
+                "resourceId": "gid://shopify/Collection/496170041537",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936243905",
+                "title": "Markers & Liners",
+                "type": "COLLECTION",
+                "url": "/collections/dala-drawing-markers-liners",
+                "resourceId": "gid://shopify/Collection/496170959041",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936276673",
+                "title": "Inks & Pens",
+                "type": "COLLECTION",
+                "url": "/collections/dala-drawing-inks-pens",
+                "resourceId": "gid://shopify/Collection/496170729665",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936309441",
+                "title": "Pastels",
+                "type": "COLLECTION",
+                "url": "/collections/dala-drawing-pastels",
+                "resourceId": "gid://shopify/Collection/496171090113",
+                "tags": []
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/MenuItem/697048236225",
+            "title": "Craft Materials",
+            "type": "COLLECTION",
+            "url": "/collections/dala-craft",
+            "resourceId": "gid://shopify/Collection/495407366337",
+            "tags": [],
+            "items": [
+              {
+                "id": "gid://shopify/MenuItem/699936342209",
+                "title": "Beads & Embellishments",
+                "type": "COLLECTION",
+                "url": "/collections/dala-craft-beads-embellishments",
+                "resourceId": "gid://shopify/Collection/496164733121",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936374977",
+                "title": "Craft Sheets",
+                "type": "COLLECTION",
+                "url": "/collections/dala-craft-craft-sheets",
+                "resourceId": "gid://shopify/Collection/496165585089",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936407745",
+                "title": "EVA",
+                "type": "COLLECTION",
+                "url": "/collections/dala-craft-eva",
+                "resourceId": "gid://shopify/Collection/496165748929",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936440513",
+                "title": "Wood",
+                "type": "COLLECTION",
+                "url": "/collections/dala-craft-wood",
+                "resourceId": "gid://shopify/Collection/496168304833",
+                "tags": []
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/MenuItem/697048367297",
+            "title": "Decoupage & Adhesives",
+            "type": "COLLECTION",
+            "url": "/collections/dala-decoupage",
+            "resourceId": "gid://shopify/Collection/495407497409",
+            "tags": [],
+            "items": [
+              {
+                "id": "gid://shopify/MenuItem/697048400065",
+                "title": "Adhesives",
+                "type": "COLLECTION",
+                "url": "/collections/dala-decoupage-adhesives",
+                "resourceId": "gid://shopify/Collection/495407530177",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/697048432833",
+                "title": "Decoupage",
+                "type": "COLLECTION",
+                "url": "/collections/dala-decoupage-decoupage",
+                "resourceId": "gid://shopify/Collection/495407562945",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936473281",
+                "title": "Cutting Tools",
+                "type": "COLLECTION",
+                "url": "/collections/dala-decoupage-cutting-tools",
+                "resourceId": "gid://shopify/Collection/496169353409",
+                "tags": []
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/MenuItem/697048498369",
+            "title": "Brushes",
+            "type": "COLLECTION",
+            "url": "/collections/dala-brushes",
+            "resourceId": "gid://shopify/Collection/495407628481",
+            "tags": [],
+            "items": [
+              {
+                "id": "gid://shopify/MenuItem/697048531137",
+                "title": "Brush Sets",
+                "type": "COLLECTION",
+                "url": "/collections/dala-brushes-brush-sets",
+                "resourceId": "gid://shopify/Collection/495407661249",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936506049",
+                "title": "Paint Applicators",
+                "type": "COLLECTION",
+                "url": "/collections/dala-brushes-other-paint-applicators",
+                "resourceId": "gid://shopify/Collection/496163061953",
+                "tags": []
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/MenuItem/697048596673",
+            "title": "Canvas & Paper",
+            "type": "COLLECTION",
+            "url": "/collections/dala-canvas-paper",
+            "resourceId": "gid://shopify/Collection/495407726785",
+            "tags": [],
+            "items": [
+              {
+                "id": "gid://shopify/MenuItem/699936538817",
+                "title": "Stretch Canvas",
+                "type": "COLLECTION",
+                "url": "/collections/dala-canvas-paper-stretch-canvas",
+                "resourceId": "gid://shopify/Collection/496163946689",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936571585",
+                "title": "Paper Products",
+                "type": "COLLECTION",
+                "url": "/collections/dala-canvas-paper-paper-products",
+                "resourceId": "gid://shopify/Collection/496163389633",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936604353",
+                "title": "Wooden Art Panel",
+                "type": "COLLECTION",
+                "url": "/collections/dala-canvas-paper-wooden-art-panel",
+                "resourceId": "gid://shopify/Collection/496164143297",
+                "tags": []
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/MenuItem/697048727745",
+            "title": "Dyes",
+            "type": "COLLECTION",
+            "url": "/collections/dala-dyes",
+            "resourceId": "gid://shopify/Collection/495407857857",
+            "tags": [],
+            "items": [
+              {
+                "id": "gid://shopify/MenuItem/697048760513",
+                "title": "Dye Kits",
+                "type": "COLLECTION",
+                "url": "/collections/dala-dyes-dye-kits",
+                "resourceId": "gid://shopify/Collection/495407890625",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936637121",
+                "title": "Fibre Reactive Dyes",
+                "type": "COLLECTION",
+                "url": "/collections/dala-dyes-fibre-reactive",
+                "resourceId": "gid://shopify/Collection/496171221185",
+                "tags": []
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/MenuItem/697048826049",
+            "title": "Kids & Kits",
+            "type": "COLLECTION",
+            "url": "/collections/dala-kids",
+            "resourceId": "gid://shopify/Collection/495407956161",
+            "tags": [],
+            "items": [
+              {
+                "id": "gid://shopify/MenuItem/699936669889",
+                "title": "Creative Kits",
+                "type": "COLLECTION",
+                "url": "/collections/dala-kids-creative-kits",
+                "resourceId": "gid://shopify/Collection/496171385025",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/697048891585",
+                "title": "Slime",
+                "type": "COLLECTION",
+                "url": "/collections/dala-kids-slime",
+                "resourceId": "gid://shopify/Collection/495408021697",
+                "tags": []
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/MenuItem/697048924353",
+            "title": "Stationery",
+            "type": "COLLECTION",
+            "url": "/collections/dala-stationery",
+            "resourceId": "gid://shopify/Collection/495408054465",
+            "tags": [],
+            "items": [
+              {
+                "id": "gid://shopify/MenuItem/699936702657",
+                "title": "Pencils",
+                "type": "COLLECTION",
+                "url": "/collections/dala-stationery-pencils",
+                "resourceId": "gid://shopify/Collection/496174366913",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936735425",
+                "title": "Markers",
+                "type": "COLLECTION",
+                "url": "/collections/dala-stationery-markers",
+                "resourceId": "gid://shopify/Collection/496174268609",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936768193",
+                "title": "Erasers",
+                "type": "COLLECTION",
+                "url": "/collections/dala-stationery-erasers",
+                "resourceId": "gid://shopify/Collection/496174235841",
+                "tags": []
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/MenuItem/697049022657",
+            "title": "Tools & Accessories",
+            "type": "COLLECTION",
+            "url": "/collections/dala-tools",
+            "resourceId": "gid://shopify/Collection/495408152769",
+            "tags": [],
+            "items": [
+              {
+                "id": "gid://shopify/MenuItem/699936800961",
+                "title": "Art Accessories",
+                "type": "COLLECTION",
+                "url": "/collections/dala-tools-art-accessories",
+                "resourceId": "gid://shopify/Collection/496174563521",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936833729",
+                "title": "Aprons",
+                "type": "COLLECTION",
+                "url": "/collections/dala-tools-aprons",
+                "resourceId": "gid://shopify/Collection/496174530753",
+                "tags": []
+              },
+              {
+                "id": "gid://shopify/MenuItem/699936866497",
+                "title": "Pottery & Sculpture",
+                "type": "COLLECTION",
+                "url": "/collections/dala-tools-pottery-sculpture",
+                "resourceId": "gid://shopify/Collection/496175153345",
+                "tags": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gid://shopify/MenuItem/697049153729",
+        "title": "All Products",
+        "type": "COLLECTION",
+        "url": "/collections/all",
+        "resourceId": "gid://shopify/Collection/495408283841",
+        "tags": [],
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/697049186497",
+        "title": "Catalogue",
+        "type": "HTTP",
+        "url": "https://indd.adobe.com/view/4cfe9dd9-c1e6-4bd5-8273-4237b3a3384f",
+        "resourceId": null,
+        "tags": [],
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/697049219265",
+        "title": "Contact Us",
+        "type": "PAGE",
+        "url": "/pages/dala-contact",
+        "resourceId": "gid://shopify/Page/166088999105",
+        "tags": [],
+        "items": []
+      }
+    ]
+  },
+  {
+    "id": "gid://shopify/Menu/282994639041",
+    "title": "Dala footer explore",
+    "handle": "dala-footer-explore",
+    "items": [
+      {
+        "id": "gid://shopify/MenuItem/697049252033",
+        "title": "Categories",
+        "type": "COLLECTIONS",
+        "url": "/collections",
+        "resourceId": null,
+        "tags": [],
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/697049284801",
+        "title": "All Products",
+        "type": "COLLECTION",
+        "url": "/collections/all",
+        "resourceId": "gid://shopify/Collection/495408283841",
+        "tags": [],
+        "items": []
+      }
+    ]
+  },
+  {
+    "id": "gid://shopify/Menu/282994671809",
+    "title": "Dala footer information",
+    "handle": "dala-footer-info",
+    "items": [
+      {
+        "id": "gid://shopify/MenuItem/697049317569",
+        "title": "Digital catalogue",
+        "type": "HTTP",
+        "url": "https://indd.adobe.com/view/4cfe9dd9-c1e6-4bd5-8273-4237b3a3384f",
+        "resourceId": null,
+        "tags": [],
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/697049350337",
+        "title": "About Dala",
+        "type": "PAGE",
+        "url": "/pages/about",
+        "resourceId": "gid://shopify/Page/166088966337",
+        "tags": [],
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/697049383105",
+        "title": "Contact Us",
+        "type": "PAGE",
+        "url": "/pages/dala-contact",
+        "resourceId": "gid://shopify/Page/166088999105",
+        "tags": [],
+        "items": []
+      }
+    ]
+  }
+]
